@@ -14,5 +14,6 @@ Byte-identical copies of zip files attached to issues and comments on jlevy/squa
 | `n232-rational.zip` | #1062 |
 | `rational-enclosures.zip` | #1063 |
 | `exact-sides-11.zip`, `exact-83-84-86.zip`, `exact-157-degree-734.zip`, `n264-rational.zip` | Exact sides and the 264 refinement (2 December 2026) |
+| `n58-registration.zip`, `cut-lower-bounds.zip` | Lower bounds for 53, 55, 56 and 58 (5 December 2026) |
 
 The folder `lower_bounds_2026_11_19` (#1042) holds a later version of the archive attached to #1041.
