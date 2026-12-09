@@ -1,6 +1,6 @@
 # Issue attachments
 
-Byte-identical copies of zip files attached to issues and comments on jlevy/squares. `SHA256SUMS` lists the checksum of every file.
+ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists the checksum of every file.
 
 | File | Issue |
 |---|---|
@@ -15,5 +15,10 @@ Byte-identical copies of zip files attached to issues and comments on jlevy/squa
 | `rational-enclosures.zip` | #1063 |
 | `exact-sides-11.zip`, `exact-83-84-86.zip`, `exact-157-degree-734.zip`, `n264-rational.zip` | Exact sides and the 264 refinement (2 December 2026) |
 | `n58-registration.zip`, `cut-lower-bounds.zip`, `SquareMath-57-93-132-133-standalone.zip` | Lower bounds for 53, 55, 56, 57, 58, 93, 132 and 133 (5 December 2026) |
+| `exact-146.zip`, `exact-293.zip` | #1163 |
+| `exact-227-polynomial.zip` | #1127 (comment) |
+| `n31-wall-extension.zip` | s(31) > 5.9782405, extension of T-366 |
+
+The submitted copy of `exact-293.zip` is pinned at `ea30ecbc`. The current copy corrects two entries in its internal checksum manifest.
 
 The folder `lower_bounds_2026_11_19` (#1042) holds a later version of the archive attached to #1041.
