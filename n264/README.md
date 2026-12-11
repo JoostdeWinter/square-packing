@@ -34,4 +34,4 @@ On the Kaggle per-puzzle leaderboard of "Squares in Squares", bbarclay6 reported
 
 ## Method and AI assistance
 
-The search, optimization, high-precision solution, rational certificate, repository files, checks and figure were produced with Claude (Anthropic), under the direction of Joost de Winter.
+The search, optimization, high-precision solution, rational certificate, repository files, checks and figure were produced with Claude Opus 5.5 (Anthropic), under the direction of Joost de Winter.

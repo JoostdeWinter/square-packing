@@ -25,4 +25,4 @@ A figure of the packing is in `n298/n298_record.png`. A figure of the record and
 
 **Lineage and credit.** The arrangement does not occur in the register. It descends from the 299-square packing of this repository (T-333), which itself was built from public Kaggle packings in Asterios Panoras's compilation (prvsiyan, areebbb, jazivxt, alexchilton). The register's 298 packing (Kingbird catalogue) was not used. On the Kaggle leaderboard, Cats and boxes reported a side 7.1e-11 above this one on 28 October 2026, without coordinates, probably for the same local optimum.
 
-**AI assistance.** The search, optimization, high-precision solution and rational certificate were produced with Claude (Anthropic) under my direction.
+**AI assistance.** The search, optimization, high-precision solution and rational certificate were produced with Claude Opus 5.5 (Anthropic) under my direction.

@@ -25,4 +25,4 @@ A figure of the packing is in `n264/n264_record.png`. A figure of the record and
 
 **Lineage and credit.** The arrangement does not occur in the register. It is the 298-square design of this repository (folder `n298`) one size smaller, and through it descends from the 299-square packing (T-333). The register's 264 packing (Kodaj, JoeGun, Özden, de Winter) was not used. Cats and boxes reported a side 3.5e-11 above this one on the Kaggle leaderboard, without coordinates, probably for the same local optimum.
 
-**AI assistance.** The search, optimization, high-precision solution and rational certificate were produced with Claude (Anthropic) under my direction.
+**AI assistance.** The search, optimization, high-precision solution and rational certificate were produced with Claude Opus 5.5 (Anthropic) under my direction.
