@@ -25,6 +25,7 @@ ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists th
 | `lower-217.zip` | s(217) > 14.86409 |
 | `lower-161-188-slits.zip` | s(161) > 12.8647584261 and s(188) > 13.86463228 |
 | `local-minima-22.zip` | Local minimality of 22 algebraic packings from 127 to 307 |
+| `eight-lower-bounds.zip` | Strict lower bounds for 53, 55–58, 161, 188 and 217 |
 
 The submitted copy of `exact-293.zip` is pinned at `ea30ecbc`. The current copy corrects two entries in its internal checksum manifest.
 
