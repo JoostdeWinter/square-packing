@@ -19,6 +19,7 @@ ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists th
 | `exact-227-polynomial.zip` | #1127 (comment) |
 | `n31-wall-extension.zip` | s(31) > 5.9782405, extension of T-366 |
 | `lower-161-188.zip` | s(161) > 12.8646284261 and s(188) > 13.86450228 |
+| `lower-derived-21.zip` | Derived lower bounds at 21 counts (18 to 320) from T-375 and T-367 |
 
 The submitted copy of `exact-293.zip` is pinned at `ea30ecbc`. The current copy corrects two entries in its internal checksum manifest.
 
