@@ -20,6 +20,10 @@ ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists th
 | `n31-wall-extension.zip` | s(31) > 5.9782405, extension of T-366 |
 | `lower-161-188.zip` | s(161) > 12.8646284261 and s(188) > 13.86450228 |
 | `lower-derived-21.zip` | Derived lower bounds at 21 counts (18 to 320) from T-375 and T-367 |
+| `upper-199.zip` | s(199) ≤ 14.613209875632 |
+| `lower-53.zip` | s(53) > 7.6394514997 |
+| `lower-217.zip` | s(217) > 14.86409 |
+| `lower-161-188-slits.zip` | s(161) > 12.8647584261 and s(188) > 13.86463228 |
 
 The submitted copy of `exact-293.zip` is pinned at `ea30ecbc`. The current copy corrects two entries in its internal checksum manifest.
 
