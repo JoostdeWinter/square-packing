@@ -10,6 +10,7 @@ Packings of n unit squares in a square, each with a smaller side than the value 
 | [157](n157/) | 12.993302611344 | 13 | 11 November 2026 |
 | [172](n172/) | 13.614689853284 | 13.6146898532862152 | 10 November 2026 |
 | [199](n199/) | 14.614689853284 | 14.6175721735928069 | 9 November 2026 |
+| [210](n210/) | 14.971210632446 | 14.9712106622156907 | 12 December 2026 |
 | [227](n227/) | 15.563796703670 | 15.57106781186547 | 17 October 2026 |
 | [229](n229/) | 15.650174756949 | 15.65685424949238 | 17 October 2026 |
 | [260](n260/) | 16.645778804182 | 16.65685424949238 | 17 October 2026 |
@@ -33,6 +34,8 @@ For n = 127, 268, 270 and 299, the search, optimization and rational certificate
 For n = 292, the construction and the search were run with Gemini Carbon (Google), and the checking, witness file and figure were produced with Claude Fable 5.2 (Anthropic), under the direction of Joost de Winter. The tilted ribbon of this packing extends the ribbon of David W. Cantrell's packing of 146 squares.
 
 For n = 262 and 295, the construction, search and rational certificate were produced with Gemini Carbon (Google) under the direction of Joost de Winter.
+
+For n = 210, the search, optimization and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The folder holds the exact rational certificate, an algebraic certificate and the checkers (`python3 compare.py`).
 
 The folder [above324](above324/) holds fifteen further packings for n between 413 and 910, each with a smaller side than the best value recorded by the Squares Project on 9 November 2026. This work was performed with Claude (Anthropic) under the direction of Joost de Winter.
 
