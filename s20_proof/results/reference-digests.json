@@ -1,0 +1,46 @@
+{
+  "covers": [
+    2,
+    "62d22c365665f449a16accc8caa77d3e799c7bf750ed3d2039dc0f21e9ffbeac"
+  ],
+  "32-bin setup and list": [
+    3,
+    "285199f1408c009ef751908faf20bc96d5f59834b4355600473f1d4b95dc1856"
+  ],
+  "32-bin profiles": [
+    231,
+    "1942238acd7760b0e72771fd92ab55773f0c4579ac0edbea349f50d98e051f6e"
+  ],
+  "mask records": [
+    6787,
+    "be96248cdc1ee55b2c0b97cd96f1b7d18b45ddb82e48245980b65b03e04ed4fd"
+  ],
+  "64-bin setup": [
+    4,
+    "fc5764c99f0310e64510199e406c58a414929fc0b6cbdfa62e7ee4c41f60e0f7"
+  ],
+  "64-bin profiles": [
+    231,
+    "ea241f3453adbde801d8d8b8c227b8da9931c1dbb4cef0504bca434f7bf94a82"
+  ],
+  "64-bin decisions": [
+    594,
+    "49fa518f709030b751d04603b87855705a3203efe5347f3f73e80b0efcd9fcf7"
+  ],
+  "surviving enclosures": [
+    88,
+    "b09270b5865f3d2e2d0173250d41190d9fabc51cbac9e54db6ea1e6e2f4f9b81"
+  ],
+  "reduction files": [
+    553,
+    "cd2db31d46fef0da9f5fbd0141333ac9420b6c2eb97df4bbf1a3d77b6122e1a1"
+  ],
+  "terminal work files": [
+    236,
+    "59c33d7e3b752b216c3720715424182833e65e0ead5eaafcdbac90bd0d25d7cb"
+  ],
+  "terminal histories": [
+    1,
+    "3fc57c7ebfd212888c4004918f4a6e35fd0ed0d72fd729eac7a43389c2a73293"
+  ]
+}

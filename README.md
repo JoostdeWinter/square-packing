@@ -49,6 +49,8 @@ The folder [lower_bounds_2026_11_19](lower_bounds_2026_11_19/) holds lower bound
 
 The folder [lower_n108](lower_n108/) holds a lower bound for n = 108 and n = 109: s(108) >= 10.630037940829, raised from 10.62 (Hiroaki Hosono). It rescales Hosono's measure and checks it with the Squares Project verifier at 401 directions. The computation and proof were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
+The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with `SquareMath-s20-proof.pdf`. `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
+
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
 
 All files are released under the MIT licence (see `LICENSE`).

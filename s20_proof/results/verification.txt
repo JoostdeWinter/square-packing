@@ -1,0 +1,13 @@
+PASS 6787 orbits, 8400 bijections, 594 assignments
+PASS 594 unit decisions, 88 survivors
+PASS 88 shortcut histories, 47 assignments split into 62 branches
+PASS all 62 regenerated starting enclosures match terminal replay inputs byte for byte
+PASS all 65 saved enclosures matched by SHA-256, 24 immediate path closures
+PASS Counter({'path': 41, 'tighten': 5, 'grid': 4, 'fine-path': 4, 'coordinate': 2, 'partition': 2, 'cap': 2, 'squeeze': 1, 'corner': 1})
+verified 0
+verified 1
+PASS 290 integer certificates, all saved paths and the two corner orientations
+Recorded branch conclusions {'path': 41, 'grid': 4, 'coordinate': 2, 'partition': 2, 'tighten': 5, 'fine-path': 4, 'cap': 2, 'squeeze': 1, 'corner': 1}
+Geometry and coverage require the full replay.
+Counter({'open': 47, 'stripe': 12, 'repeat': 11, 'combine': 9, 'marks': 5, 'local': 2, 'turns': 1, 'joint': 1}) 325.71 seconds
+PASS all requested outcomes match

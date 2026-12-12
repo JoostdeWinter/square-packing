@@ -1,0 +1,174 @@
+Version 2 replay and regression results
+12 December 2026
+
+Scope
+
+This is a computer-assisted candidate proof. The checks compare two versions
+with shared code. They do not independently establish mathematical correctness.
+The proof PDF, mathematical notes, input data, enclosures, original result
+records and certificates remain unchanged. The routing list is new.
+
+Compared with the first fast archive, SquareMath-s20-fast-audit.zip
+SHA-256  2dc5b0082311bc20ad11c01044a3e99cf214b1f1d5400486d5d62bdf5d199986
+
+Timing conditions
+
+Linux x86_64, Intel Xeon Platinum 8573C, nine logical CPUs available.
+Python 3.12.16 with assertions and GNU C++ 14.2.0. No precompiled code
+or replay directories are bundled. These are elapsed times on one host.
+System load and file cache state can affect measurements.
+
+1. Complete run from scratch
+
+  python3 -Bu reproduce.py ../audit --jobs 8
+
+One fresh output directory per version. The driver reports elapsed seconds.
+The time includes compilation and verification of generated geometry.
+Compilation for both screens is charged to stage1 in the new version.
+
+  Stage            Previous   Version 2
+  covers             1.712       2.460
+  stage1           106.923      98.061
+  stage2            69.304      41.956
+  endpoint          94.807      73.160
+  final            102.713      76.922
+  Total            375.459     292.559
+
+Version 2 took 82.900 fewer seconds (22.08% less elapsed time).
+A development run before overlapping compilation took 306.754 seconds.
+The four executables produced by the overlapping and separate builds matched
+byte for byte. The preceding run used the same geometry sources. Its native
+programs were built independently for the second screen.
+
+  PASS all 41 representatives, 141 uses
+  PASS 53361 ordered mask pairs, 6787 orbits {1: 3, 2: 11, 4: 212, 8: 6561}
+  RECALCULATED covers 2.46 seconds
+  RECALCULATED stage1 98.061 seconds
+  RECALCULATED stage2 41.956 seconds
+  PASS all requested outcomes match
+  RECALCULATED endpoint 73.16 seconds
+  PASS 62 branches for 47 assignments. No open assignments.
+  RECALCULATED final 76.922 seconds
+  PASS through final in 292.559 seconds
+  All requested stages recomputed.
+
+2. Rechecking an unchanged trusted local audit
+
+  python3 -Bu reproduce.py ../audit --jobs 8 --resume
+
+The driver verified local files through all five stages. No geometric
+calculation was repeated. This is a local integrity and change check only.
+
+  REUSED covers 0.001 seconds
+  REUSED stage1 0.335 seconds
+  REUSED stage2 0.262 seconds
+  REUSED endpoint 0.192 seconds
+  REUSED final 0.023 seconds
+  PASS through final in 0.812 seconds
+  Trusted local stages reused after hashing: covers, stage1, stage2, endpoint, final
+
+3. Quick analytic tests
+
+  python3 -B benchmark.py /path/to/previous-fast --runs 5 --jobs 5
+
+The modes ran in rotated order with a new interpreter for each invocation.
+Here original means the previous fast release, whose default was five workers.
+Single and parallel both refer to version 2. Compare the original and
+parallel rows for the five-worker comparison. Values include process startup.
+
+  x86_64 3.12.16 5 workers
+  original 0.4616 s
+  single 0.798 s
+  parallel 0.3032 s
+  single 0.7228 s
+  parallel 0.3076 s
+  original 0.4511 s
+  parallel 0.2842 s
+  original 0.4853 s
+  single 0.7154 s
+  original 0.4469 s
+  single 0.7812 s
+  parallel 0.3089 s
+  single 0.7782 s
+  parallel 0.3087 s
+  original 0.4804 s
+  original median 0.4616 s 1.0 x
+  single median 0.7782 s 0.59 x
+  parallel median 0.3076 s 1.5 x
+
+4. Focused replay
+
+  python3 -Bu focus.py 2097119_3145725 ../raw --jobs 8
+  python3 -Bu focus.py 2097119_3145725 ../repeat --jobs 8 --reuse-profiles ../audit
+
+One selected pair. Both runs enumerated 13 matchings, obtained two 32-bin
+survivors and closed one terminal branch with a path. Selected assignment
+lists, second-screen decisions, pose files and the final decision matched.
+These timings are specific to this one pair. Reusing the checked executables
+and profiles requires a previous local audit through stage2.
+
+  PASS all 41 representatives, 141 uses
+  PASS selected pair only 2097119_3145725 in 20.27 seconds
+  PASS selected pair only 2097119_3145725 in 3.48 seconds
+
+5. Exact output comparisons
+
+The 32-bin profiles, 6,787 pair records and 594 surviving assignments matched
+the previous fast run. So did all 64-bin profiles, 594 response files and 88
+surviving enclosures. The 88 reduction histories, 62 terminal starting files
+and all terminal decisions matched. File comparisons used exact bytes.
+The optional compare.py also checks 8,730 deterministic files across eleven
+groups. Each group digest covers a sorted JSON list of relative paths and
+hexadecimal SHA-256 file digests. The reference comes from the previous fast
+replay. Executables and timing-dependent logs are excluded from that check.
+
+  PASS unchanged proof, data and records 90 files
+  PASS Python 3.10 syntax
+  Identical 231 files in fresh3/stage1/profiles
+  Identical 6787 files in fresh3/stage1/classes
+  Identical 231 files in fresh3/stage2/profiles
+  Identical 88 files in fresh3/stage2/poses
+  Identical 594 files in fresh3/stage2/checks
+  PASS 62 terminal inputs
+  PASS terminal decisions
+  PASS fresh and resume
+
+SHA-256 of fresh endpoint/cases.json
+  4c0bc3be0e1d64e2cb89fa6f23825bca9091b0035999b8c31f51b2420c585163
+SHA-256 of fresh final/decisions.json
+  769bbb0080466e4bcb38eb4fb25a713c016e182ccf9d0d9cabd0f1b2a5c5351b
+
+The dense mode regenerated all coefficients and rediscovered the paths.
+  verified 0
+  verified 1
+  PASS 290 integer certificates, 58 paths and both corner orientations
+  Recorded branch conclusions {'path': 41, 'grid': 4, 'coordinate': 2, 'partition': 2, 'tighten': 5, 'fine-path': 4, 'cap': 2, 'squeeze': 1, 'corner': 1}
+  Geometry and coverage require the full replay.
+  PASS 290 certificates, 76814 rows, 4410 used, SHA-256 1c786f5ef2c2de9b161b5c92ead2f8df56bcaa9d04d3967ca4a3b30526dd3ec2
+
+6. Regression tests
+
+The native positive controls and changes.cpp were compiled with -O1,
+-ffp-contract=off, -fsanitize=undefined and -fno-sanitize-recover=all.
+These are finite tests, not a sanitizer run of the entire replay.
+
+  PASS 5000 hulls and 20000 translated-box comparisons
+  PASS 76 same-slot changes and 76 exact repeats
+
+32 bins
+  PASS nearest mark, core and outer supports for 12000 poses
+  PASS 150 labelled tiles in 12 strict packings
+  PASS 500 polygon tests
+
+64 bins
+  PASS nearest mark, core and outer supports for 12000 poses
+  PASS 150 labelled tiles in 12 strict packings
+  PASS 500 polygon tests
+
+  Rejected two path tests on the same axis
+  Rejected repeated tile in a path
+  Rejected missing branch
+  Rejected zero multiplier
+  Rejected nonexistent row
+  PASS same-size same-mtime change invalidates checkpoint and downstream key
+  PASS negative controls

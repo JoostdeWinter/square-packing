@@ -1,0 +1,168 @@
+Audit of the optimized verifier for the proposed s(20) = 5 proof
+12 December 2026
+
+Purpose
+
+The optimization preserves the argument of the earlier proof archive.
+All 90 original files in the mathematical notes, proof PDF, data, certificates,
+enclosures and result records were compared with the earlier ZIP byte for byte.
+SHA-256 of that earlier SquareMath-s20-proof.zip
+  081a3d7b2d57bd57c051daa78ecc73f8125cb0e7cad61963738ed516b7167795
+
+Tests of numerical equivalence cannot establish the validity of the mathematics.
+These checks share code with the original implementation. This is a validation
+of the change to the verifier, with no claim of independent proof acceptance.
+
+Timing conditions
+
+Linux x86_64. Intel Xeon Platinum 8573C. 9 logical CPUs available.
+Python 3.12.16 with assertions enabled. GNU C++ 14.2.0, -std=c++17 -O3.
+Timings include different amounts of filesystem and processor contention
+and apply to one machine. Fresh means a new output directory. It does not
+imply an emptied OS file cache.
+
+1. Verification from the supplied enclosures
+
+Command
+  python3 -B benchmark.py /path/to/original --runs 3 --jobs 5
+
+One fresh Python invocation for each measurement, with order rotated for
+each round. Median ratios use elapsed time including startup. The original
+and parallel runs differ in both algorithm and worker count. The single
+worker result isolates the algorithm changes. These timings apply only
+to the final analytic check.
+
+  x86_64 3.12.16 5 workers
+  original 3.019 s
+  single 1.0749 s
+  parallel 0.5041 s
+  single 1.0495 s
+  parallel 0.4179 s
+  original 3.0108 s
+  parallel 0.4394 s
+  original 3.1156 s
+  single 1.0454 s
+  original median 3.019 s 1.0 x
+  single median 1.0495 s 2.88 x
+  parallel median 0.4394 s 6.87 x
+
+2. Complete calculation, then repeat using local checkpoints
+
+Commands
+  python3 -Bu reproduce.py ../audit --jobs 8
+  python3 -Bu reproduce.py ../audit --jobs 8 --resume
+
+The first command built all native programs and computed all stages
+sequentially from the bundled point data. The driver reports elapsed
+seconds internally. The second command rehashed the saved computations.
+It measures the cost of checking for changes on the same host. It cannot
+replace a fresh run for an independent audit.
+
+  PASS all 41 representatives, 141 uses
+  PASS 53361 ordered mask pairs, 6787 orbits {1: 3, 2: 11, 4: 212, 8: 6561}
+  RECALCULATED covers 1.712 seconds
+  RECALCULATED stage1 106.923 seconds
+  RECALCULATED stage2 69.304 seconds
+  PASS all requested outcomes match
+  RECALCULATED endpoint 94.807 seconds
+  PASS 62 branches for 47 assignments. No open assignments.
+  RECALCULATED final 102.713 seconds
+  PASS through final in 375.459 seconds
+  All requested stages recomputed.
+
+  REUSED covers 0.002 seconds
+  REUSED stage1 0.762 seconds
+  REUSED stage2 0.257 seconds
+  REUSED endpoint 0.107 seconds
+  REUSED final 0.034 seconds
+  PASS through final in 1.162 seconds
+  Trusted local stages reused after hashing: covers, stage1, stage2, endpoint, final
+
+No end-to-end speedup factor is inferred. The earlier full proof was run in
+overlapping stages under different host load, without a comparable stopwatch.
+
+3. Sample of the first geometric screen
+
+Command
+  python3 -B benchmark_screen.py /path/to/original ../audit/stage1 --jobs 7
+
+First 200 pairs after shuffling the list of sorted representative filenames
+with random.Random(20983). Both programs used the same generated profiles.
+The timing excludes compilation, profile generation and writing per-pair
+JSON. The original program runs a process per mask pair and then per
+enumerated matching. Batch mode processes all sampled pairs together.
+The sequence was original, batch, batch, original. CPU times include child
+processes. This sample measures only this part of the 32-bin screen.
+
+  original 200 pairs 258 bijections 5.841 wall 39.741 CPU
+  batch 200 pairs 258 bijections 3.552 wall 24.1 CPU
+  batch 200 pairs 258 bijections 3.62 wall 24.522 CPU
+  original 200 pairs 258 bijections 5.498 wall 37.298 CPU
+  PASS every bijection and rejection code in sample
+  Ratio of mean wall times 1.58
+
+4. Equivalence of the calculated records
+
+The programs were first exercised stage by stage, comparing each calculation
+with the preceding proof run. A second check compared the complete fresh
+run above to those results. All listed file comparisons used exact bytes.
+
+  231 profiles with 32 angular bins
+  6,787 pair records and the full list of 594 remaining matchings
+  231 profiles with 64 angular bins
+  594 response records and 88 surviving pose enclosures
+  88 reduction histories in shortcut.json
+  62 generated inputs to the terminal calculations
+  62 terminal histories in decisions.json
+
+SHA-256 of the terminal history
+  769bbb0080466e4bcb38eb4fb25a713c016e182ccf9d0d9cabd0f1b2a5c5351b
+SHA-256 of the 88 reduction histories
+  4c0bc3be0e1d64e2cb89fa6f23825bca9091b0035999b8c31f51b2420c585163
+All six grid systems, calculated from both the old and new implementations
+  PASS 290 certificates, 76814 rows, 4410 used, SHA-256 1c786f5ef2c2de9b161b5c92ead2f8df56bcaa9d04d3967ca4a3b30526dd3ec2
+
+Verifying the shortcut paths and then independently rediscovering them
+with the original path enumeration in dense mode gave the following result.
+  verified 0
+  verified 1
+  PASS 290 integer certificates, 58 paths and both corner orientations
+  Recorded branch conclusions {'path': 41, 'grid': 4, 'coordinate': 2, 'partition': 2, 'tighten': 5, 'fine-path': 4, 'cap': 2, 'squeeze': 1, 'corner': 1}
+  Geometry and coverage require the full replay.
+
+Two focused runs from raw point sets
+  1048575_2064383 produced nine bijections and two survivors of stage 1.
+  One assignment reached the repeat test and closed there.
+  2097119_3145725 produced thirteen bijections and two survivors of stage 1.
+  One assignment reached a final path test and closed there.
+  Both matched the recorded outcomes for their respective mask pairs.
+
+5. Controls
+
+The existing C++ test was compiled with -O2 -fsanitize=undefined
+-fno-sanitize-recover=all and exercised on each regenerated angular table.
+These are sample tests. They do not establish that the entire verifier
+is free of overflow or other errors.
+
+32 bins
+  PASS nearest mark, core and outer supports for 12000 poses
+  PASS 150 labelled tiles in 12 strict packings
+  PASS 500 polygon tests
+
+64 bins
+  PASS nearest mark, core and outer supports for 12000 poses
+  PASS 150 labelled tiles in 12 strict packings
+  PASS 500 polygon tests
+
+Python checks
+  Rejected two path tests on the same axis
+  Rejected repeated tile in a path
+  Rejected missing branch
+  Rejected zero multiplier
+  Rejected nonexistent row
+  PASS same-size same-mtime change invalidates checkpoint and downstream key
+  PASS negative controls
+
+During development a saved cover log was changed. The driver recomputed
+the stage in a new directory, kept the old result and reused the corrected
+stage on the subsequent run. Resume trusts the locally generated manifest.

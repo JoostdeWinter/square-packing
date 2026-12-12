@@ -1,6 +1,6 @@
 # Lower bound for n = 20
 
-Twenty unit squares, each free to move and rotate, cannot fit in a closed square of side 99/20. By compactness, s(20) > 99/20 = 4.95. Four rows of five give s(20) <= 5.
+Twenty unit squares, each free to move and rotate, cannot fit in a closed square of side 99/20. By compactness, s(20) > 99/20 = 4.95. Four rows of five give s(20) <= 5. The folder [s20_proof](../s20_proof/) holds a later candidate proof that s(20) = 5.
 
 `PROOF.md` gives the argument. Twenty-two marked points from Figure 3 of Wolfram Bentz (arXiv:1606.03746), scaled by 99/100, lie in the board so that every unit square contains a mark in its concentric square of side 1 - 1/100000. Each square is assigned the nearest mark, which leaves two marks unassigned. The 231 choices of the unassigned pair fall into 67 classes under the two reflections of the board. Every class is excluded with the exact pose-exclusion software of Mira Cult's 18-square proof (github.com/Mira-Cult/math at 78bec6aacebf304d942a9225e16c2f18165778ff), with 75 terminal regions in all.
 
