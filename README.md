@@ -1,5 +1,13 @@
 # Square packing
 
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds a candidate proof that s(20) = 5, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+
+## Candidate proof of s(20) = 5
+
+The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with the paper, [SquareMath-s20-proof.pdf](s20_proof/SquareMath-s20-proof.pdf). `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
+
+## Packings
+
 Packings of n unit squares in a square, each with a smaller side than the value listed by [the Squares Project](https://squaremath.org/) on the date shown.
 
 | n | Side, rounded up | Squares Project value | Date |
@@ -15,11 +23,13 @@ Packings of n unit squares in a square, each with a smaller side than the value 
 | [229](n229/) | 15.650174756949 | 15.65685424949238 | 17 October 2026 |
 | [260](n260/) | 16.645778804182 | 16.65685424949238 | 17 October 2026 |
 | [262](n262/) | 16.699693441904 | 16.70710678118655 | 16 November 2026 |
+| [264](n264/) | 16.770288527716 | 16.7721683022601861 | 11 December 2026 |
 | [268](n268/) | 16.870013850405 | 16.87202984908445 | 17 November 2026 |
 | [270](n270/) | 16.927314216352 | 16.928148603342855 | 17 November 2026 |
 | [292](n292/) | 17.590016442847 | 17.5913781454976982 | 16 November 2026 |
 | [295](n295/) | 17.699693441716 | 17.70423279073603036 | 16 November 2026 |
 | [297](n297/) | 17.739455558289 | 17.7404172875438019 | 14 November 2026 |
+| [298](n298/) | 17.776880389306 | 17.77817459305202 | 11 December 2026 |
 | [299](n299/) | 17.793636991744 | 17.801004434255294 | 18 November 2026 |
 | [305](n305/) | 17.945755838742 | 17.9457623596589697 | 20 November 2026 |
 
@@ -37,6 +47,8 @@ For n = 262 and 295, the construction, search and rational certificate were prod
 
 For n = 210, the search, optimization and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The folder holds the exact rational certificate, an algebraic certificate and the checkers (`python3 compare.py`).
 
+For n = 264 and 298, the search, optimization, high-precision solution, rational certificate, repository files, checks and figure were produced with Claude Opus 5.5 (Anthropic), under the direction of Joost de Winter.
+
 The folder [above324](above324/) holds fifteen further packings for n between 413 and 910, each with a smaller side than the best value recorded by the Squares Project on 9 November 2026. This work was performed with Claude (Anthropic) under the direction of Joost de Winter.
 
 The folder [above324_refined](above324_refined/) holds twenty-two packings for n between 597 and 991 that refine public packings of the Kaggle competition "Squares in Squares". This work was performed with Claude (Anthropic) under the direction of Joost de Winter.
@@ -45,12 +57,20 @@ The folder [above324_from_n297](above324_from_n297/) holds packings for n = 332 
 
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
+The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
+
+## Lower bounds
+
 The folder [lower_bounds_2026_11_19](lower_bounds_2026_11_19/) holds lower bounds for 48 counts between 50 and 218, after Hiroaki Hosono's measures. `CLAIM.md` lists the claimed bounds.
 
 The folder [lower_n108](lower_n108/) holds a lower bound for n = 108 and n = 109: s(108) >= 10.630037940829, raised from 10.62 (Hiroaki Hosono). It rescales Hosono's measure and checks it with the Squares Project verifier at 401 directions. The computation and proof were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
-The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with `SquareMath-s20-proof.pdf`. `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
+The folder [lower_n20](lower_n20/) holds an earlier lower bound for n = 20: s(20) > 99/20 = 4.95. The application to twenty squares and the certificate search were produced with GPT-6.2 Astra (OpenAI), and the fresh replay and repository files with Claude (Anthropic), under the direction of Joost de Winter. The marks are those of Wolfram Bentz, and the exclusion software is by Mira Cult.
 
-The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
+## Issue attachments
+
+The folder [attachments](attachments/) holds the ZIP files that support issues and comments on jlevy/squares. Its `README.md` names the issue for each file.
+
+## Licence
 
 All files are released under the MIT licence (see `LICENSE`).
