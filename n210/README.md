@@ -24,6 +24,6 @@ The comparison files are [the SquareMath 210 witness](https://github.com/jlevy/s
 
 ## Credits and scope
 
-The comparison is [SquareMath T-370](https://squaremath.org/cases/210.html), credited to Sergio Fernández Rubio (GeiserX) and Joost de Winter in [issue 1037](https://github.com/jlevy/squares/issues/1037). The numerical search started from [Alex Chilton’s public packing](https://www.kaggle.com/code/alexchilton/fault-line-dp-basin-hopping-lb-22-2620), refined in earlier work. Please keep those construction credits. The present optimization and verification were carried out by Joost de Winter with GPT-6.3 Astra.
+The comparison is [SquareMath T-370](https://squaremath.org/cases/210.html), credited to Sergio Fernández Rubio (GeiserX) and Joost de Winter in [issue 1037](https://github.com/jlevy/squares/issues/1037). The numerical search started from T-370, GeiserX’s published packing. His [round-38 ledger](https://github.com/GeiserX/squares-in-squares/blob/c00281c2fb4b42a1c7071dc4fd493347cfd5a87b/results/round38-best-2026-11-18.tsv#L2) traces that packing to jazivxt’s public Kaggle notebook boxed-in-sub (based on the dataset boxed-in). Please keep those construction credits. The present optimization and verification were carried out by Joost de Winter with GPT-6.3 Astra.
 
-ISSUE.md is draft registration text. No issue has been filed through this search. PROOF.md describes the verification method.
+ISSUE.md is the registration text, filed as [issue 1214](https://github.com/jlevy/squares/issues/1214). PROOF.md describes the verification method.
