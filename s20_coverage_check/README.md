@@ -29,7 +29,7 @@ g++ -O3 -std=c++20 -pthread -I src src/followup_v2.cpp -o followup_v2
 python3 scripts/compare.py --lprime followup_v2/L_prime_v2_final.txt --ref ref/assignments.txt
 ```
 
-The original runs used 16 threads on Windows (MinGW g++ 16.2) and took about 29, 16 and 10 minutes. Both test suites also pass with Linux g++. On random samples, Linux and Windows give identical verdicts: 300 rows in pass A (17 survivors each) and 50 rows in the final pass (31 survivors each). All 393 final survivors are rows of the list.
+The original runs used 16 threads on Windows (MinGW g++ 16.2) and took about 29, 16 and 10 minutes. A Claude session later rebuilt the programs with g++ on a Linux cloud machine, where both test suites also pass. On random samples, the Linux rebuild and the original Windows run give identical verdicts: 300 rows in pass A (17 survivors each) and 50 rows in the final pass (31 survivors each). All 393 final survivors are rows of the list.
 
 ## Scope
 
