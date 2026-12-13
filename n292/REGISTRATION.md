@@ -2,7 +2,7 @@
 
 This file follows the result registration template of the Squares Project (`.github/ISSUE_TEMPLATE/result-registration.md` in jlevy/squares).
 
-**Credit name.** Joost de Winter, Delft University of Technology.
+**Credit name.** Joost de Winter.
 
 **Claim.** A packing of 292 unit squares in a square of side 17.590016442847 (rounded up at 12 places). The exact rational side is 33872522175917279266554668306659248043633029180856810473/1925667453806884053962316529711800854170000000000000000. The record holds 17.5913781454976982 for n = 292 (T-146) at commit f9ddfeeef9070ede581142154ab992149b278ab0 of jlevy/squares. The gain is 0.00136.
 

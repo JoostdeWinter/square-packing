@@ -1,6 +1,6 @@
 # Raised lower bound for n = 108 and n = 109 (side 10.630037940829): registration request
 
-**Credit name.** Joost de Winter, Delft University of Technology, after Hiroaki Hosono.
+**Credit name.** Joost de Winter, after Hiroaki Hosono.
 
 **Claim.** s(108) >= 1700799526134255846599/159999384348528500000 = 10.630037940829... (rounded down at 12 places). The same bound holds for s(109), because a packing of 109 squares contains a packing of 108. The case page https://squaremath.org/cases/108.html lists the lower bound 10.62 (T-216, Hiroaki Hosono) on 17 November 2026. The gain is 0.0100 for both counts.
 

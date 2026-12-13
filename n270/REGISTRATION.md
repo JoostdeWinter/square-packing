@@ -2,7 +2,7 @@
 
 This file follows the result registration template of the Squares Project (`.github/ISSUE_TEMPLATE/result-registration.md` in jlevy/squares).
 
-**Credit name.** Joost de Winter, Delft University of Technology.
+**Credit name.** Joost de Winter.
 
 **Claim.** A packing of 270 unit squares in a square of side 16.927314216352 (rounded up at 12 places). The exact rational side is in `n270/n270_exact.json`. The case page https://squaremath.org/cases/270.html lists 16.928148603342855 (witness n-270 at jlevy/squares commit f9ddfeeef9070ede581142154ab992149b278ab0) on 17 November 2026. The gain is 0.00083.
 

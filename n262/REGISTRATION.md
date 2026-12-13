@@ -2,7 +2,7 @@
 
 This file follows the result registration template of the Squares Project (`.github/ISSUE_TEMPLATE/result-registration.md` in jlevy/squares).
 
-**Credit name.** Joost de Winter, Delft University of Technology.
+**Credit name.** Joost de Winter.
 
 **Claim.** Two packings, each rounded up at 12 places. The record values are those at commit f9ddfeeef9070ede581142154ab992149b278ab0 of jlevy/squares.
 

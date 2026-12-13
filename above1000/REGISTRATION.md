@@ -1,6 +1,6 @@
 # Lowered upper bounds for 2,837 counts between n = 1,036 and n = 9,928: registration request
 
-**Credit name.** Joost de Winter, Delft University of Technology. For the 218 counts marked "after Karimi" in `claimed.csv`: Joost de Winter, after Mohsen Karimi.
+**Credit name.** Joost de Winter. For the 218 counts marked "after Karimi" in `claimed.csv`: Joost de Winter, after Mohsen Karimi.
 
 **Claim.** Exactly certified packings that lower the best public side for 2,837 counts between 1,036 and 9,928 unit squares. `above1000/claimed.csv` lists each count with its exact rational side, the side rounded up at 12 places, the best public value and its source, and the gain. The gains range from 0.000016 to 0.043. Examples: n = 1,036 at 32.656497332913 (gain 0.0101), n = 1,401 at 37.864242305929 (gain 0.0243), n = 9,410 at 97.445070007002 (gain 0.0426).
 

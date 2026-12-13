@@ -2,7 +2,7 @@
 
 This file follows the result registration template of the Squares Project (`.github/ISSUE_TEMPLATE/result-registration.md` in jlevy/squares).
 
-**Credit name.** Joost de Winter, Delft University of Technology.
+**Credit name.** Joost de Winter.
 
 **Claim.** A packing of 299 unit squares in a square of side 17.793636991744 (rounded up at 12 places). The exact rational side is in `n299/n299_exact.json`. The case page https://squaremath.org/cases/299.html lists 17.801004434255294 (T-277, Doğa Özden after Evan Daniel) on 18 November 2026. The gain is 0.0074.
 

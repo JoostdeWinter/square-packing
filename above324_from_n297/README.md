@@ -26,7 +26,7 @@ The value recorded for 332 before this packing was T-174 plus the same 35 square
 
 ## Registration request
 
-**Credit name.** Joost de Winter, Delft University of Technology.
+**Credit name.** Joost de Winter.
 
 **Claim.** s(332) <= 18.739455558289 and s(409) <= 20.739455558289 (rounded up at 12 places). The record holds 18.740417287544 and 20.740417290708.
 

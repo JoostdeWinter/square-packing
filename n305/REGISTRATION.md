@@ -1,6 +1,6 @@
 # Lowered upper bound for n = 305 (side 17.945755838742): registration request
 
-**Credit name.** Joost de Winter, Delft University of Technology, improving the Kodaj–JoeGun arrangement.
+**Credit name.** Joost de Winter, improving the Kodaj–JoeGun arrangement.
 
 **Claim.** A packing of 305 unit squares in a square of side 17.945755838742 (rounded up at 12 places). The exact rational side is in `n305/n305_exact.json`. The case page https://squaremath.org/cases/305.html lists 17.9457623596589697 (T-309, Tomáš Kodaj, improved by JoeGun). The gain is 6.5e-6.
 
