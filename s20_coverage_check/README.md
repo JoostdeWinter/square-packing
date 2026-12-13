@@ -14,7 +14,7 @@ The follow-up adds a chord filter (`src/chord_filter.hpp`). Along any horizontal
 
 ## Provenance
 
-The implementation was written by a Gemini session in Antigravity on Joost de Winter's computer, from SPEC-v2.md. The session reports that it had no project workspace attached, that its commands ran in a sandbox limited to this folder, and that it fetched only SPEC-v2.md and, after the freeze in `frozen_v1/FREEZE_MANIFEST.txt`, the reference list. This is the session's own account. The computer may hold other files of the project. The file links in REPORT.md were made relative; all other files are as produced.
+The implementation was written by a Gemini session in Antigravity on Joost de Winter's computer, from SPEC-v2.md. The session reports that it had no project workspace attached, that its commands ran in a sandbox limited to this folder, and that it fetched only SPEC-v2.md and, after the freeze in `frozen_v1/FREEZE_MANIFEST.txt`, the reference list. The session transcript (745 steps) records no web searches, browser sessions or subagents, and exactly two network requests, both to raw.githubusercontent.com: SPEC-v2.md at commit 21e2d49 (15:03 CET) and the reference list at commit a01a436 (17:51 CET), one minute after FREEZE_MANIFEST.txt was written (17:50:56 CET). All other commands ran in the network-blocked sandbox. The computer may hold other files of the project. The file links in REPORT.md were made relative; all other files are as produced.
 
 ## Reproduction
 
