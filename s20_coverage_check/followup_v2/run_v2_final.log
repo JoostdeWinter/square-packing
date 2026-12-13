@@ -1,0 +1,12 @@
+=== s(20) = 5 Disclosed Post-L Follow-Up (followup_v2) Log ===
+Status                    : COMPLETE (0 unresolved branches outside surviving L'_v2)
+Input                     : followup_v2/L_prime_v2.txt (540 rows)
+Parameters                : SCALE=100000 B_fine=64 CHORD_SCALE=1000000 depth=7 budget=25 threads=16
+Pass 1 killed (prop64)    : 0
+Pass 2 killed (chord64)   : 0
+Pass 3 killed (disj+chord): 0
+Pass 4 killed (branch64)  : 147
+Pass 5 killed (branch+disj): 0
+TOTAL SURVIVORS |L'_v2|   : 393 over 329 mask pairs
+Timing (wall seconds)     : total=611.5581 init=0.1392 filter=611.4152 io=0.0038
+Timing (CPU seconds)      : total=4485.8125 init=0.1094 filter=4485.7031 io=0.0000

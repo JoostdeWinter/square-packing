@@ -1,0 +1,20 @@
+﻿=== FOLLOWUP_V2 DISCLOSED POST-L MANIFEST ===
+Timestamp: 2026-12-13T19:32:40.2014745+01:00
+Disclosure: Follow-up developed AFTER freezing frozen_v1 and retrieving ref/assignments.txt (L) ONLY. Zero access to submission source code, graphs, or other repository files. Filter runs uniformly on frozen_v1/L_prime.txt without reading L.
+
+SHA-256 Digests:
+3cbda07e2eb7200c335e6d0964b5365a81ecd7c8f0926494c26695fc919602fa       20945  src/chord_filter.hpp
+f97da9ac56768c31d5a4b047fa8cb67abaffee6984c68181f335fc4ba5db63d7        9148  src/followup_v2.cpp
+f0434c6c967be9e3a190fa2e098ba81834596b3f165cd4bb2be8922e32756b62        6187  src/tests_v2.cpp
+4acd2fa0767511a1b6db719905a58d1f4f1e2d2070aa3c5a1f6aaac3f4c37394      314681  followup_v2.exe
+746c18fe1bdeca93f4a377bdba0b1fcfb1ea8e0eb6302853141b3db0d4b00328      289247  tests_v2.exe
+59c8d183e24bb2ced5c3d7803f177672a56059215d396ca735e14a8eb181cd49       36614  followup_v2/L_prime_v2.txt
+4e35eabe0b3d4ca9662c54ec5330531de7c8ed94c9dbe6ae233158420bd8ba34      189004  followup_v2/rep_counts_v2.csv
+587c177421710e181c2e35562c31baf179a9a143633e794220f94fa9610eb2ad         679  followup_v2/run_v2.log
+6a4b80586575d8876238bd3873d57ae9b3172a70c7b866152be4ab0c64d61efd        9248  followup_v2/comparison_v2.txt
+0ac88ff7fb472b121ac0b8452ea2f21db072ddb6a4a3e20347a322ccf65f470a       26661  followup_v2/L_prime_v2_final.txt
+a37ce06b31644325997bc1bc9ebb70b37cbeda1d934a99c851bf9011808f1855      188992  followup_v2/rep_counts_v2_final.csv
+22b8a8cf70364854858878dc1190a3453723578dbeb17374aa3a8609889d56f4         695  followup_v2/run_v2_final.log
+0dd34d164fbe02ec299c0ee97c1f2f0542271b10e83435d6f933ce65b00f176d        8600  followup_v2/comparison_v2_final.txt
+b06473fa0b5e00c7b43ce9dafad7d117822fe56d9a6be01ff2ebd96524b1a04e      738728  frozen_v1/L_prime.txt
+8880b7655d9bcb84940789d47edba7ba2e21d61df5d4716810f390734fb117a2      577299  ref/assignments.txt

@@ -1,0 +1,24 @@
+﻿=== FROZEN_V1 PRE-COMPARISON MANIFEST (BEFORE RETRIEVING L) ===
+Timestamp: 2026-12-13T17:50:56.7673060+01:00
+Prior exposure: None (clean-room implementation from SPEC-v2.md alone)
+Build cmd: g++ -O3 -std=c++20 -Wall -Wextra -pthread -I src src/main.cpp -o s20_solver.exe
+Run cmd: s20_solver.exe --bins 16 --fine-bins 64 --threads 16 --out-assignments frozen_v1/L_prime.txt --out-counts frozen_v1/rep_counts.csv --out-log frozen_v1/run.log
+Compiler: g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+OS: Microsoft Windows NT 10.0.26300.0
+Logical CPUs: 16
+
+SHA-256 Digests:
+b06473fa0b5e00c7b43ce9dafad7d117822fe56d9a6be01ff2ebd96524b1a04e      738728  frozen_v1/L_prime.txt
+29092b0ea9245c0ec3cc4b68dced08e7bafc406ddff6e491fd36385a2a5b2363      324772  frozen_v1/rep_counts.csv
+3b1ae935efb77c4230f44219625f38ba7e6982fea06c15e6428dff9b9b639def         870  frozen_v1/run.log
+110518e3b3060d6fd8e89ed9b55eb2c5bf6e5c7ad5282b28fa9c7a5a0a2debed      341731  s20_solver.exe
+290c137bda7cf635dd7eea7fbe14845c78e1cd280a2681f0c1f8178b9c75a554      359746  tests.exe
+c28b7424cc47a1da38fcdbc903fa2a972e3870dfd34cadda8baeab34cf9170c8       16253  frozen_v1/source_snapshot/scripts/compare.py
+b85d40456e82d08e42395d039ad557443d59b0c2dcdce15dd987fcd204ec7488       26423  frozen_v1\source_snapshot\src\bins.hpp
+d38c34657836ff0c6aab5327a6e245a109881b7f20ead4e0abd79dc5b6bbba79       43262  frozen_v1\source_snapshot\src\geom.hpp
+32a542f9116a2bbe3b9b197b6b37dc9d31cf16a8a3a4798fd6b53a59a4783c11       10238  frozen_v1\source_snapshot\src\main.cpp
+b31c47d692e4250ce031e4eaca97ea992a8143fcf654cb7d693f636f46b5cc11       11577  frozen_v1\source_snapshot\src\marks_sym.hpp
+c5dad288b63d2a1d0acf9ff4f6e9fda0dc5a07f1fb65f2d6713bd60ff4aa3502        6681  frozen_v1\source_snapshot\src\matching.hpp
+75841885e6c1230c4a6a1def202b5f23f7084a150162844b979d9103a404ea20       43084  frozen_v1\source_snapshot\src\pair_solver.hpp
+b34dd052c0e60a7e9f3d3f2e007f498e8078a747ee1ec6cebe027fe7da9ec74c       15548  frozen_v1\source_snapshot\src\single_color.hpp
+225c973ff25f9d4d76f66f25fa88516b22a5dfe40e0b255a3acec3043269a927       31995  frozen_v1\source_snapshot\src\tests.cpp

@@ -1,0 +1,18 @@
+=== s(20) = 5 Assignment Coverage Enumeration Log ===
+Status                 : COMPLETE (0 unresolved branches/bins)
+Parameters             : SCALE=100000 B=16 B_fine=64 threads=16
+Orbit census           : total_pairs=53361 reps=6787 size1=3 size2=11 size4=212 size8=6561
+Stage 1 (single-color) : feasible_red_masks=231 / 231
+Stage 2+3 reps total   : 6787
+  killed_single_color  : 0
+  killed_init_matching : 189
+  killed_pair_prop     : 332
+  entering_search      : 6266
+  reps_with_survivors  : 5468
+Search bt_nodes        : 4025874
+Search leaves_reached  : 804015
+  leaves_killed_coarse : 788848
+  leaves_killed_fine   : 4269
+TOTAL SURVIVORS |L'|   : 10898
+Timing (wall seconds)  : total=1734.9962 init=0.1553 stage1=5.5224 stage23=1729.3026 io=0.0159
+Timing (CPU seconds)   : total=12466.2969 init=0.1406 stage1=37.7500 stage23=12428.4062 io=0.0000
