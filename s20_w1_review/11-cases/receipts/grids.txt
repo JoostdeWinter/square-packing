@@ -1,0 +1,5 @@
+PASS 120 bins, all endpoint and midpoint rays
+PASS 240 bins, all endpoint and midpoint rays
+PASS 480 bins, all endpoint and midpoint rays
+PASS 256 bins, all endpoint and midpoint rays
+PASS 512 bins, all endpoint and midpoint rays

@@ -1,0 +1,4 @@
+REJECT one missing selection — ValueError: incomplete grid coverage
+REJECT one duplicated multiplier entry — ValueError: bad row index
+REJECT only the first row in first combination — ValueError: failed integer contradiction
+REJECT added diagonal bin 110 for tile 7 in corner enclosure — AssertionError: (7, 1)

@@ -1,0 +1,10 @@
+Author-side test log, 13 December 2026
+
+Pinned first screen with one extra write of the native batch output
+  completed 6787 enumerated 8400 pending 594 seconds 105.589
+  Matched 3 32-bin setup and list
+  Matched 231 32-bin profiles
+  Matched 6787 mask records
+  Matched all 8400 assignment rows and comparison labels
+Captured raw.txt SHA-256
+  c4beba021c9a053952fa283a753c5cefcad9a3784103fedb0f3144e2f0041e76

@@ -1,0 +1,8 @@
+PASS 1608 vacancies [2, 4, 0, 1, 3] matrices 256 certificates 64 rows 16812
+PASS 2079 vacancies [2, 0, 4, 1, 3] matrices 256 certificates 96 rows 28718
+PASS 3353 vacancies [2, 4, 1, 0, 3] matrices 256 certificates 48 rows 12992
+PASS 6420 vacancies [1, 4, 2, 0, 3] matrices 256 certificates 81 rows 18084
+PASS 76606 rows, 4233 multiplier entries, 289 integer certificates, 1024 matrices
+SHA-256 0877c690033850e8f25dfd6d1f6015f777b64575cdfc368809ae84d59cc50037
+PASS rejected one certificate per case with strictness removed
+PASS original implementation 76606 rows 0877c690033850e8f25dfd6d1f6015f777b64575cdfc368809ae84d59cc50037

@@ -1,0 +1,5 @@
+Gap 15 11 left max 35497413 right min 32898581
+Empty tile 11
+Gap 15 12 left max 35497413 right min 32870665
+Empty tile 4
+PASS 1 assignments eliminated. By comparison label: 0 first screen, 0 second, 1 later.

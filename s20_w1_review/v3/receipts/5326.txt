@@ -1,0 +1,30 @@
+Split tile 4 axis 0 cut 14968133
+Path axis 0 level 4 sign 1 split 1
+tile 1 longitudinal 5000000 5328774 transverse 34990076 35405267 slope 689 low line high direct
+tile 4 longitudinal 14515372 14968133 transverse 42107413 45000000 slope 1129 low direct high line edge 1
+tile 8 longitudinal 24687608 25009274 transverse 44657258 45000000 slope 710 low direct high line edge 2
+tile 13 longitudinal 34695744 35006723 transverse 40357866 45000000 slope 963 low direct high line edge 2
+tile 18 longitudinal 44515895 45000000 transverse 39924984 45000000 slope 986 low direct high line edge 2
+Path result 24
+Path axis 1 level 1 sign -1 split 4
+tile 2 longitudinal 5000000 5441865 transverse 5000000 7127577 slope 814 low line high direct
+tile 0 longitudinal 14995769 15487949 transverse 5000000 7706190 slope 919 low line high direct edge 2
+tile 3 longitudinal 24991606 25436652 transverse 5000000 6244632 slope 919 low line high direct edge 2
+tile 1 longitudinal 34990076 35405267 transverse 5000000 5328774 slope 689 low line high direct edge 2
+tile 4 longitudinal 42107413 45000000 transverse 14515372 14968133 slope 1129 low direct high direct edge 1
+Path result 24
+Path axis 0 level 4 sign 1 split 1
+tile 1 longitudinal 5000000 5313576 transverse 34990668 35349882 slope 668 low line high direct
+tile 4 longitudinal 14968133 15009569 transverse 42084669 45000000 slope 448 low direct high line edge 1
+tile 8 longitudinal 24903668 25009274 transverse 44657481 45000000 slope 448 low direct high line edge 2
+tile 13 longitudinal 34906058 35006064 transverse 40433433 45000000 slope 448 low direct high line edge 2
+tile 18 longitudinal 44790499 45000000 transverse 40214148 45000000 slope 448 low direct high line edge 2
+Path result 24
+Path axis 1 level 1 sign -1 split 4
+tile 2 longitudinal 5000000 5381507 transverse 5000000 7038949 slope 752 low line high direct
+tile 0 longitudinal 14995931 15427737 transverse 5000000 7607226 slope 814 low line high direct edge 2
+tile 3 longitudinal 24991871 25372476 transverse 5000000 6147781 slope 835 low line high direct edge 2
+tile 1 longitudinal 34990668 35349882 transverse 5000000 5313576 slope 668 low line high direct edge 2
+tile 4 longitudinal 42084669 45000000 transverse 14968133 15009569 slope 448 low direct high arm edge 1
+Path result 24
+PASS 1 assignments eliminated. By comparison label: 0 first screen, 0 second, 1 later.

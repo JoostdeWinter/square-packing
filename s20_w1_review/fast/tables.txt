@@ -1,0 +1,2 @@
+PASS 233200 ordered entries, 72 test states across 9 grids
+Table construction only, CPU seconds, original 0.362964, paired 0.091532

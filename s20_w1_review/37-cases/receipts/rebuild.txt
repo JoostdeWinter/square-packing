@@ -1,0 +1,1 @@
+PASS regenerated 4 certificates. Skipped 0 open cases.

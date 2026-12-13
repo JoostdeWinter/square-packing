@@ -1,0 +1,9 @@
+Initial live bins: 24 22 24 24 24
+After step 1 live bins on target: 12
+After step 2 live bins on target: 24
+After step 3 live bins on target: 23
+After step 4 live bins on target: 0
+PASS five-tile obstruction with three excluded points
+PASS removing any one excluded point leaves this deduction inconclusive
+Five-tile applications 14
+Rows 38 42 2278 2353 2389 2421 2468 2561 2590 2618 2619 4320 4321 4326

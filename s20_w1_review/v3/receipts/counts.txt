@@ -1,0 +1,6 @@
+Rows with proof: 8363 of 8400
+Integer fields: total, min, median, max: 2012716 2 225 4550
+Mask pairs present: 3177
+With at least one certificate: 3172
+With all listed rows certified: 3141
+2097119_3145725 listed: 13 certified: 13 rows: 5056 5057 5058 5059 5060 5061 5062 5063 5064 5065 5066 5067 5068

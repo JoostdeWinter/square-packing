@@ -1,0 +1,8 @@
+assignments 8880b7655d9bcb84940789d47edba7ba2e21d61df5d4716810f390734fb117a2 proofs ba159d1fa966e41372c746667d30d97351dc9ac641b8a9f8ac46b817834fb63d
+listed 8400 with certificate 8363 open 37
+assignments 66f27473ca388e91b175437a1ab31151514f3b8173cc227c0727d28503aa15cd proofs 311bbfebe225049208986b6a2b3d2111776db73d3b06814decb8a03bfb19d91f
+listed 37 with certificate 26 open 11
+assignments 4001fbd9627c11fe5c0b2a6e5f3634a89484db7c1a9462a716c5a58e0eb591ce proofs 217e2ff003e65048c757a73cd70efcf74c2fb8cef753a361c3ed4fccbc227ddd
+listed 11 with certificate 11 open 0
+PASS all 8400 listed assignments have a certificate across the three archives.
+This comparison checks handoffs and presence only. Replay each archive separately.

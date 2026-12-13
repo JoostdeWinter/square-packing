@@ -1,0 +1,17 @@
+Split tile 13 axis 0 cut 25040000
+Empty tile 19
+Path axis 0 level 3 sign 1 split 3
+tile 1 longitudinal 5000000 5956058 transverse 30237411 35011954 slope 1972 low direct high line
+tile 5 longitudinal 14965584 15733303 transverse 32547911 35011730 slope 1892 low direct high line edge 2
+tile 10 longitudinal 24948047 25614425 transverse 34391062 35005926 slope 1255 low direct high line edge 2
+tile 12 longitudinal 34249143 35011689 transverse 24990391 25752354 slope 1652 low line high direct edge 1
+tile 17 longitudinal 44066967 45000000 transverse 24992925 28250300 slope 1892 low line high direct edge 2
+Path result 212
+Path axis 1 level 3 sign -1 split 3
+tile 11 longitudinal 5000000 5752506 transverse 32808103 35024165 slope 1098 low direct high line
+tile 14 longitudinal 14993126 15752247 transverse 34418432 35024098 slope 1414 low direct high line edge 2
+tile 12 longitudinal 24990391 25752354 transverse 34249143 35011689 slope 1652 low direct high line edge 2
+tile 10 longitudinal 34391062 35005926 transverse 24948047 25614425 slope 1255 low arm high direct edge 1
+tile 13 longitudinal 44440185 45000000 transverse 25040000 28240128 slope 1176 low direct high direct edge 2
+Path result 212
+PASS 1 assignments eliminated. By comparison label: 0 first screen, 0 second, 1 later.
