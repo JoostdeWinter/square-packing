@@ -1,0 +1,27 @@
+Checks of the path lemma (Paths-v2.md) and the corner argument (11-cases/grid/Corner.md)
+Run in Python (numpy, scipy SLSQP / L-BFGS-B, sympy), 14 December 2026. Output copied verbatim.
+
+G>0 for e < 0.5615528128088303
+monotone identity residual: 0
+phi(2A)-phi(A) - e(1-3e/2-e^2/2)/(1+e^2) min: -1.8725526771540268e-16
+min F(z)-u(z): 0.0
+z^2/4 - F(z)/2 min: -2.1362290870942275e-17
+1/sqrt2-1/2 = 0.20710678118654746
+offset-test-3 margin min: 0.0
+bent arm, 1 tiles: min sum = -1.669e-16   (all at e = 0, zero slopes)
+bent arm, 2 tiles: min sum = -1.929e-16
+bent arm, 3 tiles: min sum = -1.707e-16
+bent arm, 4 tiles: min sum = -2.959e-16
+straight, 5 tiles: min sum = -3.202e-16
+
+Power check (the same search must find negative sums when the hypothesis is loosened):
+path, range <= 1.0*G(e), e>=0.3: arm(2 tiles) 3.291e-09 straight 1.210e-08
+path, range <= 3.0*G(e), e>=0.3: arm(2 tiles) -5.573e-02 straight -1.672e-01
+path, range <= 6.0*G(e), e>=0.3: arm(2 tiles) -8.350e-02 straight -2.505e-01
+
+Corner (row 6431), two arms (2,7) and (19,14,9), Y and slope bounds from the Corner.md table,
+pose lower bounds Y >= K(a) or -0.25a (0 if a > .063), |t27| <= 1, |b| <= .16:
+corner two-arm sum, minimum found: 1.6710587512698646e-06 (at zero slopes)
+inner-tile claim L >= .19(q_- - p_-): min J = -1.5265566588595902e-16
+corner with Y9 <= .95 (invalid premise): minimum found 1.73276951564963e-05
+  -> this loosening did not produce a violation, so the corner search shows no power for that bound.

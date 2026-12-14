@@ -1,0 +1,32 @@
+Layout, number of certified intervals, maximum depth
+base 14 8
+All 22 missing-mark controls passed
+change 0 (10000, 17000) 15 8
+change 0 (9500, 16500) 15 8
+change 0 (9500, 17500) 15 8
+change 0 (9000, 16000) 13 8
+change 0 (9000, 18000) 16 8
+change 0 (6215, 15785) 16 8
+change 0 (6215, 18215) 14 8
+change 1 (10000, 33000) 19 8
+change 1 (9500, 32500) 15 8
+change 1 (9500, 33500) 17 8
+change 1 (9000, 32000) 15 8
+change 1 (9000, 34000) 16 8
+change 1 (6215, 31785) 16 8
+change 1 (6215, 34215) 14 8
+change 20 (40000, 17000) 14 8
+change 20 (40500, 16500) 15 8
+change 20 (40500, 17500) 17 8
+change 20 (41000, 16000) 15 8
+change 20 (41000, 18000) 14 8
+change 20 (43785, 15785) 15 8
+change 20 (43785, 18215) 16 8
+change 21 (40000, 33000) 14 8
+change 21 (40500, 32500) 14 8
+change 21 (40500, 33500) 15 8
+change 21 (41000, 32000) 15 8
+change 21 (41000, 34000) 17 9
+change 21 (43785, 31785) 15 8
+change 21 (43785, 34215) 16 8
+PASS for the base and 28 single-point variants. Blue follows by rotation.

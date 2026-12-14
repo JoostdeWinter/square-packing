@@ -1,0 +1,214 @@
+g++ (Debian 14.2.0-19) 14.2.0
+Mon Dec 14 09:56:01 UTC 2026
+bfc1bdd893130c5bcaa579732e6c71f90994880a855a22dff44bfec0696a07b2  w1a/src/w1a.cpp
+## A
+census: masks per colour 231, pairs 53361, representatives 6787
+  orbit size 1: 3 representatives
+  orbit size 2: 11 representatives
+  orbit size 4: 212 representatives
+  orbit size 8: 6561 representatives
+passA N=20 sweeps=9: dead red masks 0, dead blue masks 0 (of 231)
+passA survivors 138241 (max per representative 505)
+
+real	0m11.838s
+user	0m39.900s
+sys	0m0.155s
+b1605fa7f765be812fd21ea2ef0c2e01aeac84e3579668208750bbb845f5e54c  replay/survivors_A.txt
+2b5fa5fc5f2ba60146870492dc7bea50326070e23926eff6940d39f30ef7c688  replay/counts_A.txt
+A passed
+## B
+progress 1000/138241 1s
+progress 2000/138241 3s
+progress 3000/138241 4s
+progress 4000/138241 5s
+progress 5000/138241 6s
+progress 6000/138241 8s
+progress 7000/138241 9s
+progress 8000/138241 10s
+progress 9000/138241 12s
+progress 10000/138241 13s
+progress 11000/138241 14s
+progress 12000/138241 16s
+progress 13000/138241 17s
+progress 14000/138241 18s
+progress 15000/138241 19s
+progress 16000/138241 20s
+progress 17000/138241 21s
+progress 18000/138241 23s
+progress 19000/138241 24s
+progress 20000/138241 26s
+progress 21000/138241 27s
+progress 22000/138241 28s
+progress 23000/138241 30s
+progress 24000/138241 31s
+progress 25000/138241 32s
+progress 26000/138241 33s
+progress 27000/138241 35s
+progress 28000/138241 36s
+progress 29000/138241 37s
+progress 30000/138241 39s
+progress 31000/138241 40s
+progress 32000/138241 42s
+progress 33000/138241 44s
+progress 34000/138241 45s
+progress 35000/138241 46s
+progress 36000/138241 47s
+progress 37000/138241 48s
+progress 38000/138241 49s
+progress 39000/138241 50s
+progress 40000/138241 51s
+progress 41000/138241 52s
+progress 42000/138241 53s
+progress 43000/138241 54s
+progress 44000/138241 55s
+progress 45000/138241 56s
+progress 46000/138241 57s
+progress 47000/138241 58s
+progress 48000/138241 59s
+progress 49000/138241 60s
+progress 50000/138241 62s
+progress 51000/138241 63s
+progress 52000/138241 64s
+progress 53000/138241 65s
+progress 54000/138241 66s
+progress 55000/138241 67s
+progress 56000/138241 68s
+progress 57000/138241 69s
+progress 58000/138241 70s
+progress 59000/138241 71s
+progress 60000/138241 72s
+progress 61000/138241 73s
+progress 62000/138241 74s
+progress 63000/138241 76s
+progress 64000/138241 77s
+progress 65000/138241 78s
+progress 66000/138241 79s
+progress 67000/138241 80s
+progress 68000/138241 81s
+progress 69000/138241 82s
+progress 70000/138241 83s
+progress 71000/138241 84s
+progress 72000/138241 85s
+progress 73000/138241 86s
+progress 74000/138241 87s
+progress 75000/138241 88s
+progress 76000/138241 89s
+progress 77000/138241 90s
+progress 78000/138241 92s
+progress 79000/138241 93s
+progress 80000/138241 94s
+progress 81000/138241 95s
+progress 82000/138241 96s
+progress 83000/138241 97s
+progress 84000/138241 98s
+progress 85000/138241 99s
+progress 86000/138241 100s
+progress 87000/138241 101s
+progress 88000/138241 102s
+progress 89000/138241 103s
+progress 90000/138241 104s
+progress 91000/138241 105s
+progress 92000/138241 106s
+progress 93000/138241 107s
+progress 94000/138241 108s
+progress 95000/138241 109s
+progress 96000/138241 111s
+progress 97000/138241 111s
+progress 98000/138241 113s
+progress 99000/138241 114s
+progress 100000/138241 115s
+progress 101000/138241 116s
+progress 102000/138241 117s
+progress 103000/138241 118s
+progress 104000/138241 120s
+progress 105000/138241 121s
+progress 106000/138241 122s
+progress 107000/138241 123s
+progress 108000/138241 125s
+progress 109000/138241 126s
+progress 110000/138241 127s
+progress 111000/138241 128s
+progress 112000/138241 129s
+progress 113000/138241 131s
+progress 114000/138241 132s
+progress 115000/138241 133s
+progress 116000/138241 135s
+progress 117000/138241 136s
+progress 118000/138241 137s
+progress 119000/138241 138s
+progress 120000/138241 140s
+progress 121000/138241 141s
+progress 122000/138241 141s
+progress 123000/138241 143s
+progress 124000/138241 143s
+progress 125000/138241 144s
+progress 126000/138241 145s
+progress 127000/138241 146s
+progress 128000/138241 147s
+progress 129000/138241 148s
+progress 130000/138241 149s
+progress 131000/138241 150s
+progress 132000/138241 151s
+progress 133000/138241 152s
+progress 134000/138241 153s
+progress 135000/138241 154s
+progress 136000/138241 155s
+progress 137000/138241 157s
+progress 138000/138241 158s
+pass N=10 S=4 J=6 D=0: input 138241, survivors 16194
+
+real	2m40.281s
+user	10m36.934s
+sys	0m1.621s
+5ef46e200ae143b7d71e68ec9fd21a3537e75dc76baf8e30ffc2cca67ceecdb1  replay/survivors_B.txt
+b9b7586a32d46dd7973cf46193f03affe2fadd68840a5f596819082b64d85c0a  replay/counts_B.txt
+B passed
+## C
+progress 1000/16194 10s
+progress 2000/16194 15s
+progress 3000/16194 22s
+progress 4000/16194 26s
+progress 5000/16194 31s
+progress 6000/16194 36s
+progress 7000/16194 40s
+progress 8000/16194 44s
+progress 9000/16194 47s
+progress 10000/16194 53s
+progress 11000/16194 57s
+progress 12000/16194 63s
+progress 13000/16194 67s
+progress 14000/16194 72s
+progress 15000/16194 76s
+progress 16000/16194 81s
+pass N=20 S=6 J=12 D=0: input 16194, survivors 3522
+
+real	1m26.281s
+user	6m12.800s
+sys	0m0.481s
+5627049d4a3fd334941d08febe3b4aac8e97f7670a9522c1028fbcf225640c20  replay/survivors_C.txt
+34133a671859dc10aa76655a15855379df09f12f0535dcab3637c5f35d4aa9d1  replay/counts_C.txt
+C passed
+## D
+progress 1000/3522 18s
+progress 2000/3522 38s
+progress 3000/3522 54s
+pass N=30 S=7 J=15 D=1: input 3522, survivors 1491
+
+real	1m4.728s
+user	5m22.375s
+sys	0m0.466s
+8b79a666554bc4a73198157cea5b17663b51bc05fc9875c6282faef5e17791de  replay/survivors_D.txt
+20d8c57a3463de78b6f9d48bb19ba93ab06eb4bf4c8eb7952df9c8e561acd376  replay/counts_D.txt
+D passed
+## E
+progress 1000/1491 41s
+pass N=54 S=6 J=18 D=3: input 1491, survivors 403
+
+real	1m3.295s
+user	6m21.212s
+sys	0m0.452s
+2d3ec4834d4cebe5d871d22a0c00d873b7ad12a1596085b9194def6b78420b74  replay/survivors_E.txt
+d7a1edcc15cef3d8bd3c49f62aca25ba53b16eec61dee96ff0811bf10e92847c  replay/counts_E.txt
+E passed
+Mon Dec 14 10:02:35 UTC 2026
+all five results and counts match

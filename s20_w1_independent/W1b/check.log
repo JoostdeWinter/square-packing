@@ -1,0 +1,7 @@
+W1b ZIP SHA-256: b31f616bb3a7c619ec7823ccda685307f519edf25208995a7f18612388d5c4cc
+manifest entries checked: 25 mismatches: 0
+list rows: 8400 | W1b result rows: 8400 | PASS: 8400
+W1a survivors found in list: 403 of 403
+W1b priority flags equal W1a survivors: True
+all W1a survivors PASS in W1b: True
+rows with no-op steps: ['1817']
