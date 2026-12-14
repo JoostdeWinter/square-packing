@@ -1,0 +1,43 @@
+[arith] floor division and corner enclosure with negative coordinates
+[clip] segments and singletons
+[clip] random outer-enclosure property (clip, trim, intersect)
+  points tested 25236
+[ties] exact label ties at bin endpoints (theta = 0 = pi/2)
+  N=10 tie controls done
+  N=20 tie controls done
+  N=54 tie controls done
+[base polygons] walls, assigned mark and nearest-mark rule, random tiles incl. bin endpoints
+  N=10 base polygons: 7535 cases, 0 violations
+  N=20 base polygons: 7692 cases, 0 violations
+  N=30 base polygons: 7707 cases, 0 violations
+  N=54 base polygons: 7680 cases, 0 violations
+[other selected marks]
+  N=10 other-mark exclusion: 14237 cases, 0 violations
+  N=54 other-mark exclusion: 14511 cases, 0 violations
+[separation]
+  N=10 separation: 5095 cases (126 with gap < 0.01), 0 violations
+  N=20 separation: 5471 cases (147 with gap < 0.01), 0 violations
+  N=54 separation: 5508 cases (115 with gap < 0.01), 0 violations
+[known disjoint pairs] touching-free axis-aligned and tilted pairs are never excluded
+  done
+[chords]
+  N=10 chords: direct-vs-formula max |diff| 1.502e-17; lambda cases 46509 violations 0; strip cases 6458 violations 0
+  N=20 chords: direct-vs-formula max |diff| 1.203e-17; lambda cases 47221 violations 0; strip cases 6579 violations 0
+  N=54 chords: direct-vs-formula max |diff| 6.722e-18; lambda cases 47712 violations 0; strip cases 6872 violations 0
+[colour exchange] blue polygons computed directly equal quarter-turns of red ones
+  N=10 compared 2200 polygons: 0 not identical, 0 differ in emptiness, max vertex excursion 0.00 units (1 unit = 1e-5)
+  N=20 compared 4400 polygons: 0 not identical, 0 differ in emptiness, max vertex excursion 0.00 units (1 unit = 1e-5)
+[symmetry] group closure, colour exchange of assignments, orbit representatives
+  assignment transform checks: 0 bad
+[matching] exhaustive enumeration vs brute force, and an omitted-branch control
+  300 random graphs: 0 mismatches; omitted-branch variant differs from brute force in 220 of 220 graphs with matchings
+[positive control] valid 16-tile partial configuration on the side-5 board must survive every pass
+  N=20 S=9 J=0 D=0: true centres outside single-colour polygons 0, matching edges 16/16, joint survives yes
+  N=10 S=4 J=6 D=0: true centres outside single-colour polygons 0, matching edges 16/16, joint survives yes
+  N=20 S=6 J=12 D=0: true centres outside single-colour polygons 0, matching edges 16/16, joint survives yes
+  N=30 S=7 J=15 D=1: true centres outside single-colour polygons 0, matching edges 16/16, joint survives yes
+  N=54 S=6 J=18 D=3: true centres outside single-colour polygons 0, matching edges 16/16, joint survives yes
+[invalid changes] each deliberate error must be caught by the random controls
+  MUT=1 (nearest-mark test uses only the first bin endpoint): 202 violations
+  MUT=2 (separation: boundary half-width 1/2 without the cos(delta/2) factor): 2 violations
+TOTAL FAILURES: 0

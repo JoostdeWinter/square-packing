@@ -1,0 +1,13 @@
+verified 0
+verified 1
+PASS 290 integer certificates, 58 paths and both corner orientations
+Recorded branch conclusions {'path': 41, 'grid': 4, 'coordinate': 2, 'partition': 2, 'tighten': 5, 'fine-path': 4, 'cap': 2, 'squeeze': 1, 'corner': 1}
+Geometry and coverage require the full replay.
+PASS 290 certificates, 76814 rows, 4410 used, SHA-256 1c786f5ef2c2de9b161b5c92ead2f8df56bcaa9d04d3967ca4a3b30526dd3ec2
+Rejected two path tests on the same axis
+Rejected repeated tile in a path
+Rejected missing branch
+Rejected zero multiplier
+Rejected nonexistent row
+PASS same-size same-mtime change invalidates checkpoint and downstream key
+PASS negative controls

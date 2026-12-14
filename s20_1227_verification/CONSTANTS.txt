@@ -1,0 +1,46 @@
+Numerical inputs for the cover and corner specifications
+
+The coordinates of the base marks and their indexing are in each PROOF.md.
+
+For COVERS.md use a tile side of 10,000. For each of red marks 0, 1, 20, 21
+separately, replace that mark (x, y) by (x + sign * dx, y + dy), leaving
+all other marks unchanged. The sign is +1 for x = 5,000 and -1 for
+x = 45,000. Use these seven pairs (dx, dy) one at a time.
+
+    5000      0
+    4500   -500
+    4500    500
+    4000  -1000
+    4000   1000
+    1215  -1215
+    1215   1215
+
+This gives 28 variants in addition to the base cover. Multiply these
+coordinates and offsets by 1,000 for the geometry scale 10^7. Rotate the
+resulting points for the blue set. These are candidate displacements.
+Each cover used needs proof over the whole angular range.
+
+For the coordinate transposition in 11-cases/grid/Corner.md, the zero-based
+permutation in tile order is
+
+    11 1 6 16 4 14 2 9 19 7 12 0 10 17 5 15 3 13 18 8
+
+Check that it is an involution interchanging 7 and 9 and verify the
+premises in both frames from your own regenerated bounds.
+
+Provenance
+
+The specifications/ files are selected, unmodified mathematical notes,
+certificate inputs, metadata and license from JoostdeWinter/square-packing,
+commit a01a436750ce728bb87e968eb0d0ee1996b48a68, directory s20_w1_review.
+Their bytes were checked against that directory's manifest when packaging.
+The extra numerical parameters above were transcribed from the author's
+displacement and corner tables in that same commit (v3/covers.py,
+v3/moved.hpp and 11-cases/grid/corner.py). They are supplied because the
+notes refer to those constants by name. No implementation is supplied.
+The packet was prepared on the author's side. This preparation involved
+prior knowledge of the project and is distinct from the requested check.
+
+In the two planning CSVs, blue_sha256_16 is the first 16 hexadecimal
+digits of the SHA-256 of the 20 blue indices as 20 bytes in order.
+Match by the full assignment. All line numbers start at one.

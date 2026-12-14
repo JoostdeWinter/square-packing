@@ -1,0 +1,12 @@
+Rejected zero weight
+Rejected duplicate row
+Rejected out-of-range row
+Rejected no strict row
+Rejected positive weighted column
+corner False max Y9 175027/500000 tile 2-7 forced by whole boxes False
+Rejected overlapping corner ranges False
+corner True max Y9 874649/2500000 tile 2-7 forced by whole boxes False
+Rejected overlapping corner ranges True
+Rejected same-axis paths
+Rejected repeated path tile
+PASS terminal controls

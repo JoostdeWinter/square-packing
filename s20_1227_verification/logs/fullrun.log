@@ -1,0 +1,69 @@
+Running covers in /workspace/scratch/e28410a605a7/audit/covers
+PASS all 41 representatives, 141 uses
+PASS 53361 ordered mask pairs, 6787 orbits {1: 3, 2: 11, 4: 212, 8: 6561}
+RECALCULATED covers 3.482 seconds
+Running stage1 in /workspace/scratch/e28410a605a7/audit/stage1
+Checked 500 of 6787 pairs
+Checked 1000 of 6787 pairs
+Checked 1500 of 6787 pairs
+Checked 2000 of 6787 pairs
+Checked 2500 of 6787 pairs
+Checked 3000 of 6787 pairs
+Checked 3500 of 6787 pairs
+Checked 4000 of 6787 pairs
+Checked 4500 of 6787 pairs
+Checked 5000 of 6787 pairs
+Checked 5500 of 6787 pairs
+Checked 6000 of 6787 pairs
+Checked 6500 of 6787 pairs
+completed 6787 enumerated 8400 pending 594 seconds 287.211
+RECALCULATED stage1 288.381 seconds
+Running stage2 in /workspace/scratch/e28410a605a7/audit/stage2
+stage2 50 cases checked
+stage2 100 cases checked
+stage2 150 cases checked
+stage2 200 cases checked
+stage2 250 cases checked
+stage2 300 cases checked
+stage2 350 cases checked
+stage2 400 cases checked
+stage2 450 cases checked
+stage2 500 cases checked
+stage2 550 cases checked
+Open 88 of 594
+RECALCULATED stage2 209.784 seconds
+Running endpoint in /workspace/scratch/e28410a605a7/audit/endpoint
+endpoint 10 cases checked
+endpoint 20 cases checked
+endpoint 30 cases checked
+endpoint 40 cases checked
+endpoint 50 cases checked
+endpoint 60 cases checked
+endpoint 70 cases checked
+endpoint 80 cases checked
+PASS all requested outcomes match
+RECALCULATED endpoint 425.326 seconds
+Running final in /workspace/scratch/e28410a605a7/audit/final
+final 10 cases checked
+final 20 cases checked
+final 30 cases checked
+final 40 cases checked
+final 50 cases checked
+final 60 cases checked
+PASS 62 branches for 47 assignments. No open assignments.
+RECALCULATED final 367.183 seconds
+PASS through final in 1294.157 seconds
+All requested stages recomputed.
+Matched 2 covers
+Matched 3 32-bin setup and list
+Matched 231 32-bin profiles
+Matched 6787 mask records
+Matched 4 64-bin setup
+Matched 231 64-bin profiles
+Matched 594 64-bin decisions
+Matched 88 surviving enclosures
+Matched 553 reduction files
+Matched 236 terminal work files
+Matched 1 terminal histories
+PASS 8730 calculation files match the previous fast release
+This comparison checks file equality only.

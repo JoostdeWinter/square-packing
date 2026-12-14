@@ -1,0 +1,12 @@
+1639 606 565 565
+5330 385 382 382
+Totals for 403 assignments {'empty': 360, 'path': 31, 'special': 5, 'mixed': 7}
+Rows 403 empty leaves, path leaves, gap children, special leaves (426, 57, 47, 5)
+grid 1608 E 179/1000 selections 64 rows 16812 used 1176 bad 0
+grid 2079 E 37/200 selections 96 rows 28718 used 1979 bad 0
+grid 3353 E 179/1000 selections 48 rows 12992 used 612 bad 0
+grid 6420 E 179/1000 selections 81 rows 18084 used 466 bad 0
+Row SHA-256 0877c690033850e8f25dfd6d1f6015f777b64575cdfc368809ae84d59cc50037
+corner False max Y9 175027/500000 tile 2-7 forced by whole boxes False
+corner True max Y9 874649/2500000 tile 2-7 forced by whole boxes False
+PASS all requested assignments and analytical leaves

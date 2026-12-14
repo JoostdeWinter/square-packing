@@ -1,0 +1,38 @@
+line,original_row,mask_pair,assignment_id,submitted_stage,submitted_last_tests,result,bins,position_or_angle_merges,angle_windows,grid_refinements
+1,1608,2064383_2097119,c645475861eeb02c,continued,grid,open,-,0,0,0
+2,2079,2064383_4194269,bf12bb3c1b630f74,continued,grid,open,-,0,0,0
+3,3102,2095103_2097143,c131d8449e358924,closed,stripe,empty domain,64,1,0,0
+4,3324,2096127_2096127,faf96909ebb928d7,continued,coordinate,path,120,9,0,0
+5,3353,2096127_2097150,090d26f0d865d408,continued,grid,open,-,0,0,0
+6,3355,2096127_3143679,a186b23789c80557,continued,path,path,120,13,14,0
+7,3385,2096127_3145725,9feb6c9e40154855,continued,partition,open,-,0,0,0
+8,3441,2096127_3932157,35634b73de06138d,continued,tighten,empty domain,120,13,34,1
+9,4002,2096895_2097150,91484b4df22f27fd,continued,tighten,empty domain,120,5,0,0
+10,4120,2096895_3932157,89368e30809b15b0,continued,path tighten,path,120,9,0,0
+11,5040,2097119_3145663,14ec6ed199d9c832,continued,path,path,120,9,0,0
+12,5046,2097119_3145663,3518b47101000371,continued,fine-path,open,-,0,0,0
+13,5114,2097119_3932095,9bd6bb556c46fad4,continued,path path,gap split,120,11,0,0
+14,5266,2097119_4186047,57e3969c3665e1ec,continued,cap,empty domain,120,13,28,1
+15,5612,2097143_3145719,0700e042a11cc461,closed,turns,empty domain,64,6,0,0
+16,5619,2097143_3145725,05e373ca474a2a86,continued,partition path,open,-,0,0,0
+17,5696,2097143_3932151,1df2faedfb961d4f,continued,path path path path,path,64,12,14,0
+18,5703,2097143_3932157,1128b979d3517ec7,continued,cap squeeze,empty domain,120,13,51,0
+19,5820,2097143_4184063,40790601d11d7f29,closed,local,path,64,2,0,0
+20,5828,2097143_4185855,4fab4c8e7d1444ae,continued,path,path,64,5,0,0
+21,5838,2097143_4186103,0bd83cee43c950ad,continued,path path path path,path,64,6,0,0
+22,5871,2097143_4193023,b37ae7d72efc7d68,closed,stripe,empty domain,64,4,0,0
+23,5873,2097143_4193271,9a8c58a8df0e8c59,closed,stripe,empty domain,64,2,0,0
+24,6420,2097150_2097150,90fdcc63a80dd758,continued,grid,open,-,0,0,0
+25,6431,2097150_3145725,8213931768562193,continued,corner,open,-,0,0,0
+26,6469,2097150_3669759,2cfbb1ec5510ec39,closed,combine,empty domain,120,2,0,0
+27,6515,2097150_3930111,8703264e68beaaa4,continued,path,path,120,13,25,0
+28,6525,2097150_3931903,fed142a25afcf533,continued,path path path,path,120,13,14,0
+29,6543,2097150_3932151,5a0e37f50a7a3161,continued,coordinate path path,open,-,0,0,0
+30,6723,2097150_4184063,1d896e9d9ad44b6e,continued,tighten,open,-,0,0,0
+31,6741,2097150_4185855,b435f841908ece00,continued,path path,open,-,0,0,0
+32,7786,3930111_3932151,6d7495f59ba7a8d6,closed,local,empty domain,64,5,0,0
+33,7857,3931903_3932151,b3f2d8dd1ec05db7,closed,combine,empty domain,64,12,14,0
+34,7915,3932095_4128759,c134682528ef0ce4,closed,combine,empty domain,120,6,0,0
+35,7945,3932151_3932151,49377f76098c1e2e,closed,combine,gap split,120,22,0,0
+36,7954,3932151_4184063,a1d9882a5f4238c2,closed,stripe,empty domain,64,3,0,0
+37,7956,3932151_4185855,49e747b8729713f5,closed,combine,gap split,120,13,0,0

@@ -1,0 +1,47 @@
+Running /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B
+Layout, number of certified intervals, maximum depth
+base 14 8
+All 22 missing-mark controls passed
+change 0 (10000, 17000) 15 8
+change 0 (9500, 16500) 15 8
+change 0 (9500, 17500) 15 8
+change 0 (9000, 16000) 13 8
+change 0 (9000, 18000) 16 8
+change 0 (6215, 15785) 16 8
+change 0 (6215, 18215) 14 8
+change 1 (10000, 33000) 19 8
+change 1 (9500, 32500) 15 8
+change 1 (9500, 33500) 17 8
+change 1 (9000, 32000) 15 8
+change 1 (9000, 34000) 16 8
+change 1 (6215, 31785) 16 8
+change 1 (6215, 34215) 14 8
+change 20 (40000, 17000) 14 8
+change 20 (40500, 16500) 15 8
+change 20 (40500, 17500) 17 8
+change 20 (41000, 16000) 15 8
+change 20 (41000, 18000) 14 8
+change 20 (43785, 15785) 15 8
+change 20 (43785, 18215) 16 8
+change 21 (40000, 33000) 14 8
+change 21 (40500, 32500) 14 8
+change 21 (40500, 33500) 15 8
+change 21 (41000, 32000) 15 8
+change 21 (41000, 34000) 17 9
+change 21 (43785, 31785) 15 8
+change 21 (43785, 34215) 16 8
+PASS for the base and 28 single-point variants. Blue follows by rotation.
+Running g++ -std=c++20
+Adjusted direct proofs [1639, 5330]
+Running /workspace/scratch/e28410a605a7/strict403/geometry 4120
+Totals for 403 assignments {'empty': 360, 'path': 31, 'mixed': 7, 'special': 5}
+Rows 403 empty leaves, path leaves, gap children, special leaves (426, 57, 47, 5)
+grid 1608 E 179/1000 selections 64 rows 16812 used 1176 bad 0
+grid 2079 E 37/200 selections 96 rows 28718 used 1979 bad 0
+grid 3353 E 179/1000 selections 48 rows 12992 used 612 bad 0
+grid 6420 E 179/1000 selections 81 rows 18084 used 466 bad 0
+Row SHA-256 0877c690033850e8f25dfd6d1f6015f777b64575cdfc368809ae84d59cc50037
+corner False max Y9 175027/500000 tile 2-7 forced by whole boxes False
+corner True max Y9 874649/2500000 tile 2-7 forced by whole boxes False
+PASS all requested assignments and analytical leaves
+COMPLETED assuming coverage

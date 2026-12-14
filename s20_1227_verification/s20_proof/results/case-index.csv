@@ -1,0 +1,104 @@
+mask_pair_for_focus,assignment_id,after_reduction,branch,last_test,events
+1048575_2064383,fc53985d0d696981,closed,,repeat,
+1048575_2097119,17e2f0acb1b3d2af,closed,,repeat,
+2064383_2097119,7d10633491d52df9,continued,whole,path,path
+2064383_2097119,c645475861eeb02c,continued,whole,grid,squeeze tighten trim cap pr1 pr2 pr3 grid height0 grid height1 grid
+2064383_2097150,7ea992c5ac2edd1c,closed,,repeat,
+2064383_4192223,0ba47581de3c6c36,continued,whole,path,path
+2064383_4192223,68adbdc0834d9933,continued,whole,path,squeeze tighten trim cap path
+2064383_4194269,b7a56cbdb6d0d53e,continued,whole,path,squeeze tighten path
+2064383_4194269,bf12bb3c1b630f74,continued,whole,grid,squeeze tighten trim cap pr1 pr2 fine3 fine3 pr4 grid
+2088959_2097119,a0445183243cb2f5,closed,,marks,
+2088959_4192223,9dacfddc1e9ff923,closed,,repeat,
+2088959_4193215,de3cd64e1834ec85,closed,,repeat,
+2095103_2097143,c131d8449e358924,closed,,stripe,
+2095103_3932151,3b65fbd390ae3033,closed,,stripe,
+2096127_2096127,faf96909ebb928d7,continued,whole,coordinate,squeeze tighten trim cap slice path slice slice path slice path
+2096127_2096895,26c936b6ae261ccd,closed,,marks,
+2096127_2097150,090d26f0d865d408,continued,whole,grid,squeeze tighten trim cap pr1 fine1 fine1 pr3 grid
+2096127_3143679,a186b23789c80557,continued,whole,path,squeeze tighten path
+2096127_3145725,9feb6c9e40154855,continued,whole,partition,squeeze tighten trim cap fine2 fine2 sector0 path sector1 path sector2 path sector3 path sector4 path sector5 path
+2096127_3930111,fb327bfc70b2e40a,continued,15_13,path,path
+2096127_3931647,81bbafd83bedeadf,closed,,repeat,
+2096127_3932151,91995bfd70a2c18c,closed,,stripe,
+2096127_3932157,35634b73de06138d,continued,15_13,tighten,squeeze tighten
+2096127_4185855,b14c7455efa2558f,closed,,stripe,
+2096127_4193277,fb338a46d3592432,continued,whole,fine-path,squeeze tighten trim cap pr1 fine1 path
+2096895_2097150,91484b4df22f27fd,continued,whole,tighten,squeeze tighten
+2096895_3145725,600bf526e336bdb2,continued,whole,path,squeeze tighten path
+2096895_3932151,4aad0711f6d7753c,closed,,stripe,
+2096895_3932157,89368e30809b15b0,continued,0_5,path,path
+2096895_3932157,89368e30809b15b0,continued,9_5,tighten,squeeze tighten
+2096895_3932158,5bd5af575710a28a,closed,,combine,
+2096895_4128766,d65e9e6c0112c832,closed,,marks,
+2096895_4186109,a8a89f1863d13adc,closed,,combine,
+2096895_4193215,c28f052dc8825ef6,continued,whole,tighten,squeeze tighten
+2097119_3145663,14ec6ed199d9c832,continued,whole,path,squeeze tighten trim path
+2097119_3145663,3518b47101000371,continued,whole,fine-path,squeeze tighten trim cap fine2 fine2 path
+2097119_3145719,982a70027211c5d3,closed,,marks,
+2097119_3145725,8d6a522e3b20c3a1,continued,whole,path,path
+2097119_3932095,3a3013444247fb94,closed,,repeat,
+2097119_3932095,9bd6bb556c46fad4,continued,15_12,path,path
+2097119_3932095,9bd6bb556c46fad4,continued,15_13,path,squeeze tighten path
+2097119_3932151,1ea7ad1280a4ba21,closed,,repeat,
+2097119_4186047,57e3969c3665e1ec,continued,15_12,cap,squeeze tighten trim cap
+2097119_4193215,67f5d0a93ab428fa,continued,whole,path,squeeze tighten path
+2097119_4193215,a92812517e908a29,continued,whole,path,squeeze tighten trim cap path
+2097143_3145719,0700e042a11cc461,closed,,turns,
+2097143_3145725,05e373ca474a2a86,continued,0_4,partition,squeeze tighten trim cap fine2 fine2 tail0 tail1 tail2 path tail3 path central central central path
+2097143_3145725,05e373ca474a2a86,continued,9_4,path,path
+2097143_3931903,4d6e4fd543c6f1c5,closed,,joint,
+2097143_3932151,1df2faedfb961d4f,continued,0_14,path,path
+2097143_3932151,1df2faedfb961d4f,continued,0_19,path,path
+2097143_3932151,1df2faedfb961d4f,continued,0_4,path,path
+2097143_3932151,1df2faedfb961d4f,continued,0_9,path,path
+2097143_3932157,1128b979d3517ec7,continued,0_4,cap,squeeze tighten trim cap
+2097143_3932157,1128b979d3517ec7,continued,9_4,squeeze,squeeze
+2097143_4063223,b1d1eeacb1bca92a,closed,,stripe,
+2097143_4161527,f1556ae4edab6d3b,closed,,stripe,
+2097143_4184063,40790601d11d7f29,closed,,local,
+2097143_4185855,4fab4c8e7d1444ae,continued,7_4,path,path
+2097143_4186103,0bd83cee43c950ad,continued,0_14,path,path
+2097143_4186103,0bd83cee43c950ad,continued,0_19,path,path
+2097143_4186103,0bd83cee43c950ad,continued,0_4,path,path
+2097143_4186103,0bd83cee43c950ad,continued,0_9,path,path
+2097143_4193023,b37ae7d72efc7d68,closed,,stripe,
+2097143_4193271,9a8c58a8df0e8c59,closed,,stripe,
+2097147_2097150,19168f96f06fcee5,closed,,combine,
+2097150_2097150,90fdcc63a80dd758,continued,whole,grid,squeeze tighten trim cap fine1 fine1 grid
+2097150_3145725,8213931768562193,continued,whole,corner,squeeze tighten trim cap fine2 fine2 corner
+2097150_3669759,2cfbb1ec5510ec39,closed,,combine,
+2097150_3930111,8703264e68beaaa4,continued,whole,path,squeeze tighten path
+2097150_3931135,d0b5ddb65bd43020,continued,whole,path,path
+2097150_3931903,fed142a25afcf533,continued,6_4,path,path
+2097150_3931903,fed142a25afcf533,continued,7_4,path,squeeze tighten path
+2097150_3931903,fed142a25afcf533,continued,8_4,path,squeeze path
+2097150_3932095,0abfe4bb2dc66ecf,closed,,combine,
+2097150_3932143,65cae9fc1f8d7e3c,closed,,stripe,
+2097150_3932151,5a0e37f50a7a3161,continued,6_4,coordinate,squeeze tighten trim cap slice path slice
+2097150_3932151,5a0e37f50a7a3161,continued,7_4,path,path
+2097150_3932151,5a0e37f50a7a3161,continued,8_4,path,path
+2097150_4161279,c9631480c5fbb4c8,closed,,repeat,
+2097150_4184063,1d896e9d9ad44b6e,continued,15_13,tighten,squeeze tighten
+2097150_4185087,e35815ae6bd71df1,continued,whole,path,path
+2097150_4185855,b435f841908ece00,continued,6_4,path,squeeze tighten path
+2097150_4185855,b435f841908ece00,continued,7_4,path,squeeze tighten trim cap path
+3866623_4159487,b07c27a5798573ef,closed,,repeat,
+3930111_3932151,6d7495f59ba7a8d6,closed,,local,
+3931903_3932151,b3f2d8dd1ec05db7,closed,,combine,
+3932095_4127743,7a1a2406ac10f070,closed,,stripe,
+3932095_4128735,62e9e0ba35606cf3,closed,,marks,
+3932095_4128759,c134682528ef0ce4,closed,,combine,
+3932151_3932151,49377f76098c1e2e,closed,,combine,
+3932151_4184063,a1d9882a5f4238c2,closed,,stripe,
+3932151_4185855,49e747b8729713f5,closed,,combine,
+4120575_4161471,dc0f4cde2c2cd215,closed,,repeat,
+4127743_4159487,4f3c929fc438bf17,continued,whole,path,squeeze tighten path
+4127743_4159487,77f307cb0d6eea01,continued,whole,path,path
+4128511_4161471,cc99a39946324605,continued,whole,path,squeeze tighten path
+4128735_4161471,2050aca7f6a748bc,continued,whole,path,squeeze tighten path
+4128735_4161471,63a8dc0560932928,continued,whole,fine-path,squeeze tighten trim cap pr1 fine1 path
+4128735_4161471,76fef3bd19c6087c,continued,whole,path,path
+4128735_4161471,8c8ca0f15b5c4a13,continued,whole,path,path
+4128735_4161471,92a879d217e366c0,continued,whole,fine-path,squeeze tighten trim cap pr1 fine1 path
+4128735_4161471,e5f73ed4298a4ae0,continued,whole,path,squeeze tighten path
