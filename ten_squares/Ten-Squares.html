@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten squares, two separate families</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#172e3e;--muted:#43586a;--teal:#086956;--rust:#aa431d;--line:#c5d3d5;--light:#eff6f4}
+body{margin:0;color:var(--ink);background:#e8eeed;font:17px/1.5 Georgia,"Liberation Serif",serif}
+main{max-width:900px;margin:auto}section{padding:42px 54px 40px;background:#fff;margin:18px auto;position:relative}
+header,footer,h1,h2,h3,.sans,dt,.num,button,output,label,table,figcaption,.eyebrow,nav{font-family:"IBM Plex Sans",Arial,sans-serif}
+header,footer{font-size:12px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);gap:10px}
+header{border-top:3px solid var(--ink);padding:10px 0 0;letter-spacing:1.1px;font-weight:bold;text-transform:uppercase}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:9px}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.1}h1{font-size:45px;margin:29px 0 14px}h2{font-size:30px;margin:22px 0 15px}h3{font-size:19px;color:var(--teal);margin:18px 0 6px;letter-spacing:-.01em}
+p{margin:8px 0}strong{font-weight:bold}i,var{font-family:Georgia,"Liberation Serif",serif;font-style:italic}
+.eq{font:17px/1.45 Georgia,"Liberation Serif",serif;text-align:center;padding:5px 3px;margin:7px 0;background:#f3f6f7;font-variant-numeric:lining-nums tabular-nums;overflow-wrap:anywhere}
+.lead{font-size:21px;line-height:1.34}.intro{font-size:18px}.note{border-left:3px solid var(--teal);background:var(--light);padding:11px 15px;margin-top:12px}
+a{color:var(--teal);text-underline-offset:2px}.small{font-size:14.5px;line-height:1.35;color:var(--muted)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+figure{margin:10px 0 6px}svg{display:block;width:100%;margin:auto}svg.plot{max-width:310px}figcaption{text-align:left;color:var(--muted);font-size:14px;line-height:1.36}figcaption b{font-size:16px;display:block;margin:4px 0 3px;color:var(--ink)}
+table{font-size:15px;line-height:1.32;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;border-bottom:1px solid var(--line);padding:6px 6px}th{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+sub,sup{line-height:0;font-size:.73em}.controls{margin-top:13px;border-top:1px solid var(--line);padding:10px 0 0}
+label{display:grid;grid-template-columns:6.4em auto 3.1em;align-items:center;gap:6px;font-size:13px;font-weight:600;line-height:2;color:var(--muted)}
+output{text-align:right;font-size:12px}input{width:100%;accent-color:var(--teal);min-width:40px;margin:0}button{background:white;border:1px solid #79969b;color:var(--ink);font-weight:bold;padding:7px 9px;border-radius:4px;cursor:pointer;margin:8px 4px 6px 0;font-size:13px}button:hover{background:#edf4f2}
+.eyebrow{font-size:13px;color:var(--teal);font-weight:bold;letter-spacing:.8px;text-transform:uppercase} .key{color:var(--rust)}
+.sourcelist p{margin:6px 0}.figside{display:grid;grid-template-columns:255px 1fr;align-items:center;gap:18px}.figside p{margin:5px 0}
+@media(max-width:680px){section{padding:22px 18px;margin:10px auto}h1{font-size:36px}header{font-size:10px}.row,.figside{grid-template-columns:1fr;gap:10px}.figside svg{max-width:280px}td,th{font-size:13px;padding:4px}body,.eq{font-size:16px}footer{font-size:11px}}
+@page{size:A4;margin:0}
+@media print{body{background:white;font:17px/1.39 "Liberation Serif",serif}main{max-width:none}section{margin:0;padding:40px 56px 52px;height:297mm;break-after:page;print-color-adjust:exact;-webkit-print-color-adjust:exact}section:last-child{break-after:auto}
+footer{position:absolute;bottom:32px;left:56px;right:56px}h1{font-size:40px}h2{font-size:27px}h3{font-size:18px;margin-top:16px}.controls,.screen{display:none!important}.eq{font-size:17.5px;line-height:1.4;padding:5px;margin:7px 0}.lead{font-size:20px}.intro{font-size:17px}.small{font-size:14px}svg.plot{max-width:296px}section:nth-of-type(3){font-size:16px;line-height:1.36}section:nth-of-type(n+4){font-size:17.5px;line-height:1.41}section:nth-of-type(7){font-size:17px;line-height:1.36}.row{gap:26px}header{font-size:11px}p{orphans:1;widows:1}figcaption{font-size:13.6px}}
+</style></head>
+<body><main>
+<section>
+<header><span>Square packing &nbsp; / &nbsp; Research note</span><span>15 December 2026</span></header>
+<h1>Ten squares, two separate families</h1>
+<p class="lead">Can you continuously turn the left packing into the right one while keeping all ten unit squares inside a smallest possible box?</p>
+<p class="intro"><b>No.</b> The single diamond is locked in place on the left. On the right, two opposite corner squares can each turn through a full 90° while the other eight stay fixed. A continuous transition between the two pictures requires extra room.</p>
+<div class="row">
+<figure><svg id="one" class="plot" viewBox="-5 -5 360 360" role="img" aria-label="One diamond locked by four neighboring vertices. Five outer squares can slide."></svg>
+<figcaption><b>A &nbsp; The isolated family</b>Five orange squares slide. The four dots on the diamond mark the contacts that lock the other five squares together.</figcaption>
+<div class="controls" id="ca"><div class="eyebrow">Move the five outer squares</div><div id="ra"></div><button id="symmetric">Symmetric</button><button id="limit">Slide to the limit</button><button id="reset">Reset</button><p class="small sans">The controls share the available space. Moving T changes the range of its neighbors.</p></div></figure>
+<figure><svg id="two" class="plot" viewBox="-5 -5 360 360" role="img" aria-label="Two central diamonds with two independently rotating corner squares."></svg>
+<figcaption><b>B &nbsp; A family with two independent turns</b>Turning the orange squares by 45° gives the three- and four-diamond examples. A turn of 90° returns a square to its original pose.</figcaption>
+<div class="controls" id="cb"><div class="eyebrow">Turn either corner</div><div id="rb"></div><button id="none">2 diamonds</button><button id="plus">3 diamonds</button><button id="both">4 diamonds</button><button id="peak">Tightest turn</button><p class="small sans" id="clearance"></p></div></figure>
+</div>
+<h3>Abstract</h3>
+<p>Let <i>q</i> = 1/√2 and <i>L</i> = 3 + <i>q</i>, the known optimum for ten squares. We identify a whole connected component of the optimal packing space and describe it by five real parameters. We prove that it remains separated from family B even if the side increases to <i>L</i> + 10<sup>−6</sup>. This holds after forgetting labels and identifying all eight box symmetries.</p>
+<p>The proof uses four vertices, two projections and bounds on the positions of five sliders. It allows arbitrary rotations. Stromquist’s Figure 1 already shows these arrangements, with different slider positions. The proposed result concerns the motions between them. Page 7 gives a path between the families with extra room. The total number of components remains open here.</p>
+<div class="note"><b>Scope.</b> This is a candidate proof for review. It uses the known value of <i>s</i>(10) only to call these packings optimal. The separation argument stands independently of that value and of the proposed 17-square theorem.</div>
+<footer><span>Reconfiguration of ten unit squares</span><span>1 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>01 &nbsp; / &nbsp; Constructions</span><span>Exact coordinates</span></header>
+<h2>Which squares can move?</h2>
+<p>Write <i>a</i> = 1 + <i>q</i>, <i>b</i> = 2 + <i>q</i>, <i>d</i> = 1 + <i>q</i>/2. Use the box [0, <i>L</i>]², with the origin at bottom left. All squares are closed, have unit side, and may touch. Angles are taken modulo π/2. For upright squares the table gives the <b>lower left</b> corner.</p>
+<div class="figside"><svg id="key" class="plot" viewBox="-5 -5 360 360" role="img" aria-label="Named squares of family A"></svg>
+<table><thead><tr><th>Square</th><th>Position in family A</th></tr></thead><tbody>
+<tr><td>A, C</td><td>(0, 0), &nbsp;(<i>a</i>, <i>a</i>)</td></tr>
+<tr><td>B, H</td><td>(<i>a</i>, 0), &nbsp;(0, <i>a</i>)</td></tr>
+<tr><td>D</td><td>Center (<i>d</i>, <i>d</i>), angle π/4</td></tr>
+<tr><td>G, E</td><td>(<i>b</i>, <i>g</i>), &nbsp;(<i>b</i>, 1 + <i>r</i>)</td></tr>
+<tr><td>F, N</td><td>(<i>f</i>, <i>b</i>), &nbsp;(1 + <i>s</i>, <i>b</i>)</td></tr>
+<tr><td>T</td><td>(<i>b</i> − <i>u</i>, <i>b</i> − <i>v</i>)</td></tr></tbody></table></div>
+<p>Set <i>u</i> = max(<i>w</i>, 0) and <i>v</i> = max(−<i>w</i>, 0). The complete parameter domain we will prove for this component is</p>
+<div class="eq">0 ≤ <i>g</i> ≤ <i>r</i> ≤ <i>q</i> − <i>v</i>, &emsp; 0 ≤ <i>f</i> ≤ <i>s</i> ≤ <i>q</i> − <i>u</i>. &emsp; (1)</div>
+<p><b>Feasibility.</b> D occupies |<i>x</i> − <i>y</i>| ≤ <i>q</i>, 2 ≤ <i>x</i> + <i>y</i> ≤ 2<i>a</i>. The squares A, C, B, H meet its four faces at their midpoints. The two outer strips <i>x</i> ≥ <i>b</i> and <i>y</i> ≥ <i>b</i> clear D. Condition (1) orders G, E, T vertically and F, N, T horizontally. T stays in at least one of the strips, clearing C. The other upright squares have disjoint interiors by their coordinate ranges.</p>
+<h3>Family B &nbsp;·&nbsp; Two complete rotations</h3>
+<p>Keep B and H. Set G, E, F, N as above with <i>g</i> = <i>r</i> = <i>f</i> = <i>s</i> = 0. Put two diamonds at centers (1.5, 1.5) and (1.5 + <i>q</i>, 1.5 + <i>q</i>). They share an edge. Their strip |<i>x</i> − <i>y</i>| ≤ <i>q</i> clears all six upright squares.</p>
+<p>In the southwest corner place a square at angle θ ∈ [−π/4, π/4] with center (<i>h</i>, <i>h</i>), where <i>h</i> = (cos θ + |sin θ|)/2. It touches both walls. Its largest <i>x</i> + <i>y</i> is</p>
+<div class="eq">2 cos θ + |sin θ| ≤ √5 &lt; 3 − <i>q</i> = min<sub>lower diamond</sub> (<i>x</i> + <i>y</i>).</div>
+<p>Each coordinate is at most √2 &lt; <i>a</i>, so the upright squares also clear it. Repeat at the northeast corner by a half-turn, choosing the angle independently. The endpoint poses at ±π/4 coincide. Thus the whole pair of orientation circles is feasible. A corner diamond can also slide along the diagonal from distance <i>q</i> from both walls to distance 1.5 − <i>q</i>, where it joins the row edge to edge.</p>
+<p><b>A consequence for labeled squares.</b> Reading the orientations of the two corner labels defines a continuous map from the whole labeled packing space to a torus. The construction provides a continuous right inverse. The torus is therefore a retract. This statement keeps the box axes fixed.</p>
+<footer><span>Each 90° turn is one loop in the orientation of a square.</span><span>2 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>02 &nbsp; / &nbsp; Method</span><span>A neighborhood with no exit</span></header>
+<h2>How to rule out every escape path</h2>
+<p>Fix a side <i>S</i> = <i>L</i> + ε with 0 ≤ ε ≤ 10<sup>−6</sup>. For now label the squares as in family A. A pose is a center and an angle. We put a closed neighborhood around the family and show that every feasible packing in it satisfies all its defining bounds <em>strictly</em>. Thus a continuous motion cannot cross its boundary.</p>
+<h3>The neighborhood</h3>
+<p>Measure every center from the lower left of the box, except where specified. Each coordinate has its own tolerance. Distances of angles are in radians, modulo π/2.</p>
+<table><thead><tr><th>Square</th><th>Allowed center</th><th>Allowed tilt</th></tr></thead><tbody>
+<tr><td>A, B, C, H, D</td><td>Within .01 of each nominal coordinate on page 2</td><td>Within .01 of nominal</td></tr>
+<tr><td>G, E</td><td>|<i>x</i> − (<i>b</i> + ½)| ≤ .01. The <i>y</i> intervals are<br>[.5, .5 + <i>q</i>] and [1.5, 1.5 + <i>q</i>], each extended by .03 at both ends.</td><td>Within .01 of upright</td></tr>
+<tr><td>F, N</td><td>Swap <i>x</i> and <i>y</i> in the preceding row.</td><td>Within .01 of upright</td></tr>
+<tr><td>T</td><td>Both distances to the top and right walls ≤ 1.3</td><td>Any angle</td></tr>
+</tbody></table>
+<h3>A wall estimate that allows sliding</h3>
+<p>Suppose a right-wall square of tilt λ has gap <i>j</i> ≥ 0 to that wall. At a height <i>Y</i> at least .03 inside the vertical span of its actual left edge, the left edge has coordinate</p>
+<div class="eq"><i>x</i><sub>left</sub>(<i>Y</i>) ≤ <i>b</i> + ε − ℓ, &emsp; ℓ = <i>j</i> + .02 |λ|. &emsp; (2)</div>
+<p>Indeed, the leftmost vertex is at <i>S</i> − <i>j</i> − cos λ − |sin λ|. The left edge has horizontal displacement |tan λ| per unit height. Measured from the other end its coordinate is at most <i>S</i> − <i>j</i> − cos λ − .03 |tan λ|. Use 1 − cos λ ≤ .005 |λ| for |λ| ≤ .01. Reflection gives the same estimate at the top wall.</p>
+<div class="figside"><svg id="samples" viewBox="0 0 248 185" role="img" aria-label="Two test heights on the shared face of C and E and two test positions on the shared face of C and N"></svg>
+<div><h3>Where to compare edges</h3>
+<p>For C against E use <i>Y</i> = <i>a</i> + .08 or <i>a</i> + .21. For C against N use the same two choices for <i>X</i>. For B against G use <i>Y</i> = .85. Reflect for H against F.</p>
+<p>The shorter common span has length 1 − <i>q</i> &gt; .292. Each sample has nominal margin ≥ .08. Sliding beyond the nominal interval costs ≤ .03 and rotation costs &lt; .008 per vertex. The remaining margin exceeds .03.</p></div></div>
+<p>Both facing edges cross the sample line. Their order follows from their nominal locations and the tolerances, so the inner square’s right edge cannot pass the outer square’s left edge. This comparison requires no assumption that the edges touch.</p>
+<footer><span>All decimal constants in the proof denote exact rationals.</span><span>3 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>03 &nbsp; / &nbsp; Proof</span><span>Two projections</span></header>
+<h2>Four points lock the diamond</h2>
+<p>Write <b>n</b> = (<i>n</i>₁, <i>n</i>₂) = (cos(π/4 + φ), sin(π/4 + φ)) and <b>m</b> = (<i>n</i>₂, −<i>n</i>₁) for D’s two unit normals. Put <i>K</i> = <i>n</i>₁ + <i>n</i>₂. Both positive components lie in [.69, .72], and <i>qK</i> = cos φ. Denote the actual inward vertices by <i>P</i><sub>A</sub>, <i>P</i><sub>C</sub>, <i>P</i><sub>B</sub>, <i>P</i><sub>H</sub>. Their nominal positions are (1, 1), (<i>a</i>, <i>a</i>), (<i>a</i>, 1), (1, <i>a</i>).</p>
+<div class="eq"><b>n</b> · (<i>P</i><sub>C</sub> − <i>P</i><sub>A</sub>) ≥ 1, &emsp; <b>m</b> · (<i>P</i><sub>B</sub> − <i>P</i><sub>H</sub>) ≥ 1. &emsp; (3)</div>
+<p>Indeed, measured from D’s center, each vertex projection differs from its nominal value by less than .05. The vertex moves by at most √2 · .01 + .01/√2, the center by √2 · .01, and the normal contributes at most .5 · .01. The transverse projection is therefore strictly inside (−.5, .5). To avoid D’s interior the vertex must lie on or beyond the same face as before.</p>
+<h3>A and C &nbsp;·&nbsp; The first pair</h3>
+<p>If A has tilt α and wall gaps <i>j</i>₁, <i>j</i>₂, its upper right vertex has coordinates cos α + max(0, −sin α) + <i>j</i>₁ and cos α + max(0, sin α) + <i>j</i>₂. Hence</p>
+<div class="eq"><b>n</b> · <i>P</i><sub>A</sub> ≥ <i>K</i> + .67 |α| + .69 (<i>j</i>₁ + <i>j</i>₂).</div>
+<p>Here |sin α| ≥ .999 |α|. Write <i>P</i><sub>C</sub> = (<i>x</i>, <i>y</i>) and let β be C’s tilt. Equation (2) bounds the right and top faces, giving</p>
+<div class="eq"><i>x</i> ≤ <i>b</i> + ε − ℓ<sub>E</sub> − sec β + (<i>Y</i> − <i>y</i>) tan β,<br>
+<i>y</i> ≤ <i>b</i> + ε − ℓ<sub>N</sub> − sec β − (<i>X</i> − <i>x</i>) tan β.</div>
+<p>For β ≥ 0 take <i>Y</i> = <i>a</i> + .08, <i>X</i> = <i>a</i> + .21. For β &lt; 0 swap them. Each vertex coordinate is within .02 of nominal. The smaller offset is ≤ .10, the larger ≥ .19. Since .69 · .19 − .72 · .10 &gt; .055,</p>
+<div class="eq"><b>n</b> · <i>P</i><sub>C</sub> ≤ (<i>a</i> + ε)<i>K</i> − .055 |β| − .69 (ℓ<sub>E</sub> + ℓ<sub>N</sub>).</div>
+<h3>B and H &nbsp;·&nbsp; The second pair</h3>
+<p>Write <i>P</i><sub>B</sub> = (<i>x</i>, <i>y</i>) and let γ be B’s tilt. Now <i>x</i> ≤ <i>b</i> + ε − ℓ<sub>G</sub> − sec γ + (.85 − <i>y</i>) tan γ and <i>y</i> ≥ cos γ + max(0, −sin γ). Here .13 ≤ <i>y</i> − .85 ≤ .17.</p>
+<div class="eq"><b>m</b> · <i>P</i><sub>B</sub> ≤ <i>n</i>₂(<i>a</i> + ε) − <i>n</i>₁ − .055 |γ| − .69 ℓ<sub>G</sub>.</div>
+<p>For γ ≥ 0 the loss coefficient is at least .69 · .13 − .72 · .005. For γ &lt; 0 it is at least .69 · .999 − .72 · (.17 · 1.001 + .005). Both exceed .055. Reflect in <i>x</i> = <i>y</i> and interchange <i>n</i>₁, <i>n</i>₂ to bound −<b>m</b> · <i>P</i><sub>H</sub> using F.</p>
+<footer><span>Each projection uses the actual orientation of D.</span><span>4 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>04 &nbsp; / &nbsp; Proof</span><span>From local inequalities to separation</span></header>
+<h2>Closing the last way out</h2>
+<p>Combining each pair on page 4 with (3) gives the same inequality, with <i>R</i> the sum of its nonnegative loss terms, including gaps and absolute tilts.</p>
+<div class="eq">1 + <i>R</i> ≤ (<i>q</i> + ε)<i>K</i> = cos φ + ε<i>K</i>. &emsp; (4)</div>
+<p>In particular, <i>R</i> ≤ 1.44 ε and |φ| ≤ 2√ε by 1 − cos φ ≥ .49 φ² in our range. At ε = 0 all the losses vanish. The estimates below handle both the exact and the enlarged box.</p>
+<h3>1 &nbsp; Tighten the nine controlled poses</h3>
+<p>Each of A, B, C, H has absolute tilt ≤ 28ε. Each of G, E, F, N has wall gap ≤ 2.1ε and absolute tilt ≤ 105ε, by (2) and (4). Thus its center is within 56ε of the nominal coordinate perpendicular to its wall.</p>
+<p>The four vertices differ from nominal by ≤ 9ε per coordinate. For A this follows from its gaps and |α| ≤ 3ε. For C each coordinate is ≤ <i>a</i> + 8ε by the face bounds, since .23 · 1.001 · 28 &lt; 7. Also <b>n</b> · <i>P</i><sub>C</sub> ≥ <i>K</i> + 1 ≥ <i>aK</i>. The component ratio is ≤ .72/.69, giving the other bound. For B, <i>x</i> ≤ <i>a</i> + 6ε and <i>y</i> ≥ 1 − ε. Equation (3) and H’s bound give <i>n</i>₂(<i>x</i> − <i>a</i>) − <i>n</i>₁(<i>y</i> − 1) ≥ −<i>n</i>₁ ε. Reflect for H.</p>
+<p>Their centers are therefore within 29ε per coordinate, adding at most 28ε/√2 for rotation. For D the center projection lies between the two opposing vertex projections shifted inward by ½. Subtract the projection of (<i>d</i>, <i>d</i>). The bounds on page 4 and <i>qK</i> ≤ 1 give errors ≤ 1.44ε on either normal. For example, the upper bound along <b>m</b> is <i>n</i>₂ ε + (<i>qK</i> − 1)/2 and the lower bound is −<i>n</i>₁ ε + (1 − <i>qK</i>)/2. Thus D’s center moves by ≤ 3ε.</p>
+<h3>2 &nbsp; Control T without assuming its angle</h3>
+<p>Use coordinates from the top right corner, pointing inward. C contains [1 + δ, 2 − δ]² with δ = 50ε. Indeed its center error is ≤ 30ε in these coordinates and its concentric upright inscribed square has side ≥ 1 − 28ε. Let (<i>U</i>, <i>V</i>) be T’s center, and let <i>h</i> be T’s half-width. Then .5 ≤ <i>h</i> ≤ min(<i>U</i>, <i>V</i>) and max(<i>U</i>, <i>V</i>) ≤ 1.3.</p>
+<p>Set τ = .006 for ε &gt; 0 and τ = 0 otherwise. Suppose min(<i>U</i>, <i>V</i>) &gt; .5 + τ. If one coordinate exceeds 1 + δ, T’s open inscribed disk of radius .5 intersects the interior of the displayed square, since δ ≤ τ. Otherwise the projection of (1 + δ, 1 + δ) relative to T’s center on either axis of T has absolute value at most</p>
+<div class="eq">2<i>h</i> (1 + δ − min(<i>U</i>, <i>V</i>)) &lt; ½.</div>
+<p>To see strictness put <i>z</i> = min(<i>U</i>, <i>V</i>). The bound 2<i>z</i>(1 + δ − <i>z</i>) decreases for <i>z</i> &gt; .5 + τ, and at that endpoint it is .5 + δ(1 + 2τ) − 2τ² ≤ .5. Either case contradicts nonoverlap. Thus min(<i>U</i>, <i>V</i>) ≤ .5 + τ.</p>
+<footer><span>The free corner T is the only square with no initial angle restriction.</span><span>5 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>05 &nbsp; / &nbsp; Conclusion</span><span>The shape of the solution set</span></header>
+<h2>Why the two families stay apart</h2>
+<h3>3 &nbsp; The outer chains finish the argument</h3>
+<p>Every outer square G, E, F, N, T contains a concentric upright square of side .988. For T this follows from 1/(2<i>h</i>) ≥ 1/1.012. In G, E, T the consecutive horizontal center differences are &lt; .82 and their vertical order follows from the initial ranges. Thus each vertical difference is ≥ .988. The same holds horizontally for F, N, T.</p>
+<p>G’s height is at least .5 and at most <i>S</i> − .5 − 2 · .988, less than .5 + <i>q</i> + .025. E’s height lies between 1.488 and <i>S</i> − .5 − .988. Both distances of T to its walls are ≤ <i>S</i> − .5 − 2 · .988 &lt; 1.24. Reflect for F, N. These and the bounds on page 5 are strictly inside every tolerance on page 3.</p>
+<p><b>Separation.</b> The feasible part of this closed neighborhood is therefore also relatively open. Take the finite union over labelings and box symmetries. It remains open and closed, as does its image in the quotient. Family A belongs to it. Family B always has at least two diamonds. In the neighborhood only D and possibly T could be diamonds, and <i>h</i> ≤ .506 rules out T. Thus no connected subset contains both families. The argument applies at each stated side and jointly over the whole interval, since the bounds vary continuously with the box.</p>
+<h3>4 &nbsp; At the exact side</h3>
+<p>With ε = 0, (4) fixes A, B, C, H and D. The four outer wall sliders are upright and flush. T has <i>h</i> = .5, so it too is upright, against at least one wall. The two chains now have unit separation. In the coordinates on page 2 these conditions are exactly (1). Its domain is a convex five-dimensional polytope, since <i>r</i> ≤ <i>q</i> − <i>v</i> means both <i>r</i> ≤ <i>q</i> and <i>r</i> ≤ <i>q</i> + <i>w</i>, and likewise for <i>s</i>. The table and its inverse are continuous. This gives one entire connected component in the fixed labeling.</p>
+<p>After forgetting labels, the unique diamond fixes the choice of diagonal. Its off-center location leaves only reflection across that diagonal, acting by (<i>g</i>, <i>r</i>, <i>f</i>, <i>s</i>, <i>w</i>) ↦ (<i>f</i>, <i>s</i>, <i>g</i>, <i>r</i>, −<i>w</i>). The quotient component is connected. Each upright square is identifiable from the disjoint center ranges on page 2. At a symmetric interior point the two sums are fixed and the two differences and <i>w</i> change sign. Locally this gives ℝ² × (ℝ³/±1). The transverse link is the real projective plane. The local integral homology in degree four is ℤ/2, by the cone formula and the two Euclidean directions. This rules out a ball.</p>
+<div class="sourcelist small sans"><p><b>Sources and scope</b></p>
+<p>W. Stromquist, <a href="https://doi.org/10.37236/1701" id="source">Packing 10 or 11 Unit Squares in a Square</a> (2003), Fig. 1 and Thm. 1. See the <a href="https://squaremath.org/cases/10.html">case record</a> and <a href="https://github.com/jlevy/squares/issues/1142">Lee’s formalization report</a> for the optimum and proof history.</p>
+<p><a href="https://github.com/jlevy/squares/issues/1253">DrTorkal, issue 1253</a> motivated the separation of contact constraints from completion and symmetry. The arguments here require no computation or 17-square claim. No exhaustive priority claim is made.</p></div>
+<footer><span>Independent review is still needed. The bound on extra room is conservative.</span><span>6 &nbsp; / &nbsp; 7</span></footer>
+</section>
+<section>
+<header><span>06 &nbsp; / &nbsp; Construction</span><span>A path with extra room</span></header>
+<h2>How much room is enough?</h2>
+<p>Keep the lower left corner fixed. First slide to the member of family A with all five parameters zero, using a straight segment in (1). We give a path to the pictured member of family B with upright corner squares. Its greatest increase in side is</p>
+<div class="eq">Δ = (√5 − 2)/2 ≈ 0.118034. &emsp; The largest side is <i>L</i> + Δ ≈ 3.825141.</div>
+<div class="row"><figure><svg id="bridge" class="plot" viewBox="-5 -5 360 360" role="img" aria-label="The box is enlarged so that C can rotate into the diagonal strip."></svg>
+<figcaption><b id="stage">Turn C</b><span id="status"></span></figcaption></figure>
+<div><h3>1 &nbsp; Enlarge</h3>
+<p>Increase <i>t</i> from 0 to Δ. Use side <i>L</i> + <i>t</i>. Replace <i>a</i> and <i>b</i> in the table by <i>a</i> + <i>t</i> and <i>b</i> + <i>t</i>. Keep D fixed. The upright squares move away from its faces and the outer chains keep their order.</p>
+<h3>2 &nbsp; Turn C</h3>
+<p>Hold <i>t</i> = Δ. Turn C from 0 to π/4 with both center coordinates equal to <i>b</i> + Δ − (cos θ + sin θ)/2. It stays below the top strip and left of the right strip. Its smallest coordinate is at least <i>b</i> + Δ − √2 &gt; 1, so it clears B and H.</p></div></div>
+<div class="controls"><label style="grid-template-columns:6em auto 4em"><span>Path position</span><input id="path" type="range" min="0" max="4" step="any" value="1.59"><output id="stepout"></output></label>
+<button data-step="0">Start</button><button data-step="1">Enlarge</button><button data-step="1.590334470601733">Tightest turn</button><button data-step="2">Finish turn</button><button data-step="3">Align</button><button data-step="4">Shrink</button></div>
+<p>The minimum of <i>x</i> + <i>y</i> on C is 2(<i>b</i> + Δ) − (2 cos θ + sin θ) ≥ 2(<i>b</i> + Δ) − √5 = 2<i>a</i>. This is precisely D’s maximum. Equality occurs at tan θ = ½, the tightest point of this particular turn.</p>
+<h3>3 &nbsp; Align the diamonds</h3>
+<p>Both centers are on the diagonal. Interpolate their common coordinates linearly from (<i>d</i>, 2 + Δ) to (1.5, 1.5 + <i>q</i>), respectively. The coordinate gap stays ≥ <i>q</i>, so the diamonds clear each other. Their strip |<i>x</i> − <i>y</i>| ≤ <i>q</i> clears the six off-diagonal squares, and the corner squares clear them by the sum of coordinates.</p>
+<h3>4 &nbsp; Shrink</h3>
+<p>Reduce <i>t</i> back to zero, moving the outer upright squares by the rule in step 1 and keeping the diamonds in their new places. Their clearances to the uprights are smallest at the final, feasible position.</p>
+<div class="note"><b>What this bounds.</b> Every path needs a maximum side strictly above <i>L</i> + 10<sup>−6</sup>. This example needs only <i>L</i> + Δ. The exact minimum enlargement remains undetermined.</div>
+<footer><span>Turning C is sufficient. Other paths may need less room.</span><span>7 &nbsp; / &nbsp; 7</span></footer>
+</section></main>
+<script>
+const el=id=>document.getElementById(id), q=Math.SQRT1_2,a=1+q,b=2+q,L=3+q,d=1+q/2,k=350/L;
+const base=[.28,.6,.15,.78,.32,0,0],vals=base.slice();
+const colors=[['#dbe6ea','#1d3d50'],['#ffdfbf','#8e3915'],['#086956','#fff']];
+function Aposes([z,R,G,S,F]){
+ const w=z*q,u=Math.max(0,w),v=Math.max(0,-w),r=(q-v)*R,g=r*G,s=(q-u)*S,f=s*F;
+ return [['A',.5,.5,0,0],['H',.5,a+.5,0,0],['C',a+.5,a+.5,0,0],['B',a+.5,.5,0,0],['D',d,d,45,2],['G',b+.5,g+.5,0,1],['E',b+.5,1.5+r,0,1],['F',f+.5,b+.5,0,1],['N',1.5+s,b+.5,0,1],['T',b-u+.5,b-v+.5,0,1]]
+}
+function corner(t,ne){
+ let r=t*Math.PI/180,h=(Math.abs(Math.cos(r))+Math.abs(Math.sin(r)))/2,x=ne?L-h:h;
+ return [ne?'NE':'SW',x,x,t,1]
+}
+function Bposes(t,u){
+ return [['',.5,a+.5,0,0],['',a+.5,.5,0,0],['',b+.5,.5,0,0],['',b+.5,1.5,0,0],['',.5,b+.5,0,0],['',1.5,b+.5,0,0],['',1.5,1.5,45,2],['',1.5+q,1.5+q,45,2],corner(t,false),corner(u,true)]
+}
+function render(id,data,dots,side=L){
+ const k=350/side;
+ let s='<rect x="0" y="0" width="350" height="350" fill="#fafbfa"/>';
+ for(let [lab,x,y,t,h] of data){
+   let X=k*x,Y=350-k*y,C=colors[h];
+   s+='<g transform="translate('+X+' '+Y+')"><rect x="'+(-k/2)+'" y="'+(-k/2)+'" width="'+k+'" height="'+k+'" transform="rotate('+(-t)+')" fill="'+C[0]+'" stroke="#233f50" stroke-width="1.45"/>';
+   if(h==1&&!dots)s+='<path d="M-23 -37h46" stroke="#ad481d" stroke-width="3.2" stroke-linecap="round" transform="rotate('+(-t)+')"/>';
+   s+='<text x="0" y="6" text-anchor="middle" fill="'+C[1]+'" font-family="Arial,sans-serif" font-size="17" font-weight="bold">'+lab+'</text></g>';
+ }
+ if(dots)for(let x of [1,a])for(let y of [1,a])s+='<circle cx="'+(k*x)+'" cy="'+(350-k*y)+'" r="4.25" fill="#fff" stroke="#086956" stroke-width="2.2"/>';
+ el(id).innerHTML=s+'<rect x="0" y="0" width="350" height="350" fill="none" stroke="#172e3e" stroke-width="3.7"/>';
+}
+const labels=['T · shift','E · height','G · height','N · shift','F · shift','Southwest','Northeast'];
+labels.forEach((name,i)=>{
+ const lab=document.createElement('label');
+ lab.innerHTML='<span>'+name+'</span><input type="range" min="'+(i===0?-1:0)+'" max="'+(i>=5?90:1)+'" step="any" id="in'+i+'"><output id="out'+i+'"></output>';
+ el(i>=5?'rb':'ra').append(lab);
+ el('in'+i).oninput=(e)=>{vals[i]=Number(e.target.value);draw()};
+});
+const gap=t=>{let r=Math.min(t,90-t)*Math.PI/180;return (3-q-2*Math.cos(r)-Math.sin(r))*q};
+function draw(){
+ vals.forEach((v,i)=>{el('in'+i).value=v;el('out'+i).textContent=(i<5?Math.round(v*100)+'%':v.toFixed(1)+'°')});
+ render('one',Aposes(vals),true);render('two',Bposes(vals[5],vals[6]),false);
+ el('clearance').textContent='Smallest perpendicular gap to a diamond’s facing line is '+Math.min(gap(vals[5]),gap(vals[6])).toFixed(6)+' units. The orange stroke marks one edge.';
+}
+for(let [id,ar] of Object.entries({symmetric:[0,.54,.27,.54,.27],limit:[1,1,1,1,1],reset:base.slice(0,5),none:[0,0],plus:[45,0],both:[45,45],peak:[Math.atan(.5)*180/Math.PI,Math.atan(.5)*180/Math.PI]})){
+ el(id).onclick=()=>{vals.splice(ar.length==2?5:0,ar.length,...ar);draw()}
+}
+render('key',Aposes(base),true);draw();
+el('samples').innerHTML='<g stroke="#203e4c" stroke-width="1.4"><rect x="30" y="75" width="100" height="100" fill="#dbe6ea"/><path d="M30 75V6H130V75Z M130 175V75H230V175Z" fill="#ffdfbf"/></g><g font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#172e3e"><text x="80" y="128">C</text><text x="180" y="128">E</text><text x="80" y="43">N</text></g><path d="M38 52V102M51 52V102M109 167H153M109 154H153" stroke="#086956" stroke-dasharray="3,2" stroke-width="1.6"/><g fill="#086956"><circle cx="38" cy="75" r="3.6"/><circle cx="51" cy="75" r="3.6"/><circle cx="130" cy="154" r="3.6"/><circle cx="130" cy="167" r="3.6"/></g><path d="M30 165v10h10" stroke="#ad481d" stroke-width="4" fill="none"/>';
+const delta=(Math.sqrt(5)-2)/2;
+function bridgePos(z){
+ const t=delta*Math.min(z,4-z,1),ang=45*Math.min(1,Math.max(0,z-1)),r=ang*Math.PI/180;
+ const w=Math.min(1,Math.max(0,z-2)),c=(b+t-(Math.cos(r)+Math.sin(r))/2)*(1-w)+(1.5+q)*w;
+ const j=d*(1-w)+1.5*w;
+ return [L+t,[['A',.5,.5,0,0],['H',.5,a+t+.5,0,0],['C',c,c,ang,1],['B',a+t+.5,.5,0,0],['D',j,j,45,2],['G',b+t+.5,.5,0,0],['E',b+t+.5,1.5,0,0],['F',.5,b+t+.5,0,0],['N',1.5,b+t+.5,0,0],['T',b+t+.5,b+t+.5,0,0]]]
+}
+function showPath(v){
+ const [side,data]=bridgePos(v);
+ render('bridge',data,false,side);
+ el('path').value=v;el('stepout').textContent=(25*v).toFixed(1)+'%';
+ el('stage').textContent=['Enlarge the box','Turn C','Align the diamonds','Shrink the box','Back at the optimum'][Math.floor(v)];
+ el('status').textContent='Side '+side.toFixed(6)+'  ·  C at '+data[2][3].toFixed(2)+'°';
+}
+document.querySelectorAll('[data-step]').forEach(x=>x.onclick=()=>showPath(+x.dataset.step));
+el('path').oninput=e=>showPath(+e.target.value);showPath(1+Math.atan(.5)*4/Math.PI);
+</script></body></html>
