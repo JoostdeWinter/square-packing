@@ -1,0 +1,22 @@
+{
+  "above": [],
+  "detail": [
+    {
+      "goebel": "13 + 9*sqrt(2)",
+      "goebel_family": "G\u00f6bel square",
+      "goebel_from_count": 636,
+      "margin": -0.0004994579296452173,
+      "n": 636,
+      "note": "SHA-256 32058554c67bde173c6cf1a125436c96c4e54f37f75bcb5d4b0bd9645b4b8865",
+      "relation": "below",
+      "side": "502488722723207230897/19531250000000000000"
+    }
+  ],
+  "rows": 1,
+  "set": "candidate",
+  "tally": {
+    "above": 0,
+    "below": 1,
+    "equal": 0
+  }
+}

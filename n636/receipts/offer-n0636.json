@@ -1,0 +1,15 @@
+{
+  "candidate_offers_checked": {
+    "ceiling_12": "25.727422603429",
+    "ceiling_16": "25.7274226034282103",
+    "ceiling_18": "25.727422603428210222",
+    "exact": "502488722723207230897/19531250000000000000",
+    "register_form": "25.7274226034282102219264"
+  },
+  "candidate_sha256": "32058554c67bde173c6cf1a125436c96c4e54f37f75bcb5d4b0bd9645b4b8865",
+  "compact_sha256": "b68b750a16f06d58a6cea1c9d77a2a81ee0256066a8fd104454b103d4842533b",
+  "identical_compact_and_corner_poses": true,
+  "n": 636,
+  "revision": "95cef1654a567b5ace2ffef36370c3ec4dba0223",
+  "scope": "Local format and side checks only. No filing or project decision."
+}

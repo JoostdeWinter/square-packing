@@ -1,0 +1,29 @@
+[
+  {
+    "command": "python3 verify.py",
+    "wall_seconds": 1.447,
+    "returncode": 0,
+    "output": [
+      "PASS  rebuilt 636 squares  201930 pairs  1.294 s",
+      "PASS  502488722723207230897/19531250000000000000 < 13 + 9*sqrt(2)"
+    ]
+  },
+  {
+    "command": "python3 build_636.py",
+    "wall_seconds": 1.033,
+    "returncode": 0,
+    "output": [
+      "PASS  636 squares, 201930 pairs, side 502488722723207230897/19531250000000000000"
+    ]
+  },
+  {
+    "command": "python3 directions.py",
+    "wall_seconds": 0.08,
+    "returncode": 0,
+    "output": [
+      "PASS  [axis aligned, diagonal, other]",
+      "Earlier packing [312, 324, 0]",
+      "Proposed packing [410, 0, 226]"
+    ]
+  }
+]

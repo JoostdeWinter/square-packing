@@ -1,0 +1,17 @@
+{
+  "n": 636,
+  "submitted_side": "25.7274226034282102219264",
+  "exact_side": "502488722723207230897/19531250000000000000",
+  "squaremath": "13 + 9*sqrt(2)",
+  "squaremath_approx": "25.7279220613578554392151985178872827071270468783925326585901176419165923061589633496534878",
+  "kaggle": {
+    "n": 636,
+    "L": "25.720206077489",
+    "L_full": "25.72020607748866543486145002460055943448780869596645",
+    "team": "Cats and boxes 😼",
+    "date": "2026-11-29 08:58:37 UTC"
+  },
+  "new_minus_kaggle": "0.00721652593954478706494997539944056551219130403355",
+  "notebook": "https://www.kaggle.com/code/inversion/squares-in-squares-per-puzzle-leaderboard?scriptVersionId=383219173",
+  "notebook_sha256": "73dcdf869592673081fb502d87892945816a582dbb47b12b5d5fd7925a872ab4"
+}
