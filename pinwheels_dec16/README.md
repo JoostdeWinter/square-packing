@@ -5,15 +5,15 @@ Eight exact rational packings that improve the SquareMath upper bounds. Each one
 | n | SquareMath bound (16 Dec 2026) | New side, rounded up | Decrease |
 |---:|---:|---:|---:|
 | 343 | 18.97559164348860 | 18.973352742316 | 0.002238901173 |
-| 421 | 20.97234339580657 | 20.969502679609 | 0.002840716198 |
+| 421 | 20.97234339580657 | 20.967154020954 | 0.005189374854 |
 | 556 | 23.99546433403282 | 23.991916564342 | 0.003547769691 |
-| 707 | 26.99512514543234 | 26.993335579635 | 0.001789565798 |
-| 876 | 29.99335770943965 | 29.989275671722 | 0.004082037718 |
-| 937 | 30.99975132924322 | 30.993109385810 | 0.006641943434 |
-| 999 | 31.99504316271262 | 31.994506042776 | 0.000537119937 |
-| 1000 | 31.996998725105293 | 31.996913641177 | 0.000085083929 |
+| 707 | 26.99512514543234 | 26.993277762041 | 0.001847383392 |
+| 876 | 29.99335770943965 | 29.989254497074 | 0.004103212366 |
+| 937 | 30.99975132924322 | 30.993108152817 | 0.006643176426 |
+| 999 | 31.99504316271262 | 31.994504636621 | 0.000538526092 |
+| 1000 | 31.996998725105293 | 31.996790888867 | 0.000207836238 |
 
-On the Kaggle per-puzzle leaderboard of 15 December 2026 (12:04 UTC), the sides at 876, 937 and 1000 are shorter than the best team score, by about 4.2 × 10⁻⁵, 1.1 × 10⁻⁴ and 8.5 × 10⁻⁵. At 343 and 556 they agree with the best score to within 2 × 10⁻¹¹. At 421, 707 and 999 Kaggle teams report shorter sides.
+On the Kaggle per-puzzle leaderboard of 15 December 2026 (12:04 UTC), the sides at 876, 937 and 1000 are shorter than the best team score, by about 6.3 × 10⁻⁵, 1.1 × 10⁻⁴ and 2.1 × 10⁻⁴. At 343, 421 and 556 they agree with the best score to within 10⁻¹⁰. At 707 and 999 Kaggle teams report shorter sides.
 
 ## Construction
 
