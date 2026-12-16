@@ -1,0 +1,5 @@
+economy counts 21 n below 325 8 exact 21
+PASS exact11 rows 1 CPU 6.43 s
+PASS exact10 rows 1 CPU 16.51 s
+PASS exact12-31 rows 19 CPU 21.32 s
+PASS 3 shared certificates CPU 44.87 s wall 124.60 s

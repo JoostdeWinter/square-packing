@@ -1,0 +1,17 @@
+issues 642f5c5fed8cc9
+1275 2026-12-16T00:20:46Z intake: sync result-requests.yaml to 0 diffs (#1227..#1271) and cache results.yaml in import_changelog.draft
+1274 2026-12-15T23:42:36Z plan(site): add asymptotics, general theorems, and dual-frontier survey spec
+1273 2026-12-15T23:09:19Z Review issue 1271: eight public Kaggle upper bounds (n = 328, 335, 374, 379, 423, 737, 908, 971) and n>324 adoption audit (stage 4, review o
+1272 2026-12-15T22:56:10Z Review issues 1269 and 1270: Joost de Winter's certified upper bounds at n = 497, 592, and 636 below Göbel's bound (stage 4, review only)
+1271 2026-12-15T22:04:55Z Pointer: Public Kaggle layouts beat the current bounds for 328, 335, 374, 379, 423, 737, 908 and 971
+pj d57453fa89a8cd
+e04c2839d9 2026-12-15T13:46:03Z add zenodo doi
+3a9d064145 2026-12-15T13:31:08Z s190: Lean 4 proof that s(190) = 14 (SqPack.isOptimal_190), with audit and build receipts  Developed
+dw 33c9059990331a
+56662d3998 2026-12-15T21:57:42Z Add packing for n = 636  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> Claude-Session: htt
+4d72ad16e4 2026-12-15T21:30:58Z Add packings for n = 497 and n = 592  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> Claude
+26cae56150 2026-12-15T08:48:15Z Add note on ten squares  Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> Claude-Session: htt
+tips a44e128421a634
+1c4de7575c 2026-12-16T00:33:23Z Merge pull request #1275 from jlevy/claude/intake-2026-12-15-ledger-and-changelog-cache  intake: syn
+d0327aa017 2026-12-16T00:19:35Z Reconcile intake ledger to 0 GitHub diffs and cache results.yaml IDs in import_changelog  - Update p
+65a5fc353e 2026-12-15T23:56:55Z Merge pull request #1272 from jlevy/claude/intake-2026-12-15-review-1269-1270  Review issues 1269 an

@@ -1,0 +1,22 @@
+check.cpp 2457380228830a8419717f5a586eb6268e35bc0b0caa85cce3ac2177d2364d5b
+group.h c00934c182f41f285271e9f9cf15c6045421d4f46f5fd6af22c16c01e009ddd1
+spatial.h 77a1acc8215fbb42a4d547f315f21d895190a9c8b2591dc03fb03df38fe25fde
+PASS 963 b11 roots 22, 55, 22
+REJECT 963 b11 hole centered at (4, 4)
+REJECT 963 b11 hole centered at (1, 3)
+PASS 963 b00 roots 22, 55, 22
+REJECT 963 b00 hole centered at (4, 4)
+REJECT 963 b00 hole centered at (1, 3)
+PASS 402 full roots 22, 55, 22
+REJECT 402 full hole centered at (4, 4)
+REJECT 402 full hole centered at (1, 3)
+PASS 485 b01 roots 22, 55, 22
+REJECT 485 b01 hole centered at (4, 4)
+REJECT 485 b01 hole centered at (1, 3)
+PASS 297 full roots 22, 55, 22
+REJECT 297 full hole centered at (4, 4)
+REJECT 297 full hole centered at (1, 3)
+PASS 301 full roots 22, 55, 22
+REJECT 301 full hole centered at (4, 4)
+REJECT 301 full hole centered at (1, 3)
+PASS 18 complete roots and 12 rejected grids. UBSan True

@@ -1,0 +1,28 @@
+best counts 66 n below 325 22 exact 21
+REUSE exact10 from prior full standalone replay
+REUSE exact11 from prior full standalone replay
+REUSE exact12-31 from prior full standalone replay
+AUDIT 269 grid side 16.56603
+REUSE grid/269 from prior full standalone replay
+AUDIT 303 grid side 17.56102
+REUSE grid/303 from prior full standalone replay
+REUSE micro/G207_14.57149 from prior full standalone replay
+REUSE micro/G267_16.544184 from prior full standalone replay
+REUSE mid/G113_10.90897 from prior full standalone replay
+REUSE mid/G151_12.541084 from prior full standalone replay
+REUSE mid/G153_12.614064 from prior full standalone replay
+REUSE mid/G155_12.701034 from prior full standalone replay
+REUSE mid/G178_13.564254 from prior full standalone replay
+REUSE period/ES916000000-6-u51-14000-100-27-1500-1 from prior full standalone replay
+REUSE period/ES934000000-5-u52-18500-100-27-2000-1 from prior full standalone replay
+REUSE period/ET555700020-5-u43-26-2200-970-160-790 from prior full standalone replay
+REUSE period/ET646999980-5-u33-26-2700-860-150-800 from prior full standalone replay
+AUDIT 28 L 5.74678432803 deficit 1e-10
+REUSE tiny/28 from prior full standalone replay
+AUDIT 30 L 5.89530421676 deficit 9.9992e-08
+REUSE tiny/30 from prior full standalone replay
+AUDIT 37 L 6.5002852346 deficit 1e-10
+REUSE tiny/37 from prior full standalone replay
+ASSUMPTION: standalone already verified in full on this release.
+PASS 0 shared certificates CPU 4.94 s wall 34.12 s
+Conditional on the full standalone replay. Reused 19 coverage checks.

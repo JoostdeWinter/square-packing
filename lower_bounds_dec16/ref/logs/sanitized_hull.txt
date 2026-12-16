@@ -1,0 +1,12 @@
+start sn d_37_6.50009
+PASS 37 side 650009/100000 new strips bins 168 nodes 308931 least 281474977770969
+complete sn d_37_6.50009 168 5.802 CPU s
+start sn d_58_7.951825
+PASS 58 side 318073/40000 new strips bins 168 nodes 299031 least 281474985374004
+complete sn d_58_7.951825 168 14.112 CPU s
+start sn g_133_11.702
+PASS 133 side 5851/500 whole board bins 84 nodes 1272098 least 281474977195601
+complete sn g_133_11.702 84 9.475 CPU s
+start sn g_130_11.615
+PASS 130 side 2323/200 whole board bins 84 nodes 2251507 least 281474976954756
+complete sn g_130_11.615 84 27.863 CPU s

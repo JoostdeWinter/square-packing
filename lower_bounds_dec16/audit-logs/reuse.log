@@ -1,0 +1,10 @@
+best counts 4 n below 325 3 exact 3
+REUSE exact10 from prior full standalone replay
+REUSE exact11 from prior full standalone replay
+REUSE exact12-31 from prior full standalone replay
+REUSE fractional from prior full standalone replay
+REUSE refit from prior full standalone replay
+ASSUMPTION: standalone already verified in full on this release.
+PASS core rows 1 CPU 0.04 s
+PASS 1 shared certificates CPU 1.82 s wall 12.20 s
+Conditional on the full standalone replay. Reused 5 coverage checks.

@@ -1,0 +1,287 @@
+phase,certificate,source_n,side,standalone_counts,strongest_counts,cpu_seconds,time_source,command
+1,B19_4.8279,19,4.8279,19,,11.8289,batch,python3 verify.py --replay history --whole --certificate B19_4.8279
+1,B28_5.7453425,28,5.7453425,28,,38.5387,batch,python3 verify.py --replay history --whole --certificate B28_5.7453425
+1,B29_5.820652,29,5.820652,29,,36.9795,batch,python3 verify.py --replay history --whole --certificate B29_5.820652
+1,B30_5.89525,30,5.89525,30,30,39.5443,batch,python3 verify.py --replay history --whole --certificate B30_5.89525
+1,F37_6.50009,37,6.50009,37,37,34.9639,batch,python3 verify.py --replay history --whole --certificate F37_6.50009
+1,B38_6.580001,38,6.580001,38,,31.6242,batch,python3 verify.py --replay history --whole --certificate B38_6.580001
+1,B39_6.66347301,39,6.66347301,39,,28.2546,batch,python3 verify.py --replay history --whole --certificate B39_6.66347301
+1,B40_6.735362,40,6.735362,40,,39.6305,batch,python3 verify.py --replay history --whole --certificate B40_6.735362
+1,B41_6.802882,41,6.802882,41,,37.8594,batch,python3 verify.py --replay history --whole --certificate B41_6.802882
+1,F42_6.8729015,42,6.8729015,42,42,78.0812,batch,python3 verify.py --replay history --whole --certificate F42_6.8729015
+1,B43_6.942903,43,6.942903,43,43,58.264,batch,python3 verify.py --replay history --whole --certificate B43_6.942903
+1,F50_7.437525,50,7.437525,50,50,18.0101,batch,python3 verify.py --replay history --whole --certificate F50_7.437525
+1,B51_7.52788,51,7.52788,51,51,45.449,batch,python3 verify.py --replay history --whole --certificate B51_7.52788
+1,G52_7.572291,52,7.572291,52,52,5.0358,batch,python3 verify.py --replay history --whole --certificate G52_7.572291
+1,G53_7.641871,53,7.641871,53,53,5.3805,batch,python3 verify.py --replay history --whole --certificate G53_7.641871
+1,G54_7.696873,54,7.696873,54,54,5.0681,batch,python3 verify.py --replay history --whole --certificate G54_7.696873
+1,G55_7.759565,55,7.759565,55,55,5.3642,batch,python3 verify.py --replay history --whole --certificate G55_7.759565
+1,G56_7.821514,56,7.821514,56,,7.6564,batch,python3 verify.py --replay history --whole --certificate G56_7.821514
+1,G57_7.887924,57,7.887924,57,,8.9142,batch,python3 verify.py --replay history --whole --certificate G57_7.887924
+1,F58_7.951825,58,7.951825,58,58,62.0315,batch,python3 verify.py --replay history --whole --certificate F58_7.951825
+1,G65_8.37261,65,8.37261,65,65,4.3909,batch,python3 verify.py --replay history --whole --certificate G65_8.37261
+1,F66_8.4463,66,8.4463,66,66,21.3559,batch,python3 verify.py --replay history --whole --certificate F66_8.4463
+1,F67_8.500005,67,8.500005,67,67,14.7209,batch,python3 verify.py --replay history --whole --certificate F67_8.500005
+1,G68_8.545866,68,8.545866,68,,4.6754,batch,python3 verify.py --replay history --whole --certificate G68_8.545866
+1,G69_8.639248,69,8.639248,69,,8.9005,batch,python3 verify.py --replay history --whole --certificate G69_8.639248
+1,G70_8.676498,70,8.676498,70,,5.27,batch,python3 verify.py --replay history --whole --certificate G70_8.676498
+1,G71_8.734058,71,8.734058,71,,5.9513,batch,python3 verify.py --replay history --whole --certificate G71_8.734058
+1,G72_8.77882,72,8.77882,72,,6.3714,batch,python3 verify.py --replay history --whole --certificate G72_8.77882
+1,G73_8.833209,73,8.833209,73,,5.7527,batch,python3 verify.py --replay history --whole --certificate G73_8.833209
+1,F74_8.88826,74,8.88826,74,74,21.1561,batch,python3 verify.py --replay history --whole --certificate F74_8.88826
+1,G75_8.954065,75,8.954065,75,75,8.9737,batch,python3 verify.py --replay history --whole --certificate G75_8.954065
+1,G82_9.346097,82,9.346097,82,82,9.8883,batch,python3 verify.py --replay history --whole --certificate G82_9.346097
+1,G83_9.40036,83,9.40036,83,83,8.3197,batch,python3 verify.py --replay history --whole --certificate G83_9.40036
+1,G84_9.4561,84,9.4561,84,84,9.9596,batch,python3 verify.py --replay history --whole --certificate G84_9.4561
+1,F85_9.5006,85,9.5006,85,85,27.2218,batch,python3 verify.py --replay history --whole --certificate F85_9.5006
+1,G86_9.541788,86,9.541788,86,,6.629,batch,python3 verify.py --replay history --whole --certificate G86_9.541788
+1,G87_9.594275,87,9.594275,87,,5.072,batch,python3 verify.py --replay history --whole --certificate G87_9.594275
+1,G88_9.66959,88,9.66959,88,,8.6141,batch,python3 verify.py --replay history --whole --certificate G88_9.66959
+1,G89_9.7068,89,9.7068,89,89,11.1916,batch,python3 verify.py --replay history --whole --certificate G89_9.7068
+1,G90_9.793188,90,9.793188,90,90,22.993,batch,python3 verify.py --replay history --whole --certificate G90_9.793188
+1,G91_9.802202,91,9.802202,91,,8.737,batch,python3 verify.py --replay history --whole --certificate G91_9.802202
+1,G92_9.873678,92,9.873678,92,,14.2709,batch,python3 verify.py --replay history --whole --certificate G92_9.873678
+1,F93_9.9003,93,9.9003,93,93,19.623,batch,python3 verify.py --replay history --whole --certificate F93_9.9003
+1,G94_9.97325,94,9.97325,94,94,18.4414,batch,python3 verify.py --replay history --whole --certificate G94_9.97325
+1,G101_10.30841,101,10.30841,101,101,8.1787,batch,python3 verify.py --replay history --whole --certificate G101_10.30841
+1,G102_10.35,102,10.35,102 103,,7.834,batch,python3 verify.py --replay history --whole --certificate G102_10.35
+1,G104_10.465101,104,10.465101,104,104,13.6122,batch,python3 verify.py --replay history --whole --certificate G104_10.465101
+1,G105_10.504292,105,10.504292,105,,12.6589,batch,python3 verify.py --replay history --whole --certificate G105_10.504292
+1,G106_10.53726,106,10.53726,106,,9.1623,batch,python3 verify.py --replay history --whole --certificate G106_10.53726
+1,G107_10.6009,107,10.6009,107,,9.2939,batch,python3 verify.py --replay history --whole --certificate G107_10.6009
+1,G108_10.640851,108,10.640851,108,,8.7241,batch,python3 verify.py --replay history --whole --certificate G108_10.640851
+1,G109_10.705691,109,10.705691,109,,12.7135,batch,python3 verify.py --replay history --whole --certificate G109_10.705691
+1,G110_10.751022,110,10.751022,110,,13.5541,batch,python3 verify.py --replay history --whole --certificate G110_10.751022
+1,G111_10.80211,111,10.80211,111 112,,20.4678,batch,python3 verify.py --replay history --whole --certificate G111_10.80211
+1,G113_10.864027,113,10.864027,113,,7.4474,batch,python3 verify.py --replay history --whole --certificate G113_10.864027
+1,G114_10.89485,114,10.89485,114,114,41.8159,batch,python3 verify.py --replay history --whole --certificate G114_10.89485
+1,G115_10.97167,115,10.97167,115,,14.9785,batch,python3 verify.py --replay history --whole --certificate G115_10.97167
+1,G122_11.2905,122,11.2905,122 123 124,,16.0689,batch,python3 verify.py --replay history --whole --certificate G122_11.2905
+1,G127_11.506,127,11.506,127 128,127,24.1662,batch,python3 verify.py --replay history --whole --certificate G127_11.506
+1,G130_11.615,130,11.615,130 131,130,8.9169,batch,python3 verify.py --replay history --whole --certificate G130_11.615
+1,G132_11.68,132,11.68,132,,6.9517,batch,python3 verify.py --replay history --whole --certificate G132_11.68
+1,G133_11.702,133,11.702,133 134,,3.9538,batch,python3 verify.py --replay history --whole --certificate G133_11.702
+1,G135_11.818,135,11.818,135,,6.9167,batch,python3 verify.py --replay history --whole --certificate G135_11.818
+1,G136_11.882,136,11.882,136,136,11.3926,batch,python3 verify.py --replay history --whole --certificate G136_11.882
+1,G137_11.897,137,11.897,137,,5.4967,batch,python3 verify.py --replay history --whole --certificate G137_11.897
+1,G138_11.967874,138,11.967874,138,,13.7277,batch,python3 verify.py --replay history --whole --certificate G138_11.967874
+1,G145_12.27263,145,12.27263,145 146 147,,24.5532,batch,python3 verify.py --replay history --whole --certificate G145_12.27263
+1,G151_12.506,151,12.506,151,,18.9217,batch,python3 verify.py --replay history --whole --certificate G151_12.506
+1,G155_12.65,155,12.65,155 156 157,155,26.1715,batch,python3 verify.py --replay history --whole --certificate G155_12.65
+1,G159_12.77,159,12.77,159,,6.7823,batch,python3 verify.py --replay history --whole --certificate G159_12.77
+1,G160_12.85875,160,12.85875,160,160,24.1092,batch,python3 verify.py --replay history --whole --certificate G160_12.85875
+1,G161_12.894138,161,12.894138,161,161,14.765,batch,python3 verify.py --replay history --whole --certificate G161_12.894138
+1,G162_12.909,162,12.909,162,,7.884,batch,python3 verify.py --replay history --whole --certificate G162_12.909
+1,G163_12.970351,163,12.970351,163,,16.3619,batch,python3 verify.py --replay history --whole --certificate G163_12.970351
+1,G173_13.351,173,13.351,125 126 148 149 150 173 174 175,,18.2462,batch,python3 verify.py --replay history --whole --certificate G173_13.351
+1,G177_13.508886,177,13.508886,129 152 153 154 177 178 179,177,28.4489,batch,python3 verify.py --replay history --whole --certificate G177_13.508886
+1,G180_13.5926,180,13.5926,180 181 182,,13.8395,batch,python3 verify.py --replay history --whole --certificate G180_13.5926
+1,G183_13.6751,183,13.6751,158 183 184,,8.9311,batch,python3 verify.py --replay history --whole --certificate G183_13.6751
+1,G185_13.7485,185,13.7485,185 186,,14.0726,batch,python3 verify.py --replay history --whole --certificate G185_13.7485
+1,G187_13.843,187,13.843,187,,9.1579,batch,python3 verify.py --replay history --whole --certificate G187_13.843
+1,G188_13.879,188,13.879,188,,9.8674,batch,python3 verify.py --replay history --whole --certificate G188_13.879
+1,G189_13.912,189,13.912,189,,10.2044,batch,python3 verify.py --replay history --whole --certificate G189_13.912
+1,G190_13.972473,190,13.972473,190,190,22.2712,batch,python3 verify.py --replay history --whole --certificate G190_13.972473
+1,G197_14.23,197,14.23,170 171 172 197 198 199 200,,28.6657,batch,python3 verify.py --replay history --whole --certificate G197_14.23
+1,G205_14.508274,205,14.508274,205 206 207 208,205,38.1817,batch,python3 verify.py --replay history --whole --certificate G205_14.508274
+1,G212_14.693,212,14.693,212 213,,13.0033,batch,python3 verify.py --replay history --whole --certificate G212_14.693
+1,G214_14.765,214,14.765,214 215,,15.7256,batch,python3 verify.py --replay history --whole --certificate G214_14.765
+1,G216_14.86107,216,14.86107,216,216,14.2183,batch,python3 verify.py --replay history --whole --certificate G216_14.86107
+1,G217_14.878,217,14.878,217,,11.2966,batch,python3 verify.py --replay history --whole --certificate G217_14.878
+1,G218_14.919,218,14.919,218,,13.9436,batch,python3 verify.py --replay history --whole --certificate G218_14.919
+1,G219_14.974311,219,14.974311,219,219,27.4204,batch,python3 verify.py --replay history --whole --certificate G219_14.974311
+1,G235_15.506,235,15.506,235 236 237,235,49.8713,batch,python3 verify.py --replay history --whole --certificate G235_15.506
+1,G238_15.5808,238,15.5808,209 210 238 239,,25.458,batch,python3 verify.py --replay history --whole --certificate G238_15.5808
+1,G242_15.6805,242,15.6805,242 243,,17.3384,batch,python3 verify.py --replay history --whole --certificate G242_15.6805
+1,G245_15.78746,245,15.78746,245 246,245,27.9392,batch,python3 verify.py --replay history --whole --certificate G245_15.78746
+1,G247_15.836,247,15.836,247,,10.5934,batch,python3 verify.py --replay history --whole --certificate G247_15.836
+1,G248_15.886,248,15.886,248,,15.134,batch,python3 verify.py --replay history --whole --certificate G248_15.886
+1,G249_15.927,249,15.927,249,,20.3987,batch,python3 verify.py --replay history --whole --certificate G249_15.927
+1,G250_15.975919,250,15.975919,250,250,35.2205,batch,python3 verify.py --replay history --whole --certificate G250_15.975919
+1,G263_16.378,263,16.378,176 203 204 232 233 263 264,263,40.2517,batch,python3 verify.py --replay history --whole --certificate G263_16.378
+1,G267_16.506,267,16.506,267 268 269 270,,70.1401,batch,python3 verify.py --replay history --whole --certificate G267_16.506
+1,G271_16.60801,271,16.60801,211 240 241 271 272 273,271,58.0021,batch,python3 verify.py --replay history --whole --certificate G271_16.60801
+1,G275_16.717,275,16.717,244 275 276,,46.5737,batch,python3 verify.py --replay history --whole --certificate G275_16.717
+1,G278_16.79935,278,16.79935,278 279,278,40.1969,batch,python3 verify.py --replay history --whole --certificate G278_16.79935
+1,G280_16.844,280,16.844,280,,13.7309,batch,python3 verify.py --replay history --whole --certificate G280_16.844
+1,G281_16.89,281,16.89,281,,20.8114,batch,python3 verify.py --replay history --whole --certificate G281_16.89
+1,G282_16.938,282,16.938,282,,31.2495,batch,python3 verify.py --replay history --whole --certificate G282_16.938
+1,G283_16.977338,283,16.977338,283,283,48.9813,batch,python3 verify.py --replay history --whole --certificate G283_16.977338
+1,G290_17.1815,290,17.1815,226 227 228 229 257 258 259 260 290 291 292 293,290,45.0901,batch,python3 verify.py --replay history --whole --certificate G290_17.1815
+1,G294_17.299,294,17.299,201 202 230 231 261 262 294 295 296 297,294,52.0746,batch,python3 verify.py --replay history --whole --certificate G294_17.299
+1,G298_17.414,298,17.414,234 265 266 298 299 300,298,57.0864,batch,python3 verify.py --replay history --whole --certificate G298_17.414
+1,G301_17.506,301,17.506,301 302 303,301,96.5091,batch,python3 verify.py --replay history --whole --certificate G301_17.506
+1,G304_17.5716,304,17.5716,304 305 306,,53.0364,batch,python3 verify.py --replay history --whole --certificate G304_17.5716
+1,G307_17.65301,307,17.65301,274 307 308 309,307,71.2786,batch,python3 verify.py --replay history --whole --certificate G307_17.65301
+1,G310_17.73,310,17.73,277 310 311,,59.1124,batch,python3 verify.py --replay history --whole --certificate G310_17.73
+1,G312_17.78121,312,17.78121,312 313,312,49.5274,batch,python3 verify.py --replay history --whole --certificate G312_17.78121
+1,G314_17.84975,314,17.84975,314 315,314,30.8866,batch,python3 verify.py --replay history --whole --certificate G314_17.84975
+1,G316_17.897,316,17.897,316,,27.8085,batch,python3 verify.py --replay history --whole --certificate G316_17.897
+1,G317_17.944,317,17.944,317,,45.5164,batch,python3 verify.py --replay history --whole --certificate G317_17.944
+1,G318_17.978598,318,17.978598,318,318,63.2948,batch,python3 verify.py --replay history --whole --certificate G318_17.978598
+2,B19_4.827925,19,4.827925,,19,12.5767,batch,python3 verify.py --replay history --whole --certificate B19_4.827925
+2,B28_5.74559,28,5.74559,,28,37.8647,batch,python3 verify.py --replay history --whole --certificate B28_5.74559
+2,B29_5.820665,29,5.820665,,29,36.7038,batch,python3 verify.py --replay history --whole --certificate B29_5.820665
+2,B38_6.5800012,38,6.5800012,,38,33.2071,batch,python3 verify.py --replay history --whole --certificate B38_6.5800012
+2,B39_6.66347501,39,6.66347501,,39,30.2938,batch,python3 verify.py --replay history --whole --certificate B39_6.66347501
+2,B40_6.735385,40,6.735385,,40,37.7618,batch,python3 verify.py --replay history --whole --certificate B40_6.735385
+2,B41_6.802893,41,6.802893,,41,37.5116,batch,python3 verify.py --replay history --whole --certificate B41_6.802893
+2,G56_7.83208,56,7.83208,,56,10.0682,batch,python3 verify.py --replay history --whole --certificate G56_7.83208
+2,G57_7.895242,57,7.895242,,57,12.1036,batch,python3 verify.py --replay history --whole --certificate G57_7.895242
+2,G68_8.558798,68,8.558798,,68,7.3481,batch,python3 verify.py --replay history --whole --certificate G68_8.558798
+2,G69_8.644279,69,8.644279,,69,13.8321,batch,python3 verify.py --replay history --whole --certificate G69_8.644279
+2,G70_8.68363,70,8.68363,,70,6.6378,batch,python3 verify.py --replay history --whole --certificate G70_8.68363
+2,G71_8.74195,71,8.74195,,71,7.6129,batch,python3 verify.py --replay history --whole --certificate G71_8.74195
+2,G72_8.807476,72,8.807476,,72,13.6786,batch,python3 verify.py --replay history --whole --certificate G72_8.807476
+2,G73_8.863921,73,8.863921,,73,15.6196,batch,python3 verify.py --replay history --whole --certificate G73_8.863921
+2,G86_9.559938,86,9.559938,,86,11.5126,batch,python3 verify.py --replay history --whole --certificate G86_9.559938
+2,G87_9.617147,87,9.617147,,87,8.3394,batch,python3 verify.py --replay history --whole --certificate G87_9.617147
+2,G88_9.675194,88,9.675194,,88,10.8987,batch,python3 verify.py --replay history --whole --certificate G88_9.675194
+2,G91_9.840676,91,9.840676,,91,23.2271,batch,python3 verify.py --replay history --whole --certificate G91_9.840676
+2,G92_9.889865,92,9.889865,,92,24.6145,batch,python3 verify.py --replay history --whole --certificate G92_9.889865
+2,G102_10.366636,102,10.366636,,102,12.6482,batch,python3 verify.py --replay history --whole --certificate G102_10.366636
+2,G103_10.417096,103,10.417096,,103,13.7109,batch,python3 verify.py --replay history --whole --certificate G103_10.417096
+2,G105_10.511208,105,10.511208,,105,15.0027,batch,python3 verify.py --replay history --whole --certificate G105_10.511208
+2,G106_10.541695,106,10.541695,,106,11.6635,batch,python3 verify.py --replay history --whole --certificate G106_10.541695
+2,G107_10.61024,107,10.61024,,107,12.0832,batch,python3 verify.py --replay history --whole --certificate G107_10.61024
+2,G108_10.665244,108,10.665244,,108,14.677,batch,python3 verify.py --replay history --whole --certificate G108_10.665244
+2,G109_10.713064,109,10.713064,,109,14.6207,batch,python3 verify.py --replay history --whole --certificate G109_10.713064
+2,G110_10.76048,110,10.76048,,110,16.9706,batch,python3 verify.py --replay history --whole --certificate G110_10.76048
+2,G111_10.815511,111,10.815511,,111 112,32.0099,batch,python3 verify.py --replay history --whole --certificate G111_10.815511
+2,G113_10.870412,113,10.870412,,113,9.1794,batch,python3 verify.py --replay history --whole --certificate G113_10.870412
+2,G115_10.978227,115,10.978227,,115,19.8541,batch,python3 verify.py --replay history --whole --certificate G115_10.978227
+2,G122_11.3,122,11.3,,122,27.5635,batch,python3 verify.py --replay history --whole --certificate G122_11.3
+2,G123_11.33235,123,11.33235,,123,13.6656,batch,python3 verify.py --replay history --whole --certificate G123_11.33235
+2,G124_11.38087,124,11.38087,,124,16.848,batch,python3 verify.py --replay history --whole --certificate G124_11.38087
+2,G125_11.426927,125,11.426927,,125,18.3601,batch,python3 verify.py --replay history --whole --certificate G125_11.426927
+2,G126_11.472815,126,11.472815,,126,19.5653,batch,python3 verify.py --replay history --whole --certificate G126_11.472815
+2,G128_11.54,128,11.54,,128,15.5427,batch,python3 verify.py --replay history --whole --certificate G128_11.54
+2,G129_11.585,129,11.585,,129,29.8838,batch,python3 verify.py --replay history --whole --certificate G129_11.585
+2,G131_11.65396,131,11.65396,,131,14.5035,batch,python3 verify.py --replay history --whole --certificate G131_11.65396
+2,G132_11.699257,132,11.699257,,132,29.0816,batch,python3 verify.py --replay history --whole --certificate G132_11.699257
+2,G133_11.74706,133,11.74706,,133,17.0678,batch,python3 verify.py --replay history --whole --certificate G133_11.74706
+2,G134_11.78245,134,11.78245,,134,16.6459,batch,python3 verify.py --replay history --whole --certificate G134_11.78245
+2,G135_11.827986,135,11.827986,,135,9.32,batch,python3 verify.py --replay history --whole --certificate G135_11.827986
+2,G137_11.924446,137,11.924446,,137,12.2811,batch,python3 verify.py --replay history --whole --certificate G137_11.924446
+2,G138_11.985493,138,11.985493,,138,28.149,batch,python3 verify.py --replay history --whole --certificate G138_11.985493
+2,G145_12.276,145,12.276,,145,30.7046,batch,python3 verify.py --replay history --whole --certificate G145_12.276
+2,G146_12.311,146,12.311,,146,18.7475,batch,python3 verify.py --replay history --whole --certificate G146_12.311
+2,G147_12.353609,147,12.353609,,147,19.888,batch,python3 verify.py --replay history --whole --certificate G147_12.353609
+2,G148_12.39183,148,12.39183,,148,19.5654,batch,python3 verify.py --replay history --whole --certificate G148_12.39183
+2,G149_12.43738,149,12.43738,,149,26.6496,batch,python3 verify.py --replay history --whole --certificate G149_12.43738
+2,G150_12.475423,150,12.475423,,150,24.8123,batch,python3 verify.py --replay history --whole --certificate G150_12.475423
+2,G151_12.509596,151,12.509596,,151,23.3728,batch,python3 verify.py --replay history --whole --certificate G151_12.509596
+2,G152_12.53736,152,12.53736,,152,19.7564,batch,python3 verify.py --replay history --whole --certificate G152_12.53736
+2,G153_12.58,153,12.58,,153,31.26,batch,python3 verify.py --replay history --whole --certificate G153_12.58
+2,G154_12.610765,154,12.610765,,154,28.8195,batch,python3 verify.py --replay history --whole --certificate G154_12.610765
+2,G156_12.685737,156,12.685737,,156,62.7166,batch,python3 verify.py --replay history --whole --certificate G156_12.685737
+2,G157_12.718975,157,12.718975,,157,14.5308,batch,python3 verify.py --replay history --whole --certificate G157_12.718975
+2,G158_12.759861,158,12.759861,,158,16.8434,batch,python3 verify.py --replay history --whole --certificate G158_12.759861
+2,G159_12.808134,159,12.808134,,159,44.4141,batch,python3 verify.py --replay history --whole --certificate G159_12.808134
+2,G162_12.933693,162,12.933693,,162,16.3708,batch,python3 verify.py --replay history --whole --certificate G162_12.933693
+2,G163_12.984077,163,12.984077,,163,29.7208,batch,python3 verify.py --replay history --whole --certificate G163_12.984077
+2,G170_13.245,170,13.245,,170,21.4348,batch,python3 verify.py --replay history --whole --certificate G170_13.245
+2,G171_13.281726,171,13.281726,,171,19.2849,batch,python3 verify.py --replay history --whole --certificate G171_13.281726
+2,G172_13.313,172,13.313,,172,19.2905,batch,python3 verify.py --replay history --whole --certificate G172_13.313
+2,G173_13.354576,173,13.354576,,173,19.8786,batch,python3 verify.py --replay history --whole --certificate G173_13.354576
+2,G174_13.39283,174,13.39283,,174,21.3534,batch,python3 verify.py --replay history --whole --certificate G174_13.39283
+2,G175_13.43038,175,13.43038,,175,22.5539,batch,python3 verify.py --replay history --whole --certificate G175_13.43038
+2,G176_13.468272,176,13.468272,,176,23.9208,batch,python3 verify.py --replay history --whole --certificate G176_13.468272
+2,G178_13.531,178,13.531,,178,36.5307,batch,python3 verify.py --replay history --whole --certificate G178_13.531
+2,G179_13.564,179,13.564,,179,39.2836,batch,python3 verify.py --replay history --whole --certificate G179_13.564
+2,G180_13.6107,180,13.6107,,180,31.0584,batch,python3 verify.py --replay history --whole --certificate G180_13.6107
+2,G181_13.631,181,13.631,,181,53.5432,batch,python3 verify.py --replay history --whole --certificate G181_13.631
+2,G182_13.665,182,13.665,,182,46.0431,batch,python3 verify.py --replay history --whole --certificate G182_13.665
+2,G183_13.698,183,13.698,,183,24.077,batch,python3 verify.py --replay history --whole --certificate G183_13.698
+2,G184_13.731,184,13.731,,184,23.0625,batch,python3 verify.py --replay history --whole --certificate G184_13.731
+2,G185_13.764,185,13.764,,185,21.9057,batch,python3 verify.py --replay history --whole --certificate G185_13.764
+2,G186_13.797,186,13.797,,186,22.6703,batch,python3 verify.py --replay history --whole --certificate G186_13.797
+2,G187_13.85404,187,13.85404,,187,12.8837,batch,python3 verify.py --replay history --whole --certificate G187_13.85404
+2,G188_13.896762,188,13.896762,,188,16.2065,batch,python3 verify.py --replay history --whole --certificate G188_13.896762
+2,G189_13.932695,189,13.932695,,189,17.1074,batch,python3 verify.py --replay history --whole --certificate G189_13.932695
+2,G197_14.237,197,14.237,,197,46.55,batch,python3 verify.py --replay history --whole --certificate G197_14.237
+2,G198_14.256,198,14.256,,198,21.9036,batch,python3 verify.py --replay history --whole --certificate G198_14.256
+2,G199_14.291,199,14.291,,199,22.9723,batch,python3 verify.py --replay history --whole --certificate G199_14.291
+2,G200_14.326,200,14.326,,200,24.9876,batch,python3 verify.py --replay history --whole --certificate G200_14.326
+2,G201_14.361,201,14.361,,201,24.3512,batch,python3 verify.py --replay history --whole --certificate G201_14.361
+2,G202_14.396,202,14.396,,202,25.5177,batch,python3 verify.py --replay history --whole --certificate G202_14.396
+2,G203_14.431,203,14.431,,203,27.3639,batch,python3 verify.py --replay history --whole --certificate G203_14.431
+2,G204_14.465,204,14.465,,204,27.297,batch,python3 verify.py --replay history --whole --certificate G204_14.465
+2,G206_14.529,206,14.529,,206,41.209,batch,python3 verify.py --replay history --whole --certificate G206_14.529
+2,G207_14.56,207,14.56,,207,47.9616,batch,python3 verify.py --replay history --whole --certificate G207_14.56
+2,G208_14.591,208,14.591,,208,52.3888,batch,python3 verify.py --replay history --whole --certificate G208_14.591
+2,G209_14.622,209,14.622,,209,59.6474,batch,python3 verify.py --replay history --whole --certificate G209_14.622
+2,G210_14.653,210,14.653,,210,55.6567,batch,python3 verify.py --replay history --whole --certificate G210_14.653
+2,G211_14.684,211,14.684,,211,26.1199,batch,python3 verify.py --replay history --whole --certificate G211_14.684
+2,G212_14.715,212,14.715,,212,27.973,batch,python3 verify.py --replay history --whole --certificate G212_14.715
+2,G213_14.746,213,14.746,,213,28.901,batch,python3 verify.py --replay history --whole --certificate G213_14.746
+2,G214_14.777,214,14.777,,214,28.1362,batch,python3 verify.py --replay history --whole --certificate G214_14.777
+2,G215_14.80771,215,14.80771,,215,23.275,batch,python3 verify.py --replay history --whole --certificate G215_14.80771
+2,G217_14.903691,217,14.903691,,217,20.7405,batch,python3 verify.py --replay history --whole --certificate G217_14.903691
+2,G218_14.937202,218,14.937202,,218,21.6982,batch,python3 verify.py --replay history --whole --certificate G218_14.937202
+2,G226_15.222,226,15.222,,226,65.6294,batch,python3 verify.py --replay history --whole --certificate G226_15.222
+2,G227_15.239,227,15.239,,227,26.5277,batch,python3 verify.py --replay history --whole --certificate G227_15.239
+2,G228_15.272,228,15.272,,228,27.2437,batch,python3 verify.py --replay history --whole --certificate G228_15.272
+2,G229_15.305,229,15.305,,229,31.0503,batch,python3 verify.py --replay history --whole --certificate G229_15.305
+2,G230_15.338,230,15.338,,230,31.721,batch,python3 verify.py --replay history --whole --certificate G230_15.338
+2,G231_15.37,231,15.37,,231,31.2615,batch,python3 verify.py --replay history --whole --certificate G231_15.37
+2,G232_15.403,232,15.403,,232,32.351,batch,python3 verify.py --replay history --whole --certificate G232_15.403
+2,G233_15.435,233,15.435,,233,32.9527,batch,python3 verify.py --replay history --whole --certificate G233_15.435
+2,G234_15.467,234,15.467,,234,33.3531,batch,python3 verify.py --replay history --whole --certificate G234_15.467
+2,G236_15.527,236,15.527,,236,58.0054,batch,python3 verify.py --replay history --whole --certificate G236_15.527
+2,G237_15.556,237,15.556,,237,66.1904,batch,python3 verify.py --replay history --whole --certificate G237_15.556
+2,G238_15.5965,238,15.5965,,238,50.2415,batch,python3 verify.py --replay history --whole --certificate G238_15.5965
+2,G239_15.614,239,15.614,,239,76.9577,batch,python3 verify.py --replay history --whole --certificate G239_15.614
+2,G240_15.644,240,15.644,,240,85.787,batch,python3 verify.py --replay history --whole --certificate G240_15.644
+2,G241_15.673,241,15.673,,241,64.3877,batch,python3 verify.py --replay history --whole --certificate G241_15.673
+2,G242_15.702,242,15.702,,242,35.7494,batch,python3 verify.py --replay history --whole --certificate G242_15.702
+2,G243_15.731,243,15.731,,243,35.9829,batch,python3 verify.py --replay history --whole --certificate G243_15.731
+2,G244_15.75901,244,15.75901,,244,34.9245,batch,python3 verify.py --replay history --whole --certificate G244_15.75901
+2,G246_15.81933,246,15.81933,,246,32.7625,batch,python3 verify.py --replay history --whole --certificate G246_15.81933
+2,G247_15.86634,247,15.86634,,247,18.8142,batch,python3 verify.py --replay history --whole --certificate G247_15.86634
+2,G248_15.909745,248,15.909745,,248,29.1276,batch,python3 verify.py --replay history --whole --certificate G248_15.909745
+2,G249_15.941142,249,15.941142,,249,29.4332,batch,python3 verify.py --replay history --whole --certificate G249_15.941142
+2,G257_16.20025,257,16.20025,,257,47.3119,batch,python3 verify.py --replay history --whole --certificate G257_16.20025
+2,G258_16.225,258,16.225,,258,34.3332,batch,python3 verify.py --replay history --whole --certificate G258_16.225
+2,G259_16.255,259,16.255,,259,34.9519,batch,python3 verify.py --replay history --whole --certificate G259_16.255
+2,G260_16.286,260,16.286,,260,35.7,batch,python3 verify.py --replay history --whole --certificate G260_16.286
+2,G261_16.317,261,16.317,,261,38.3211,batch,python3 verify.py --replay history --whole --certificate G261_16.317
+2,G262_16.347,262,16.347,,262,36.5533,batch,python3 verify.py --replay history --whole --certificate G262_16.347
+2,G264_16.409,264,16.409,,264,41.3272,batch,python3 verify.py --replay history --whole --certificate G264_16.409
+2,G265_16.439,265,16.439,,265,42.4481,batch,python3 verify.py --replay history --whole --certificate G265_16.439
+2,G266_16.469,266,16.469,,266,41.903,batch,python3 verify.py --replay history --whole --certificate G266_16.469
+2,G267_16.51,267,16.51,,267,83.1663,batch,python3 verify.py --replay history --whole --certificate G267_16.51
+2,G268_16.525,268,16.525,,268,68.6948,batch,python3 verify.py --replay history --whole --certificate G268_16.525
+2,G269_16.553,269,16.553,,269,81.9878,batch,python3 verify.py --replay history --whole --certificate G269_16.553
+2,G270_16.58,270,16.58,,270,76.3475,batch,python3 verify.py --replay history --whole --certificate G270_16.58
+2,G272_16.635,272,16.635,,272,94.8446,batch,python3 verify.py --replay history --whole --certificate G272_16.635
+2,G273_16.662,273,16.662,,273,79.4752,batch,python3 verify.py --replay history --whole --certificate G273_16.662
+2,G274_16.69,274,16.69,,274,47.2423,batch,python3 verify.py --replay history --whole --certificate G274_16.69
+2,G275_16.71701,275,16.71701,,275,117.4607,batch,python3 verify.py --replay history --whole --certificate G275_16.71701
+2,G276_16.744,276,16.744,,276,45.6417,batch,python3 verify.py --replay history --whole --certificate G276_16.744
+2,G277_16.7688,277,16.7688,,277,37.2435,batch,python3 verify.py --replay history --whole --certificate G277_16.7688
+2,G279_16.83016,279,16.83016,,279,42.2971,batch,python3 verify.py --replay history --whole --certificate G279_16.83016
+2,G280_16.87436,280,16.87436,,280,27.7411,batch,python3 verify.py --replay history --whole --certificate G280_16.87436
+2,G281_16.915082,281,16.915082,,281,36.3791,batch,python3 verify.py --replay history --whole --certificate G281_16.915082
+2,G282_16.944616,282,16.944616,,282,36.5444,batch,python3 verify.py --replay history --whole --certificate G282_16.944616
+2,G291_17.212,291,17.212,,291,42.1032,batch,python3 verify.py --replay history --whole --certificate G291_17.212
+2,G292_17.241,292,17.241,,292,42.9883,batch,python3 verify.py --replay history --whole --certificate G292_17.241
+2,G293_17.27,293,17.27,,293,44.2355,batch,python3 verify.py --replay history --whole --certificate G293_17.27
+2,G295_17.327,295,17.327,,295,47.7768,batch,python3 verify.py --replay history --whole --certificate G295_17.327
+2,G296_17.356,296,17.356,,296,47.6782,batch,python3 verify.py --replay history --whole --certificate G296_17.356
+2,G297_17.385,297,17.385,,297,50.0899,batch,python3 verify.py --replay history --whole --certificate G297_17.385
+2,G299_17.442,299,17.442,,299,55.2319,batch,python3 verify.py --replay history --whole --certificate G299_17.442
+2,G300_17.471,300,17.471,,300,55.3483,batch,python3 verify.py --replay history --whole --certificate G300_17.471
+2,G302_17.524,302,17.524,,302,92.0336,batch,python3 verify.py --replay history --whole --certificate G302_17.524
+2,G303_17.55,303,17.55,,303,94.306,batch,python3 verify.py --replay history --whole --certificate G303_17.55
+2,G304_17.576,304,17.576,,304,97.8389,batch,python3 verify.py --replay history --whole --certificate G304_17.576
+2,G305_17.601,305,17.601,,305,102.827,batch,python3 verify.py --replay history --whole --certificate G305_17.601
+2,G306_17.627,306,17.627,,306,118.387,batch,python3 verify.py --replay history --whole --certificate G306_17.627
+2,G308_17.679,308,17.679,,308,91.9389,batch,python3 verify.py --replay history --whole --certificate G308_17.679
+2,G309_17.705,309,17.705,,309,58.6161,batch,python3 verify.py --replay history --whole --certificate G309_17.705
+2,G310_17.73001,310,17.73001,,310,76.5428,batch,python3 verify.py --replay history --whole --certificate G310_17.73001
+2,G311_17.75212,311,17.75212,,311,42.9351,batch,python3 verify.py --replay history --whole --certificate G311_17.75212
+2,G313_17.8096,313,17.8096,,313,50.704,batch,python3 verify.py --replay history --whole --certificate G313_17.8096
+2,G315_17.88397,315,17.88397,,315,37.1181,batch,python3 verify.py --replay history --whole --certificate G315_17.88397
+2,G316_17.919821,316,17.919821,,316,48.6343,batch,python3 verify.py --replay history --whole --certificate G316_17.919821
+2,G317_17.947702,317,17.947702,,317,48.0734,batch,python3 verify.py --replay history --whole --certificate G317_17.947702

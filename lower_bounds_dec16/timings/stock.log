@@ -1,0 +1,10 @@
+best counts 9 n below 325 5 exact 4
+PASS exact10 rows 1 CPU 16.18 s
+PASS exact11 rows 1 CPU 6.99 s
+PASS micro/G325_18.163166 rows 1 CPU 28.97 s
+PASS micro/G326_18.198655 rows 1 CPU 34.01 s
+PASS exact12-31 rows 2 CPU 20.61 s
+PASS tiny/19 rows 1 CPU 12.41 s
+PASS period/EW540-660-0-ET721000000-5-u43-26-2700-1180-132-1000 rows 1 CPU 22.96 s
+PASS shifted/75 rows 1 CPU 22.58 s
+PASS 8 shared certificates CPU 166.34 s wall 77.02 s

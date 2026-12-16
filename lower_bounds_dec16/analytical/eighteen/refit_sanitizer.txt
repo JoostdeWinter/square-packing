@@ -1,0 +1,3 @@
+PASS arithmetic 80 endpoints, axis minimum 999995792
+PASS corner roots 19845 nodes 2985417 max_depth 40 least 999970000 cpu_seconds 29.044
+PASS corner refit subject to the integer and fractional checks

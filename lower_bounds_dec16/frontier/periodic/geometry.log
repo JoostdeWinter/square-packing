@@ -1,0 +1,6 @@
+PASS 16 symmetry, strip mass and saving 3680214120139/640000000000
+PASS wall envelope 649050539567/32000000000
+PASS low wall 116 levels 66234 boxes
+PASS corner roots 84 nodes 23140576 leaves 13263364 least 281474976715706 angular splits 3458746
+PASS wall roots 82 nodes 2497039 leaves 1356134 least 281474976724325 angular splits 217561
+PASS CPU seconds including compilation 105.591

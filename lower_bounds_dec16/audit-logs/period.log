@@ -1,0 +1,1 @@
+PASS {'compressed boards': 82, 'periodic rows': 1411, 'wall pads': 76, 'signed rows': 1367, 'slope checks': 47104, 'interval enclosures': 502523, 'overlap integrals': 26}

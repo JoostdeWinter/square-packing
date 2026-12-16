@@ -1,0 +1,2 @@
+PASS exact area comparisons 10075
+PASS positive and negative single-tile tests under the sanitizer

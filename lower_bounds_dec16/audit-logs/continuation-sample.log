@@ -1,0 +1,37 @@
+Exercise of all shared proofs plus two extra jobs, conditional on the original Step 4. Selected rows only.
+Accelerated continuation after a successful full standalone replay.
+best counts 68 n below 325 23 exact 21
+REUSE exact10 from prior full standalone replay
+REUSE exact11 from prior full standalone replay
+REUSE exact12-31 from prior full standalone replay
+REUSE fractional from prior full standalone replay
+AUDIT 269 grid side 16.56603
+REUSE grid/269 from prior full standalone replay
+AUDIT 303 grid side 17.56102
+REUSE grid/303 from prior full standalone replay
+REUSE micro/G207_14.57149 from prior full standalone replay
+REUSE micro/G267_16.544184 from prior full standalone replay
+REUSE mid/G113_10.90897 from prior full standalone replay
+REUSE mid/G151_12.541084 from prior full standalone replay
+REUSE mid/G153_12.614064 from prior full standalone replay
+REUSE mid/G155_12.701034 from prior full standalone replay
+REUSE mid/G178_13.564254 from prior full standalone replay
+REUSE period/ES916000000-6-u51-14000-100-27-1500-1 from prior full standalone replay
+REUSE period/ES934000000-5-u52-18500-100-27-2000-1 from prior full standalone replay
+REUSE period/ET555700020-5-u43-26-2200-970-160-790 from prior full standalone replay
+REUSE period/ET646999980-5-u33-26-2700-860-150-800 from prior full standalone replay
+REUSE refit from prior full standalone replay
+AUDIT 28 L 5.74678432803 deficit 1e-10
+REUSE tiny/28 from prior full standalone replay
+AUDIT 30 L 5.89530421676 deficit 9.9992e-08
+REUSE tiny/30 from prior full standalone replay
+AUDIT 37 L 6.5002852346 deficit 1e-10
+REUSE tiny/37 from prior full standalone replay
+ASSUMPTION: same standalone proofs and inputs already verified in full.
+PASS 2668 file checksums
+Local progress file <workdir>/trials v2/local test/.squaremath-817/61152c3904c3a196755f5cbf2bd2ef50e02fe20fc06b3d0769719cfb8902cf2d.json
+PASS core rows 1 CPU 0.04 s
+PASS chord/C628_25123000800000 rows 1 CPU 0.18 s
+Finished 2 checks now and 0 in earlier local sessions. Times cover this invocation only.
+PASS 2 shared certificates CPU 7.89 s wall 17.98 s
+Conditional on the full standalone replay. Reused 21 coverage checks.

@@ -1,0 +1,7 @@
+PASS tiny/19 84 trees
+PASS quadrant 24 trees
+PASS b00 84 trees
+PASS b01 84 trees
+PASS b10 84 trees
+PASS b11 84 trees
+PASS 444 tree encodings. This diagnostic checks no pose coverage.

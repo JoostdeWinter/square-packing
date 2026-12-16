@@ -1,0 +1,16 @@
+Slack 2083364258498816354179909/3125000000000000000000000 conservative slack 426673000139/640000000000
+cap 9 phase 8 cost 231626067687/640000000000 constant 8196166055531/160000000000
+cap 16 phase 8 cost 373943842431/640000000000 constant 333539353211/6400000000
+cap 32 phase 8 cost 2004049110003/2560000000000 constant 33862209061379/640000000000
+cap 64 phase 8 cost 2733960332819/2560000000000 constant 6918424056839/128000000000
+cap 96 phase 8 cost 229210269531/160000000000 constant 555086316623/10000000000
+PASS uniform inequality
+PASS directed arithmetic 135 strict endpoints
+PASS mesh argument for 56 smaller pairs and all k>=28
+best counts 133 n below 325 87 exact 0
+economy counts 133 n below 325 87 exact 0
+standalone counts 133 n below 325 87 exact 0
+PASS 193 shared certificates CPU 19.20 s wall 132.17 s
+Arithmetic and receipt audit only. Use --replay to test pose coverage.
+PASS finite cases 133 least endpoint margin 68625543/26200000000 at n 338
+PASS all integers k>=7, -5<=r<=k/5 arithmetic only, coverage not replayed CPU seconds 44.05

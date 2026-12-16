@@ -1,0 +1,15 @@
+PASS unfiltered file and overlap check
+PASS missing acknowledgement
+PASS abbreviated acknowledgement
+PASS conflicting options
+PASS reject filtering
+PASS reject zero workers
+PASS reject new folder as original
+PASS modified original manifest
+PASS modified shared witness
+PASS modified final manifest entry
+PASS missing archived documentation
+PASS modified embedded manifest
+PASS modified current ledger
+PASS command construction and failure propagation
+All checks used disposable copies. The proof subprocess was stubbed and no geometry replayed.

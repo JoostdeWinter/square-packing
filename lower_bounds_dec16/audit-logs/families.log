@@ -1,0 +1,10 @@
+PASS 21 exact table entries of the form s(k² − 6) = k
+PASS s(k² + 1) > k + 2/k for k from 6 through 31
+PASS s(k² + 2) > k + 3/k for k from 6 through 31
+PASS s(k² + 3) > k + 3/k for k from 6 through 31
+PASS s(k² + k − 5) > k + 1/2 + 1/(3k + 77) for k from 7 through 31
+PASS squared side exceeds n+3 for 864 cases, 37<=n<=1000, 1<=m<=2k-3
+PASS side exceeds k+(m+3)/(2k) on the same range up to m=2k-4
+PASS squared side minus count exceeds 4 for 657 ledger rows and the known 190.
+PASS squared side minus count exceeds 9/2 for 521 ledger rows and the known 190.
+PASS squared side minus count exceeds 9/2 for 533 ledger rows and the known 190.

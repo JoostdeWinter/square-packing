@@ -1,0 +1,13 @@
+PASS 19 baseline 0.600 accelerated 0.377 CPU s
+PASS 101 baseline 0.887 accelerated 0.543 CPU s
+PASS 210 baseline 1.619 accelerated 1.182 CPU s
+PASS 297 baseline 4.887 accelerated 0.938 CPU s
+PASS 402 baseline 3.536 accelerated 0.553 CPU s
+PASS repeated root and two rejected holes on 402
+PASS 963-b00 baseline 2.362 accelerated 0.694 CPU s
+PASS 963-b01 baseline 4.096 accelerated 0.686 CPU s
+PASS 963-b10 baseline 3.838 accelerated 0.659 CPU s
+PASS 963-b11 baseline 9.507 accelerated 1.123 CPU s
+PASS repeated root and two rejected holes on 963-b11
+PASS rejected a deficient final root after two valid roots
+PASS 27 paired roots. Baseline 31.332 accelerated 6.754 CPU s

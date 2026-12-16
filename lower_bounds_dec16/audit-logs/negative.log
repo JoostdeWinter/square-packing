@@ -1,0 +1,5 @@
+PASS larger grids 30 local inputs 60 rectangle entries 166980
+Maximum local mass 408980800298569320790944461/3125000000000000000000000 maximum local coordinate 287579221/25000000
+PASS both large-grid readers reject broken symmetry, negative weights and excess mass
+PASS no credit carried from an axis root to the final deficient diagonal root
+PASS all six traversal statistics agree on 5 roots, 1611 nodes and 256 angular splits

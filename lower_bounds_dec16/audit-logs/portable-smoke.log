@@ -1,0 +1,30 @@
+Compatibility exercise on Linux. No native Windows execution.
+Isolated copy with resource disabled, spawn workers, the Windows reporting and trap paths selected, and spaces in project, compiler and temporary paths.
+Setup, accelerated standalone cases 259 and 300, historical standalone case 269, then conditional economy cases 19, 28 and 297.
+
+Checking the compiler and runtime before starting the proof jobs...
+PASS low wall 116 levels 66234 boxes
+PASS setup. No geometry results are inferred from this test.
+Accelerated verification from scratch. Historical traversal counters may differ.
+Windows timings report elapsed seconds. Child CPU time is unavailable.
+standalone counts 2 n below 325 2 exact 0
+Checking the compiler and runtime before starting the proof jobs...
+PASS setup. No geometry results are inferred from this test.
+PASS strip/259 rows 1 elapsed 17.48 s
+PASS strip/300 rows 1 elapsed 35.45 s
+PASS 2 shared certificates wall 46.22 s
+Windows timings report elapsed seconds. Child CPU time is unavailable.
+standalone counts 1 n below 325 1 exact 0
+Checking the compiler and runtime before starting the proof jobs...
+PASS setup. No geometry results are inferred from this test.
+PASS grid/269 rows 1 elapsed 78.15 s
+PASS 1 shared certificates wall 88.85 s
+Windows timings report elapsed seconds. Child CPU time is unavailable.
+economy counts 3 n below 325 3 exact 0
+Checking the compiler and runtime before starting the proof jobs...
+PASS setup. No geometry results are inferred from this test.
+PASS tinystrip/19 rows 1 elapsed 4.58 s
+PASS strip/297 rows 1 elapsed 0.78 s
+PASS gold28 rows 1 elapsed 7.94 s
+PASS 3 shared certificates wall 17.05 s
+Uses prior T-403, T-422 and T-395 coverage where applicable. Add --whole to replay those too.

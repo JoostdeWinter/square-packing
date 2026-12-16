@@ -1,0 +1,8 @@
+mesh 16 corner supplement 7/25000
+PASS corner roots 84 nodes 29620868 leaves 17124535 least 281474976721251 angular splits 4721905
+Corner and compiler CPU seconds 98.497
+PASS low wall 116 levels 66234 boxes
+PASS wall roots 82 nodes 2497039 leaves 1356134 least 281474976724325 angular splits 217561
+grid 70 L 868363/100000 mass 1749999997464861106697/25000000000000000000 deficit 1.0140555573212e-07 rectangles 746
+PASS grid n=70 L=868363/100000 roots 84 nodes 1261145 leaves 662205 least 281474977990821 angular splits 67101
+PASS CPU seconds including compilation 118.462

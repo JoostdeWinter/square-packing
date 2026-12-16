@@ -1,0 +1,9 @@
+PASS 2622 unchanged original files including all ledgers and witnesses
+PASS recorded best run covers 817 rows and 310 checks
+PASS six ways of dividing the proofs and six CPU budgets
+PASS recorded standalone run covers 817 rows and 174 checks
+PASS six ways of dividing the proofs and six CPU budgets
+PASS 817 assignments to 32 strongest and 16 standalone parts
+PASS accelerated sources match mesh test build
+PASS recorded conditional economy run covers 817 rows and 230 checks
+Audit only. Run verify.py --replay best --fast for the geometry.

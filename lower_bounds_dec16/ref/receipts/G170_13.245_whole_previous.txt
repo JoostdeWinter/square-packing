@@ -1,0 +1,6 @@
+grid 170 L 2649/200 mass 67999999957998099/400000000000000 deficit 1.050047525e-07 rectangles 1327
+PASS grid n=170 L=2649/200 roots 84 nodes 4920937 leaves 2667960 least 281474976995128 angular splits 436995
+
+Optimized replay
+PASS grid n=170 L=2649/200 roots 84 nodes 4491536 leaves 2395769 least 281474976794576 angular splits 314492
+cpu 49.8409 wall 395.131

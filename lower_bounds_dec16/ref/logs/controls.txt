@@ -1,0 +1,8 @@
+PASS exact reference mass
+PASS rejected negative density
+PASS rejected asymmetric grid
+PASS rejected excess mass
+PASS rejected missing angle bin
+PASS rejected insufficient recorded coverage
+PASS deletion and border conditions
+PASS positive and negative single-tile tests under the sanitizer

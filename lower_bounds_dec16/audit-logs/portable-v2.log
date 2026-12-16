@@ -1,0 +1,42 @@
+Linux compatibility exercise, simulated Windows paths. Unix resource disabled, spawn workers, trap wall code, spaces in paths, progress journal. No native Windows runtime.
+Square packing | 817 lower bounds | Windows review
+Checks read the extracted files and build in a temporary directory.
+PASS 2668 file checksums
+Options 2, 5 and 8 save progress locally. After an interruption they use your own finished checks.
+A successful run clears its progress file. See WINDOWS.md for fresh commands.
+
+  1   Short check for all 817 counts, using three prior results
+  2   Step 4 for all 817 counts from scratch, accelerated
+  3   One of 16 independent parts of Step 4
+  4   Only the 21 exact improvements
+  5   All 817 strongest endpoints from scratch, longest run
+  6   Setup test only, including the wall checker
+  7   One of 32 independent parts of the strongest table
+  8   Finish the strongest table after the original Step 4 passed in full
+
+Checking the compiler and runtime before starting the proof jobs...
+PASS low wall 116 levels 66234 boxes
+PASS setup. No geometry results are inferred from this test.
+Accelerated replay with local progress enabled. Only use your own saved checks.
+Windows timings report elapsed seconds. Child CPU time is unavailable.
+best counts 2 n below 325 0 exact 0
+PASS 2668 file checksums
+Local progress file <workdir>/trials v2/../Windows smoke test/Temp folder/.squaremath-817/a332746183db46ac94a931f621e81f1e5c75c0cbd8d47373650ffb2d96e3cb46.json
+Checking the compiler and runtime before starting the proof jobs...
+PASS low wall 116 levels 66234 boxes
+PASS setup. No geometry results are inferred from this test.
+PASS chord/C628_25123000800000 rows 1 elapsed 0.38 s
+PASS strict rows 1 elapsed 121.91 s
+Finished 2 checks now and 0 in earlier local sessions. Times cover this invocation only.
+PASS 2 shared certificates wall 132.12 s
+Accelerated replay with local progress enabled. Only use your own saved checks.
+Windows timings report elapsed seconds. Child CPU time is unavailable.
+standalone counts 2 n below 325 2 exact 0
+PASS 2668 file checksums
+Local progress file <workdir>/trials v2/../Windows smoke test/Temp folder/.squaremath-817/585771907edf12ea2f2013318f999b372cfdfd0fe1e99ab65fd22dfb109d59d1.json
+Checking the compiler and runtime before starting the proof jobs...
+PASS setup. No geometry results are inferred from this test.
+PASS strip/300 rows 1 elapsed 9.85 s
+PASS strip/259 rows 1 elapsed 10.76 s
+Finished 2 checks now and 0 in earlier local sessions. Times cover this invocation only.
+PASS 2 shared certificates wall 19.80 s

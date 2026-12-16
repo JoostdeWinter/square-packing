@@ -1,0 +1,13 @@
+PASS n=104 L=10.45005 roots 84 nodes 2475316 leaves 1352571 least 281474976710977 angular splits 244849
+PASS n=127 L=11.50175 roots 84 nodes 1901197 leaves 982122 least 281474978061191 angular splits 67220
+PASS n=37 L=6.500035 roots 84 nodes 2669992 leaves 1445597 least 281474976845354 angular splits 226734
+PASS n=42 L=6.872901 roots 84 nodes 2712521 leaves 1495755 least 281474976874998 angular splits 289091
+PASS n=50 L=7.437525 roots 84 nodes 2032721 leaves 1083973 least 281474976734600 angular splits 142368
+PASS n=65 L=8.366611 roots 84 nodes 1089222 leaves 563654 least 281474979851692 angular splits 41423
+PASS n=66 L=8.446 roots 84 nodes 1234330 leaves 640677 least 281474976757485 angular splits 49927
+PASS n=67 L=8.500003 roots 84 nodes 1128750 leaves 586521 least 281474976784616 angular splits 47510
+PASS n=74 L=8.88826 roots 84 nodes 910845 leaves 469477 least 281474977681265 angular splits 31665
+PASS n=83 L=9.3830035 roots 84 nodes 1105288 leaves 563433 least 281474980276432 angular splits 24044
+PASS n=84 L=9.4501 roots 84 nodes 1957155 leaves 1034096 least 281474977363553 angular splits 117863
+PASS n=85 L=9.5006 roots 84 nodes 1511271 leaves 786403 least 281474977174245 angular splits 66206
+PASS n=93 L=9.9003 roots 84 nodes 1027151 leaves 528948 least 281474978948816 angular splits 32582

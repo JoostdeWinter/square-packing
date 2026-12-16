@@ -1,0 +1,1 @@
+PASS direct integral 479 unique source rows {('expansion', 'padcut'): 198, ('contraction', 'padcut'): 113, ('contraction', 'windows'): 75, ('expansion', 'windows'): 80, ('unchanged', 'original'): 9, ('unchanged', 'padcut'): 3, ('expansion', 'net'): 1}

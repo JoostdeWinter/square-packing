@@ -1,0 +1,6 @@
+PASS input arithmetic (15 local targets, 32 cited lower bounds)
+PASS 16 symmetry, strip mass and saving 3680214120139/640000000000
+PASS wall envelope 649050539567/32000000000
+PASS low wall 116 levels 66234 boxes
+PASS corner roots 84 nodes 34653309 leaves 19201958 least 281474976710664 angular splits 3903919
+PASS wall roots 82 nodes 3218275 leaves 1793397 least 281474976778081 angular splits 373293

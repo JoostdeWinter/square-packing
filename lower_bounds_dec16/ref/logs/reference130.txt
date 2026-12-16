@@ -1,0 +1,3 @@
+start r g_130_11.615
+PASS 130 side 2323/200 whole board bins 84 nodes 2300188 least 281474977078385
+complete r g_130_11.615 84 51.678 CPU s

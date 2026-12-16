@@ -1,0 +1,4 @@
+PASS strict arithmetic margins for 80 rows
+PASS axis minimum 999997173
+PASS corner roots 19845 nodes 2722258 max_depth 43 least 999970000 cpu_seconds 12.6967
+PASS stronger corner extension assuming both integer and fractional replays passed

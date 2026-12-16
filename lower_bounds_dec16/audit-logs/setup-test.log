@@ -1,0 +1,3 @@
+Checking the compiler and runtime before starting the proof jobs...
+PASS low wall 116 levels 66234 boxes
+PASS setup. No geometry results are inferred from this test.

@@ -1,0 +1,5 @@
+best counts 817 n below 325 219 exact 21
+economy counts 817 n below 325 219 exact 21
+standalone counts 817 n below 325 219 exact 21
+PASS 561 shared certificates CPU 69.67 s wall 244.19 s
+Arithmetic and receipt audit only. Use --replay to test pose coverage.

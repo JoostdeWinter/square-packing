@@ -1,0 +1,3 @@
+PASS arithmetic for 80 reduced-density bounds. Requires the integer, fractional and refit geometry.
+PASS integer weights, axes, seam overlaps and shifted wall profiles for the refitted boards
+PASS finite inequality on 765 ledger rows. Smallest margin 474073/11000000000 at n 954

@@ -1,0 +1,19 @@
+corner completed through bin 15
+corner completed through bin 31
+corner completed through bin 47
+corner completed through bin 63
+corner completed through bin 79
+corner completed through bin 83
+PASS corner roots 84 nodes 6702882 leaves 3372645 least 281474976712291 angular splits 780828
+Corner CPU 31.379
+PASS low wall 116 levels 66234 boxes
+wall completed through bin 17
+wall completed through bin 33
+wall completed through bin 49
+wall completed through bin 65
+wall completed through bin 81
+wall completed through bin 83
+PASS wall roots 82 nodes 2445150 leaves 1241538 least 281474976787336 angular splits 38207
+grid 70 L 868363/100000 mass 1749999997464861106697/25000000000000000000 deficit 1.0140555573212e-07 rectangles 746
+PASS grid n=70 L=868363/100000 roots 84 nodes 1261145 leaves 662205 least 281474977990821 angular splits 67101
+PASS polish CPU seconds 43.052

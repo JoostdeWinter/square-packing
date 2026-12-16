@@ -1,0 +1,4 @@
+PASS board 11 roots 15000 nodes 1841222 CPU cumulative 17.8817
+PASS board 12 roots 7056 nodes 510146 CPU cumulative 28.2052
+PASS board 13 roots 2106 nodes 208588 CPU cumulative 32.0248
+PASS board 15 roots 29400 nodes 2950884 CPU cumulative 83.8266

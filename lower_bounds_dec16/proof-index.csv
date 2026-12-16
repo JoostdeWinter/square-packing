@@ -1,0 +1,562 @@
+proof,method,main_input,record,available_extra_strip,best_cpu_s,best_counts,standalone_cpu_s,standalone_counts,economy_cpu_s,economy_counts
+chord/C628_25123000800000,diced/SLICES.md,diced/validated/C628_25123000800000.txt,diced/validated/C628_25123000800000.log,,0.14,628,,,,
+chord/C680_26137259600000,diced/SLICES.md,diced/validated/C680_26137259600000.txt,diced/validated/C680_26137259600000.log,,0.09,680,,,,
+chord/C733_27132110300000,diced/SLICES.md,diced/validated/C733_27132110300000.txt,diced/validated/C733_27132110300000.log,,0.13,733,,,,
+chord/C788_28127419500000,diced/SLICES.md,diced/validated/C788_28127419500000.txt,diced/validated/C788_28127419500000.log,,0.05,788,,,,
+chord/C845_29122906900000,diced/SLICES.md,diced/validated/C845_29122906900000.txt,diced/validated/C845_29122906900000.log,,0.09,845,,,,
+chord/C904_30118774300000,diced/SLICES.md,diced/validated/C904_30118774300000.txt,diced/validated/C904_30118774300000.log,,0.11,904,,,,
+chord/C905_30134311900000,diced/SLICES.md,diced/validated/C905_30134311900000.txt,diced/validated/C905_30134311900000.log,,0.09,905,,,,
+chord/C965_31114781900000,diced/SLICES.md,diced/validated/C965_31114781900000.txt,diced/validated/C965_31114781900000.log,,0.10,965,,,,
+chord/C966_31129780000000,diced/SLICES.md,diced/validated/C966_31129780000000.txt,diced/validated/C966_31129780000000.log,,0.11,966,,,,
+core,audits/kminus.md,audits/kminus.csv,audit-logs/kminus.log,,0.06,282 317 354 393 434 477 521 522 568 569 617 618 668 669 720 721 722 775 776 777 832 833 834 891 892 893 952 953 954,,,,
+exact10,analytical/ninetyfour/README.md,analytical/ninetyfour/,analytical/ninetyfour/receipt.log,,17.47,94,19.08,94,18.52,94
+exact11,eleven/README.md,eleven/lines.txt,eleven/replay.txt,,6.79,115,7.69,115,7.43,115
+exact12-31,analytical/eighteen/README.md,analytical/eighteen/,analytical/eighteen/replay.txt,,21.62,138 163 219 250 283 318 355 394 435 478 523 570 619 670 723 778 835 894 955,24.05,138 163 219 250 283 318 355 394 435 478 523 570 619 670 723 778 835 894 955,25.03,138 163 219 250 283 318 355 394 435 478 523 570 619 670 723 778 835 894 955
+fractional,analytical/eighteen/fractional.md,analytical/eighteen/fractional.csv,analytical/eighteen/fractional_replay.txt,,10.68,,10.35,,,
+gold28,gold/README.md,gold/rectangles.txt,gold/strip.json,,,,,,2.18,28
+grid/257,smallhigh/METHOD.md,smallhigh/newgrids/257.txt,smallhigh/newgrids/257.json,,30.37,257,,,,
+grid/258,smallhigh/METHOD.md,smallhigh/newgrids/258.txt,smallhigh/newgrids/258.json,smallhigh/extra/21a0a5b043bf34d12f5aab7f5668474f17603c043fc1ca0e4904f6a434156b28.json,18.55,258,,,,
+grid/259,smallhigh/METHOD.md,smallhigh/newgrids/259.txt,smallhigh/newgrids/259.json,smallhigh/extra/c62f31558f6d1ed6cc90b3f6dc60f59b081af887f1d0cc6c7a9aaab3faa90f53.json,18.41,259,,,,
+grid/260,smallhigh/METHOD.md,smallhigh/newgrids/260.txt,smallhigh/newgrids/260.json,smallhigh/extra/3a309bb1729b66b2eccd36361bb9586fe4a1ef3f44c18bb46be2c121df7770f0.json,23.63,260,,,,
+grid/261,smallhigh/METHOD.md,smallhigh/newgrids/261.txt,smallhigh/newgrids/261.json,smallhigh/extra/a0d538c0dcb17ff3f3356239d33611298f7702d2556c19db22d7776f4e077931.json,31.54,261,,,,
+grid/262,smallhigh/METHOD.md,smallhigh/newgrids/262.txt,smallhigh/newgrids/262.json,smallhigh/extra/129c59e8c0f4749994218c6a2eb77b812a91bb5e8d485af191a87e7f24d4489d.json,31.95,262,,,,
+grid/263,smallhigh/METHOD.md,smallhigh/newgrids/263.txt,smallhigh/newgrids/263.json,smallhigh/extra/cf0aa55cf6c2d50bb2f97a9e95ac757beaed5207cf58bf76d875d750ab721b89.json,35.03,263,,,,
+grid/264,smallhigh/METHOD.md,smallhigh/newgrids/264.txt,smallhigh/newgrids/264.json,smallhigh/extra/bf2b384ae6f8ca923d7ae2fa47dad1803fff249de8e4abe3a4ac9a329d618ce5.json,37.37,264,,,,
+grid/265,smallhigh/METHOD.md,smallhigh/newgrids/265.txt,smallhigh/newgrids/265.json,smallhigh/extra/1ee5b59a344110c9198e94a59327dc54e8d09990863664956c5f569020fd91c0.json,39.67,265,,,,
+grid/266,smallhigh/METHOD.md,smallhigh/newgrids/266.txt,smallhigh/newgrids/266.json,smallhigh/extra/74f0a6cf3898eac9a3fc4e0da043e0cddd8474bbea9cc4a4443f7f570f8b8e7f.json,28.69,266,,,,
+grid/269,smallhigh/METHOD.md,smallhigh/newgrids/269.txt,smallhigh/newgrids/269.json,smallhigh/extra/3e3beebcac905c3212d4d684d6b4eadc74b62164c184c62902e4673b232b7acb.json,18.05,269,19.70,269,,
+grid/270,smallhigh/METHOD.md,smallhigh/newgrids/270.txt,smallhigh/newgrids/270.json,smallhigh/extra/848fb8546710d41f01912f54a32391e38d1622fd9644cc7b525d6d45b47b986b.json,19.39,270,,,,
+grid/272,smallhigh/METHOD.md,smallhigh/newgrids/272.txt,smallhigh/newgrids/272.json,smallhigh/extra/022d021cacc7c80ba418925df5e4f3af11b50240aa7944c38a0a850430714d41.json,20.35,272,,,,
+grid/276,smallhigh/METHOD.md,smallhigh/newgrids/276.txt,smallhigh/newgrids/276.json,smallhigh/extra/7b9f612f515afc675a0498c53312aa4d04085fde6a744596390caaf47dbf5562.json,28.59,276,,,,
+grid/277,smallhigh/METHOD.md,smallhigh/newgrids/277.txt,smallhigh/newgrids/277.json,smallhigh/extra/c1d630dc619ef97dd7721f2c6a5af3682abd9622848eb7fcba3e6cd7a0026a77.json,29.60,277,,,,
+grid/278,smallhigh/METHOD.md,smallhigh/newgrids/278.txt,smallhigh/newgrids/278.json,smallhigh/extra/7891e7ae3933c61c58f1f70c8a83e4566ebb8c4ff1e517ff9243fd77df9203d9.json,32.52,278,,,,
+grid/279,smallhigh/METHOD.md,smallhigh/newgrids/279.txt,smallhigh/newgrids/279.json,smallhigh/extra/3a86b631e59db1b8b9bb15da4ad8ea7133118110895314213eb6d6eb56d2cbb6.json,32.28,279,,,,
+grid/281,smallhigh/METHOD.md,smallhigh/newgrids/281.txt,smallhigh/newgrids/281.json,smallhigh/extra/27dbb053197694694556c41db8bbb925c3ab8531b0c250fd6be567e283d56d65.json,20.56,281,,,,
+grid/290,smallhigh/METHOD.md,smallhigh/newgrids/290.txt,smallhigh/newgrids/290.json,smallhigh/extra/7d34616fca221f34730d3787138f0792cec6e34305569d6c1822912cab1a9077.json,46.42,290,,,,
+grid/291,smallhigh/METHOD.md,smallhigh/newgrids/291.txt,smallhigh/newgrids/291.json,smallhigh/extra/59c0a20e75199d0ba09ffbc67fd273b83c5934cc39379c29156f5c59d0f728a4.json,28.18,291,,,,
+grid/292,smallhigh/METHOD.md,smallhigh/newgrids/292.txt,smallhigh/newgrids/292.json,smallhigh/extra/1becf9323ca8ad8057b433040b1c618084c7f41e95701e81e2b9a99dc65459fc.json,25.69,292,,,,
+grid/293,smallhigh/METHOD.md,smallhigh/newgrids/293.txt,smallhigh/newgrids/293.json,smallhigh/extra/ba2ae9869b90edeeaa60e79bdfcc90d7b8ad1f082c8b4732af4367048551f214.json,27.40,293,,,,
+grid/294,smallhigh/METHOD.md,smallhigh/newgrids/294.txt,smallhigh/newgrids/294.json,smallhigh/extra/8366daad12f0182fd41d019d24ed25f482cf4ecfdd3d189b8b046769207d38b8.json,37.16,294,,,,
+grid/295,smallhigh/METHOD.md,smallhigh/newgrids/295.txt,smallhigh/newgrids/295.json,smallhigh/extra/267715cc983beaca800a85937a637b2c79b51e9049bcda2944d8a0cf42054b3b.json,44.85,295,,,,
+grid/296,smallhigh/METHOD.md,smallhigh/newgrids/296.txt,smallhigh/newgrids/296.json,smallhigh/extra/c11e677f02ba225885596fbecee796ef6b86e530e969004319468cb1d5771c91.json,48.23,296,,,,
+grid/297,smallhigh/METHOD.md,smallhigh/newgrids/297.txt,smallhigh/newgrids/297.json,smallhigh/extra/c378ad11ba159d94a735bc5ec00f0cbf3434fbe1ef1874092eb6925dd3c7ba32.json,49.96,297,,,,
+grid/302,smallhigh/METHOD.md,smallhigh/newgrids/302.txt,smallhigh/newgrids/302.json,smallhigh/extra/9a9bd974d0b7d3d78b684940d45a39ea47653d03cbdde78d3d90546ae3293cd2.json,,,25.95,302,,
+grid/303,smallhigh/METHOD.md,smallhigh/newgrids/303.txt,smallhigh/newgrids/303.json,smallhigh/extra/4a3c6d429d3ba810b65cf77facf857a774adf4db8dbbb39f82d31d5d3a6d05f3.json,28.22,303,25.50,303,,
+grid/304,smallhigh/METHOD.md,smallhigh/newgrids/304.txt,smallhigh/newgrids/304.json,smallhigh/extra/f571206f34f315bc95ede996af9753ad136ffbb0d29e63a7a92f2cd267466d52.json,30.10,304,,,,
+grid/305,smallhigh/METHOD.md,smallhigh/newgrids/305.txt,smallhigh/newgrids/305.json,smallhigh/extra/26beb3c7e3f799a9be09991a5aa40bc7fa273d723fc09b34685c3cb4a72b0966.json,31.50,305,,,,
+grid/306,smallhigh/METHOD.md,smallhigh/newgrids/306.txt,smallhigh/newgrids/306.json,smallhigh/extra/6160c682b8b8d46c9498199fb480849ce6727d312249fb1df03f2cb3699f7925.json,32.11,306,,,,
+grid/308,smallhigh/METHOD.md,smallhigh/newgrids/308.txt,smallhigh/newgrids/308.json,smallhigh/extra/c0b9beef804fd91ad70f06aa0263d394bbc26aa5f0401af62f4c4205c75e33a2.json,33.65,308,,,,
+grid/311,smallhigh/METHOD.md,smallhigh/newgrids/311.txt,smallhigh/newgrids/311.json,smallhigh/extra/45623d75be50d55c440f73225365023366b28536a0db0506c2a963b313dfe8a3.json,43.83,311,,,,
+grid/313,smallhigh/METHOD.md,smallhigh/newgrids/313.txt,smallhigh/newgrids/313.json,smallhigh/extra/cd8bba59919dd91e4303c50817145168a490edde0cd3c0b94893ada18c6b9edc.json,48.01,313,,,,
+grid/315,smallhigh/METHOD.md,smallhigh/newgrids/315.txt,smallhigh/newgrids/315.json,smallhigh/extra/856fcbd818dfda6ab676c9b360e28fbfa1025d9866ded5626babf971753880de.json,35.17,315,,,,
+grid/316,smallhigh/METHOD.md,smallhigh/newgrids/316.txt,smallhigh/newgrids/316.json,smallhigh/extra/204e3cd285f669b590c62b44d3d85ee197f696060ea0be34706c003205717eac.json,32.63,316,,,,
+half,frontier/periodic/README.md,frontier/periodic/endpoints.csv,frontier/periodic/geometry.log,,,,,,4.56,337 338 339 340 375 376 377 378 415 416 417 418 457 458 459 460 501 502 503 504 547 548 549 550 595 596 597 598 645 646 647 648 697 698 699 700 751 752 753 754 807 808 809 810 865 866 867 868 869 925 926 927 928 929 987 988 989 990 991
+micro/G134_11.800471,micro/FULLGRID.md,micro/grids/G134_11.800471.txt,micro/receipts/G134_11.800471.json,,14.03,134,,,,
+micro/G145_12.279393,micro/FULLGRID.md,micro/grids/G145_12.279393.txt,micro/receipts/G145_12.279393.json,smallhigh/extra/1b7368431d2b27f163113790c450481a86c62339b11f62f6e22b9b35ad34b13f.json,14.72,145,,,,
+micro/G201_14.381,micro/FULLGRID.md,micro/grids/G201_14.381.txt,micro/receipts/G201_14.381.json,smallhigh/extra/679f963451be9cc855f72b27ea996000626d5c8022c0cdc262dce8b444e2b776.json,25.01,201,,,,
+micro/G202_14.416,micro/FULLGRID.md,micro/grids/G202_14.416.txt,micro/receipts/G202_14.416.json,smallhigh/extra/a00453824cd022410383b88bc6ef68a61c5fa0ccd907179b6f193d5e6da8cb73.json,28.64,202,,,,
+micro/G203_14.451,micro/FULLGRID.md,micro/grids/G203_14.451.txt,micro/receipts/G203_14.451.json,smallhigh/extra/f4001d4655038e5eda4f859aba5ae3170cb079eaa35768c2ff70d9dff6568e57.json,27.81,203,,,,
+micro/G204_14.4928,micro/FULLGRID.md,micro/grids/G204_14.4928.txt,micro/receipts/G204_14.4928.json,smallhigh/extra/8956f6c3c456e6151d3e942f83410afb1c61f05dd239c35ca25385f3889860e3.json,18.34,204,,,,
+micro/G205_14.528274,micro/FULLGRID.md,micro/grids/G205_14.528274.txt,micro/receipts/G205_14.528274.json,smallhigh/extra/656735053985d54a78f9577e193604b07c9994c80e3053bf9e809aa880fb07ec.json,20.85,205,,,,
+micro/G206_14.53851,micro/FULLGRID.md,micro/grids/G206_14.53851.txt,micro/receipts/G206_14.53851.json,,,,14.63,206,,
+micro/G206_14.54749,micro/FULLGRID.md,micro/grids/G206_14.54749.txt,micro/receipts/G206_14.54749.json,smallhigh/extra/c208a5876f634617b8ebfa52dd78253c62e40bf6a0568b2889ffaaf711f3b47b.json,14.54,206,,,,
+micro/G207_14.57149,micro/FULLGRID.md,micro/grids/G207_14.57149.txt,micro/receipts/G207_14.57149.json,smallhigh/extra/69f29d95ac82719b7ad25ae058fd3d56dfb696b4a2f5b9553daeab8dbd9954c2.json,13.52,207,15.11,207,,
+micro/G208_14.611,micro/FULLGRID.md,micro/grids/G208_14.611.txt,micro/receipts/G208_14.611.json,smallhigh/extra/30b90d2c752b9cf32d7d75c2b8fb6591a400d395ade293041474bcca8cde0e19.json,18.05,208,,,,
+micro/G209_14.642,micro/FULLGRID.md,micro/grids/G209_14.642.txt,micro/receipts/G209_14.642.json,smallhigh/extra/4ddf6fbf4b8ca239e4b185cd3a5005700d4f694157595ba2bd6d4b0236d4c058.json,20.94,209,,,,
+micro/G211_14.71464,micro/FULLGRID.md,micro/grids/G211_14.71464.txt,micro/receipts/G211_14.71464.json,smallhigh/extra/8279ef84a43c8189baa9f2f3320cd02929051df73817e6311d7835708c511794.json,17.13,211,,,,
+micro/G212_14.74834,micro/FULLGRID.md,micro/grids/G212_14.74834.txt,micro/receipts/G212_14.74834.json,smallhigh/extra/9dedf69a2075b7739d152106579e4ff960bd42c71c570dc6a6f663fefa8b7b94.json,17.51,212,,,,
+micro/G213_14.787909,micro/FULLGRID.md,micro/grids/G213_14.787909.txt,micro/receipts/G213_14.787909.json,smallhigh/extra/222bed1114c6d2e4b7a3a35a8923d77ec7dec60385c781e8054792f72efa4123.json,32.40,213,,,,
+micro/G215_14.864665,micro/FULLGRID.md,micro/grids/G215_14.864665.txt,micro/receipts/G215_14.864665.json,smallhigh/extra/5d1084e5d83c20d13c3027d25635b68af40e6400ce02feea62b2104e0e3a6504.json,30.61,215,,,,
+micro/G216_14.893689,micro/FULLGRID.md,micro/grids/G216_14.893689.txt,micro/receipts/G216_14.893689.json,smallhigh/extra/142c573333b095d058b7fcaa4a529e61914d83395244c9c3b8162ca7e1042215.json,30.59,216,,,,
+micro/G217_14.93333,micro/FULLGRID.md,micro/grids/G217_14.93333.txt,micro/receipts/G217_14.93333.json,smallhigh/extra/4c40b384cc2c77fdb5802eca61507d04d296d2c3e8240dc9efbe8e6d9d5505ed.json,29.90,217,,,,
+micro/G218_14.968389,micro/FULLGRID.md,micro/grids/G218_14.968389.txt,micro/receipts/G218_14.968389.json,smallhigh/extra/b2248791ecc928e0cb24331a051c7dd37741a084fa16baf6975db0eaba20504f.json,37.24,218,,,,
+micro/G226_15.240814,micro/FULLGRID.md,micro/grids/G226_15.240814.txt,micro/receipts/G226_15.240814.json,smallhigh/extra/98781194e3674b4431f80e35ab62b342f55ad45a87f066d2f8115ff300fecbe4.json,83.10,197 226,,,,
+micro/G227_15.254,micro/FULLGRID.md,micro/grids/G227_15.254.txt,micro/receipts/G227_15.254.json,smallhigh/extra/a148f9838ae95b0c073b54c6a3e4d277d43546d6fe904b66b7a4db0cf7c39d2c.json,23.40,227,,,,
+micro/G228_15.28518,micro/FULLGRID.md,micro/grids/G228_15.28518.txt,micro/receipts/G228_15.28518.json,smallhigh/extra/d6ac75480df4892f5f0ce585b3349c9e09dafb87f697b326d31b4d03dc0bf60d.json,17.50,228,,,,
+micro/G229_15.325,micro/FULLGRID.md,micro/grids/G229_15.325.txt,micro/receipts/G229_15.325.json,smallhigh/extra/78616db7db36558fc2bde63e8f6fe843dbe14f926ca88594361f6b14a89aa29c.json,29.73,229,,,,
+micro/G230_15.358,micro/FULLGRID.md,micro/grids/G230_15.358.txt,micro/receipts/G230_15.358.json,smallhigh/extra/7b6f7809d781d1baeab2727e9f8e6aad4d5060be29b6add0eb3854484f7ff683.json,30.92,230,,,,
+micro/G231_15.39,micro/FULLGRID.md,micro/grids/G231_15.39.txt,micro/receipts/G231_15.39.json,smallhigh/extra/6265892fa9bf03fb1f056ec9cf8f95600ffe0b203be1ea270aa4776fefa55d30.json,33.21,231,,,,
+micro/G232_15.423,micro/FULLGRID.md,micro/grids/G232_15.423.txt,micro/receipts/G232_15.423.json,smallhigh/extra/7d0f5cee5b4dadcef14cf88a05d2e98c0b229978d3a5e9a75b1476df0e7a26e6.json,33.88,232,,,,
+micro/G233_15.455,micro/FULLGRID.md,micro/grids/G233_15.455.txt,micro/receipts/G233_15.455.json,smallhigh/extra/f561fad7b96363a41fe1a180bd1e2c79014a7de9246aa85a3c9d5a2b16017d5e.json,38.92,233,,,,
+micro/G234_15.49334,micro/FULLGRID.md,micro/grids/G234_15.49334.txt,micro/receipts/G234_15.49334.json,smallhigh/extra/a04726539246bd6f7ae7785cf129455a252a388ed806488a04349c8dc24e9c02.json,20.83,234,,,,
+micro/G235_15.526,micro/FULLGRID.md,micro/grids/G235_15.526.txt,micro/receipts/G235_15.526.json,smallhigh/extra/a9025ff4db1814998d30d2e5e4fbc93241647571ad87bff109d7f84066c4e0ac.json,24.27,235,,,,
+micro/G237_15.56582,micro/FULLGRID.md,micro/grids/G237_15.56582.txt,micro/receipts/G237_15.56582.json,smallhigh/extra/6ce22a5114c60591dca11976b2bee635d13ca4af9d299c1dd2cd5d3d1802b20a.json,16.08,237,,,,
+micro/G238_15.63126,micro/FULLGRID.md,micro/grids/G238_15.63126.txt,micro/receipts/G238_15.63126.json,smallhigh/extra/5130e43694ba3f2f7b1dcf3028f4252ef02351b593b9cad42e4d73a9f8af85cb.json,27.76,238,,,,
+micro/G239_15.634,micro/FULLGRID.md,micro/grids/G239_15.634.txt,micro/receipts/G239_15.634.json,smallhigh/extra/3a7f0d43333f4c1094a910bad12a445a8f19b4bd419555948604a7e2fb19d331.json,30.97,239,,,,
+micro/G240_15.664,micro/FULLGRID.md,micro/grids/G240_15.664.txt,micro/receipts/G240_15.664.json,smallhigh/extra/c09884b389bf4d36c19fbc1b70df004234761b16f9353faf06f4fb2ea2af168b.json,25.91,240,,,,
+micro/G242_15.73273,micro/FULLGRID.md,micro/grids/G242_15.73273.txt,micro/receipts/G242_15.73273.json,smallhigh/extra/8915192d3130f4d2a0e26da86935cf38caba9943f671208cf208f626e4f4b6db.json,21.59,242,,,,
+micro/G243_15.76414,micro/FULLGRID.md,micro/grids/G243_15.76414.txt,micro/receipts/G243_15.76414.json,smallhigh/extra/ee89f58dc79d72d7136e427783b254bd92866580f8f973ff1b6a18e15a4bac15.json,22.65,243,,,,
+micro/G244_15.80394,micro/FULLGRID.md,micro/grids/G244_15.80394.txt,micro/receipts/G244_15.80394.json,smallhigh/extra/80cb9af9b34dcb3cb31dccfb7be30f2f6993dec33e349470138b30474195ab5e.json,26.83,244,,,,
+micro/G245_15.843043,micro/FULLGRID.md,micro/grids/G245_15.843043.txt,micro/receipts/G245_15.843043.json,smallhigh/extra/f8d87ee2e2da33ae38a23e0fb17f2182cb016501a784748e885fb93b6c6e0994.json,41.10,245,,,,
+micro/G246_15.877935,micro/FULLGRID.md,micro/grids/G246_15.877935.txt,micro/receipts/G246_15.877935.json,smallhigh/extra/7e932ca2a5de69201ad609e1012b61157dc1b53bc57dad650372d2591c597eb7.json,44.85,246,,,,
+micro/G247_15.90861,micro/FULLGRID.md,micro/grids/G247_15.90861.txt,micro/receipts/G247_15.90861.json,smallhigh/extra/6b51bae7ddb134877d89bf6f77412aa45d7eb8f8321ed7cebe906ca9b6b9d775.json,39.10,247,,,,
+micro/G248_15.93405,micro/FULLGRID.md,micro/grids/G248_15.93405.txt,micro/receipts/G248_15.93405.json,smallhigh/extra/316358b556ea0ab08cdc41ae48d43dc5c5c1ca7bd05e1f84bc94f30d547d8f51.json,30.78,248,,,,
+micro/G249_15.96649,micro/FULLGRID.md,micro/grids/G249_15.96649.txt,micro/receipts/G249_15.96649.json,smallhigh/extra/5aea9bcf6125afa3605b0cc2ba9ffde77e5785a5e8efdfc7664ff1eb6507b806.json,27.60,249,,,,
+micro/G267_16.544184,micro/FULLGRID.md,micro/grids/G267_16.544184.txt,micro/receipts/G267_16.544184.json,smallhigh/extra/bfcd38cc04b55e1441deec31dcabf112c8b248f23ebd909e54bdd4968e62ce32.json,51.50,236 267 268,60.25,236 267 268,,
+micro/G274_16.72377,micro/FULLGRID.md,micro/grids/G274_16.72377.txt,micro/receipts/G274_16.72377.json,smallhigh/extra/0c7da6ae69bf3428af6ffa8405b27d58eb91e09fb9349d9de923c684b934aa07.json,33.35,274,,,,
+micro/G275_16.7565,micro/FULLGRID.md,micro/grids/G275_16.7565.txt,micro/receipts/G275_16.7565.json,smallhigh/extra/a6fcfeda7c86e7c197b15a84ddfba4c13008a513e30704a4b0dbe869928098fd.json,40.48,275,,,,
+micro/G298_17.423264,micro/FULLGRID.md,micro/grids/G298_17.423264.txt,micro/receipts/G298_17.423264.json,smallhigh/extra/c753c35a277833eea1d6a0be13d5c3d2cc0a9f68372babc970852e3878f72131.json,42.47,298,,,,
+micro/G299_17.451764,micro/FULLGRID.md,micro/grids/G299_17.451764.txt,micro/receipts/G299_17.451764.json,smallhigh/extra/eaf426632eedd2ca34a52d4d32413eee66364cc400eb73b441f4d1530a0be540.json,41.79,299,,,,
+micro/G300_17.479414,micro/FULLGRID.md,micro/grids/G300_17.479414.txt,micro/receipts/G300_17.479414.json,smallhigh/extra/3ed6ff77cefe7a98510274527a08041cdf7844b504aad6824cd3374858c23eca.json,43.33,300,,,,
+micro/G301_17.542604,micro/FULLGRID.md,micro/grids/G301_17.542604.txt,micro/receipts/G301_17.542604.json,smallhigh/extra/88c89f2c4d9601222ec0b9cc502411f51b97d339f7a8f7895049637b959afaf4.json,67.03,301 302,,,,
+micro/G309_17.74019,micro/FULLGRID.md,micro/grids/G309_17.74019.txt,micro/receipts/G309_17.74019.json,smallhigh/extra/389ada7a97c06b33505f76ad1740ac0e41610685821680f614dcbf55bebe980c.json,47.80,309,,,,
+micro/G310_17.7665,micro/FULLGRID.md,micro/grids/G310_17.7665.txt,micro/receipts/G310_17.7665.json,smallhigh/extra/973dcd5f8216ad613fe2246ea31cb46f0d0e691b231e3baec2b7005255668cc3.json,51.22,310,,,,
+micro/G325_18.163166,micro/FULLGRID.md,micro/grids/G325_18.163166.txt,micro/receipts/G325_18.163166.json,smallhigh/extra/7e3b408c5228c7141a2db89fb64e48a77c60b0c55bb9cc7ff4edbe97edae64b1.json,23.63,325,,,,
+micro/G326_18.198655,micro/FULLGRID.md,micro/grids/G326_18.198655.txt,micro/receipts/G326_18.198655.json,smallhigh/extra/73c54c9fb91f1fe96ac5f742652e728596ec23ddfbfae3886739d0bbd6031377.json,28.06,326,,,,
+micro/G327_18.230243,micro/FULLGRID.md,micro/grids/G327_18.230243.txt,micro/receipts/G327_18.230243.json,smallhigh/extra/621d59ff0dea6fa91cf9e89941703825f8ff32ad12974f8bf516b768d6f7c463.json,31.54,327,,,,
+micro/G328_18.258126,micro/FULLGRID.md,micro/grids/G328_18.258126.txt,micro/receipts/G328_18.258126.json,smallhigh/extra/02c5c80b2c4e550a5ce6fc09928d44bfd4394a36f8ee43806a88486cd9b41b9e.json,32.14,328,,,,
+micro/G329_18.285432,micro/FULLGRID.md,micro/grids/G329_18.285432.txt,micro/receipts/G329_18.285432.json,smallhigh/extra/177cc8dc2ebcaff6a0e6c1e33687705e10a648341d0a89ad21f26bfeeba31e28.json,37.05,329,,,,
+micro/G362_19.151933,micro/FULLGRID.md,micro/grids/G362_19.151933.txt,micro/receipts/G362_19.151933.json,smallhigh/extra/7ce2251925406dc9ed16801757a61a48cd6fb1c58633c02d3e7eee17d9701341.json,29.75,362,,,,
+micro/G363_19.185688,micro/FULLGRID.md,micro/grids/G363_19.185688.txt,micro/receipts/G363_19.185688.json,smallhigh/extra/52d23f36d430de557a9726ed8491c9f4e98871daed35a2e2aff71fa1a4017a58.json,32.53,363,,,,
+micro/G364_19.216381,micro/FULLGRID.md,micro/grids/G364_19.216381.txt,micro/receipts/G364_19.216381.json,smallhigh/extra/92c02043a9d3a3472be3bebcc63ca3bd3376c8d53e590c6f6d155b7eb45dd18a.json,36.44,364,,,,
+micro/G365_19.243825,micro/FULLGRID.md,micro/grids/G365_19.243825.txt,micro/receipts/G365_19.243825.json,smallhigh/extra/0433b040b196821092c11acd0bce22fb86a909abbbca84153eb7107679ca2d5f.json,37.27,365,,,,
+micro/G366_19.269384,micro/FULLGRID.md,micro/grids/G366_19.269384.txt,micro/receipts/G366_19.269384.json,smallhigh/extra/aa6128ddc07c8b616a1a697f0f05bbb7a83b4d8c9626d8b86f0e52971f5a6ab3.json,41.94,366,,,,
+micro/G401_20.142419,micro/FULLGRID.md,micro/grids/G401_20.142419.txt,micro/receipts/G401_20.142419.json,smallhigh/extra/8cee78861f92a4816caf53e2e23a951177a110841d283db0d31673a709372c9e.json,33.08,401,,,,
+micro/G402_20.174591,micro/FULLGRID.md,micro/grids/G402_20.174591.txt,micro/receipts/G402_20.174591.json,smallhigh/extra/98521927464b7d9fd9c136ffd99076709531c0a29afdaebb442d980beac8ae1b.json,37.29,402,,,,
+micro/G403_20.203261,micro/FULLGRID.md,micro/grids/G403_20.203261.txt,micro/receipts/G403_20.203261.json,smallhigh/extra/4ecb4e98205d31122be9da7b92221aee093db68db424fe0bcb5d63f9fa73ff0b.json,40.33,403,,,,
+micro/G404_20.230068,micro/FULLGRID.md,micro/grids/G404_20.230068.txt,micro/receipts/G404_20.230068.json,smallhigh/extra/5a778d47abba493f418697abc556b9accc30b9e98f1b4bc7bc2608c352889f99.json,43.55,404,,,,
+micro/G405_20.254503,micro/FULLGRID.md,micro/grids/G405_20.254503.txt,micro/receipts/G405_20.254503.json,smallhigh/extra/7e0885c9c26e9e4b3fdab842b31dc4907167c97592c89d96ca62fb92643812de.json,47.29,405,,,,
+micro/G442_21.132431,micro/FULLGRID.md,micro/grids/G442_21.132431.txt,micro/receipts/G442_21.132431.json,smallhigh/extra/d80b9f6de2a26a0d4dda219a35a818faa2895697b31c5f3df6b977196530db19.json,40.18,442,,,,
+micro/G443_21.164439,micro/FULLGRID.md,micro/grids/G443_21.164439.txt,micro/receipts/G443_21.164439.json,smallhigh/extra/d3e0cd2ab0c0dbadd5891979a1093f7fc03132ddc18a8d943ecfa20d1bfecf91.json,43.30,443,,,,
+micro/G444_21.19103,micro/FULLGRID.md,micro/grids/G444_21.19103.txt,micro/receipts/G444_21.19103.json,smallhigh/extra/2e721e8d1d9fcaca5fdb743cfa7de3cdb2781680b616deb32046b497adff0cae.json,48.25,444,,,,
+micro/G445_21.217282,micro/FULLGRID.md,micro/grids/G445_21.217282.txt,micro/receipts/G445_21.217282.json,smallhigh/extra/2e85378ded89e6867eaa74b8dfa75f9ba47551602c8bdc14f3e24fe2dd9f81fc.json,53.33,445,,,,
+micro/G446_21.241223,micro/FULLGRID.md,micro/grids/G446_21.241223.txt,micro/receipts/G446_21.241223.json,,54.14,446,,,,
+micro/G485_22.120632,micro/FULLGRID.md,micro/grids/G485_22.120632.txt,micro/receipts/G485_22.120632.json,,40.51,485,,,,
+micro/G486_22.163022,micro/FULLGRID.md,micro/grids/G486_22.163022.txt,micro/receipts/G486_22.163022.json,,55.23,486 487,,,,
+micro/G577_24.116486,micro/FULLGRID.md,micro/grids/G577_24.116486.txt,micro/receipts/G577_24.116486.json,,65.25,530 577,,,,
+micro/G578_24.151424,micro/FULLGRID.md,micro/grids/G578_24.151424.txt,micro/receipts/G578_24.151424.json,,93.06,531 532 578 579,,,,
+micro/G58_7.95833,micro/FULLGRID.md,micro/grids/G58_7.95833.txt,micro/receipts/G58_7.95833.json,smallhigh/extra/d009342eedced93bc2a4229f01b6bb039e010e58cafcda2b401e38e2463c18b3.json,,,12.74,58,,
+micro/G626_25.1084,micro/FULLGRID.md,micro/grids/G626_25.1084.txt,micro/receipts/G626_25.1084.json,,74.78,626,,,,
+micro/G677_26.104231,micro/FULLGRID.md,micro/grids/G677_26.104231.txt,micro/receipts/G677_26.104231.json,,91.37,677,,,,
+micro/G67_8.5132,micro/FULLGRID.md,micro/grids/G67_8.5132.txt,micro/receipts/G67_8.5132.json,smallhigh/extra/c828f1f601c58cf04656fb28259198dfc73e1cba232eb5c676c0fa786ea79916.json,,,4.49,67,,
+micro/G730_27.096431,micro/FULLGRID.md,micro/grids/G730_27.096431.txt,micro/receipts/G730_27.096431.json,,105.99,730,,,,
+micro/G74_8.89557,micro/FULLGRID.md,micro/grids/G74_8.89557.txt,micro/receipts/G74_8.89557.json,,,,6.28,74,,
+micro/G74_8.90725,micro/FULLGRID.md,micro/grids/G74_8.90725.txt,micro/receipts/G74_8.90725.json,smallhigh/extra/74c6b5371989218fc072db4668d57ce6f949e93d6188e52d33bf2c41207c61f5.json,5.80,74,,,,
+micro/G843_29.122168,micro/FULLGRID.md,micro/grids/G843_29.122168.txt,micro/receipts/G843_29.122168.json,,179.84,627 678 679 731 732 786 787 843 844,,,,
+micro/G85_9.51206,micro/FULLGRID.md,micro/grids/G85_9.51206.txt,micro/receipts/G85_9.51206.json,,,,8.13,85,,
+micro/G85_9.51349,micro/FULLGRID.md,micro/grids/G85_9.51349.txt,micro/receipts/G85_9.51349.json,smallhigh/extra/c2314a92009fcb3881ded9cbbcdc78caf98af742bb46b0e1a3b08ce14fe967ac.json,10.37,85,,,,
+micro/G93_9.912,micro/FULLGRID.md,micro/grids/G93_9.912.txt,micro/receipts/G93_9.912.json,,,,5.19,93,,
+micro/G962_31.086826,micro/FULLGRID.md,micro/grids/G962_31.086826.txt,micro/receipts/G962_31.086826.json,,222.09,785 842 901 962,,,,
+micro/G963_31.109661,micro/FULLGRID.md,micro/grids/G963_31.109661.txt,micro/receipts/G963_31.109661.json,,224.92,902 903 963 964,,,,
+mid/G101_10.32061,smallgrid/SEARCH.md,smallgrid/grids/G101_10.32061.txt,smallgrid/receipts/G101_10.32061.json,smallhigh/extra/29f2988b18c3660c94ae9a3fddfa75b3c64a8abfa61844b1ef02e77762be3bf6.json,6.98,101,,,,
+mid/G102_10.37634,smallgrid/SEARCH.md,smallgrid/grids/G102_10.37634.txt,smallgrid/receipts/G102_10.37634.json,smallhigh/extra/92b99988533f560d1b471b7b8a0ac9a267ed9b4b2ca090034432a7901339a95e.json,9.05,102,,,,
+mid/G103_10.42543,smallgrid/SEARCH.md,smallgrid/grids/G103_10.42543.txt,smallgrid/receipts/G103_10.42543.json,smallhigh/extra/e43866049a2ce3ccf9f9e13e1601882ba7d8151a21d398737139b9bc50c9b8e1.json,10.66,103,,,,
+mid/G104_10.47227,smallgrid/SEARCH.md,smallgrid/grids/G104_10.47227.txt,smallgrid/receipts/G104_10.47227.json,smallhigh/extra/148e65dd5c4a5ca5eacf3dba4d341dbf7bc346e92e2ba966f1ed383fb0d7d90f.json,11.00,104,,,,
+mid/G105_10.527212,smallgrid/SEARCH.md,smallgrid/grids/G105_10.527212.txt,smallgrid/receipts/G105_10.527212.json,smallhigh/extra/317bed992a8300112f4b58bfb75a9feca6ce887cad4d769d480edefa5f2f76f6.json,10.04,105,,,,
+mid/G106_10.588294,smallgrid/SEARCH.md,smallgrid/grids/G106_10.588294.txt,smallgrid/receipts/G106_10.588294.json,smallhigh/extra/4dd37a0b13a7dc67acc570f87652d178ce6dd92aa55cfe40635c4a2576d1c285.json,9.91,106,,,,
+mid/G107_10.630002,smallgrid/SEARCH.md,smallgrid/grids/G107_10.630002.txt,smallgrid/receipts/G107_10.630002.json,smallhigh/extra/1eea4c096de991b84c548bb3d892bf9e3f1d031ff065d92ebcc2df84c0a9207f.json,10.51,107,,,,
+mid/G108_10.67508,smallgrid/SEARCH.md,smallgrid/grids/G108_10.67508.txt,smallgrid/receipts/G108_10.67508.json,smallhigh/extra/2d83596a2eec4d1f63d79609ebaf1f621a4e72ae89a9298d6041f2a623509a01.json,10.46,108,,,,
+mid/G109_10.72301,smallgrid/SEARCH.md,smallgrid/grids/G109_10.72301.txt,smallgrid/receipts/G109_10.72301.json,smallhigh/extra/d116600b2dbecfc540ed7d4e2cc7f30e09f6fbefe98c95aeb422159620ab8d47.json,10.32,109,,,,
+mid/G110_10.78,smallgrid/SEARCH.md,smallgrid/grids/G110_10.78.txt,smallgrid/receipts/G110_10.78.json,smallhigh/extra/4e1dee3a87c3fe877faadc3bdaa19342063acfb8e1e495e0a8e9207237e45936.json,21.98,110,,,,
+mid/G111_10.827,smallgrid/SEARCH.md,smallgrid/grids/G111_10.827.txt,smallgrid/receipts/G111_10.827.json,smallhigh/extra/e05d8051e244eb9caf240553ea37d9c1cdfc9201d11cd06e6eba81723878bfb0.json,19.37,111,,,,
+mid/G112_10.87124,smallgrid/SEARCH.md,smallgrid/grids/G112_10.87124.txt,smallgrid/receipts/G112_10.87124.json,smallhigh/extra/d534d6fbd221a4bf121bb77a66ab8ed1cd7043e319039b7b3cff42c2674a995b.json,17.43,112,,,,
+mid/G113_10.90897,smallgrid/SEARCH.md,smallgrid/grids/G113_10.90897.txt,smallgrid/receipts/G113_10.90897.json,smallhigh/extra/f18577088a3e1ee8bb4a595cf8504fd5636c9d67987998c7439d648678050e42.json,17.31,113,17.58,113 114,,
+mid/G114_10.959184,smallgrid/SEARCH.md,smallgrid/grids/G114_10.959184.txt,smallgrid/receipts/G114_10.959184.json,smallhigh/extra/91ef6fd87c43b13626c345cc367fb1c31fcf61893362ead65246f5b70615013b.json,33.77,114,,,,
+mid/G122_11.301824,smallgrid/SEARCH.md,smallgrid/grids/G122_11.301824.txt,smallgrid/receipts/G122_11.301824.json,smallhigh/extra/cbc2f1ccebc843dc3a5151460de4d34f7a431a091f153482174ce694c54d5ba7.json,11.38,122,,,,
+mid/G123_11.34436,smallgrid/SEARCH.md,smallgrid/grids/G123_11.34436.txt,smallgrid/receipts/G123_11.34436.json,smallhigh/extra/3d9e40e7e2150ef3d2bb6caf1bb6959e6f1c57cfd4de4877751b15eb27e41c6e.json,11.01,123,,,,
+mid/G124_11.39247,smallgrid/SEARCH.md,smallgrid/grids/G124_11.39247.txt,smallgrid/receipts/G124_11.39247.json,smallhigh/extra/59fb054add4fd5b37a4d41c9eb6501f42c0579294b4b38875886cdeadcdbcecd.json,13.05,124,,,,
+mid/G125_11.43671,smallgrid/SEARCH.md,smallgrid/grids/G125_11.43671.txt,smallgrid/receipts/G125_11.43671.json,smallhigh/extra/c0011c51f8b89b73832dedf348d65fb1c7901acf6393d8b6e9ce637b62fd65d1.json,13.91,125,,,,
+mid/G126_11.485024,smallgrid/SEARCH.md,smallgrid/grids/G126_11.485024.txt,smallgrid/receipts/G126_11.485024.json,smallhigh/extra/68f283348a04cb508d8209e75684f018f736ef3831cf43f74205f07765151a01.json,21.12,126,,,,
+mid/G127_11.51373,smallgrid/SEARCH.md,smallgrid/grids/G127_11.51373.txt,smallgrid/receipts/G127_11.51373.json,,,,7.86,127,,
+mid/G127_11.536834,smallgrid/SEARCH.md,smallgrid/grids/G127_11.536834.txt,smallgrid/receipts/G127_11.536834.json,smallhigh/extra/ad7494efdbddbd45deae66a213d4091372e3c139765316dddb63b5961ce0f855.json,11.86,127,,,,
+mid/G128_11.556002,smallgrid/SEARCH.md,smallgrid/grids/G128_11.556002.txt,smallgrid/receipts/G128_11.556002.json,smallhigh/extra/8206c725138207bea17e7b67e38e3bbbbbaadef7bb2336f4e405400b4a96a034.json,8.03,128,,,,
+mid/G129_11.601002,smallgrid/SEARCH.md,smallgrid/grids/G129_11.601002.txt,smallgrid/receipts/G129_11.601002.json,smallhigh/extra/9b683b55e0862ede39dce866b693bf3f48df99e17e0f5aab2b15038aeff495c3.json,,,7.82,129,,
+mid/G129_11.633264,smallgrid/SEARCH.md,smallgrid/grids/G129_11.633264.txt,smallgrid/receipts/G129_11.633264.json,smallhigh/extra/2d0aec59b5e28376db22620f44dac10f574f98a8af0e5ad52800506b74b4ca2a.json,14.93,129,,,,
+mid/G130_11.667964,smallgrid/SEARCH.md,smallgrid/grids/G130_11.667964.txt,smallgrid/receipts/G130_11.667964.json,smallhigh/extra/d8d77563eb9860f9d4c1d158aa9e4c1cd213d0fa39d6f43f6e46a5266c246da6.json,11.54,130,,,,
+mid/G131_11.713264,smallgrid/SEARCH.md,smallgrid/grids/G131_11.713264.txt,smallgrid/receipts/G131_11.713264.json,smallhigh/extra/318a9e2ebd8b90baca9aa58e40bcb720fa9dbed35e5a79fdcb50574164072464.json,12.61,131,,,,
+mid/G132_11.756164,smallgrid/SEARCH.md,smallgrid/grids/G132_11.756164.txt,smallgrid/receipts/G132_11.756164.json,smallhigh/extra/d2a5ce5de3e17dc61737cc8ef0d7ff50af11971a3c264042ca64cfd0969d884a.json,13.96,132,,,,
+mid/G133_11.763062,smallgrid/SEARCH.md,smallgrid/grids/G133_11.763062.txt,smallgrid/receipts/G133_11.763062.json,smallhigh/extra/3daacf9eb5ad3494d2d55c4f20f0c4cb5f5af8daba56adec7c57a4ce46461f41.json,12.35,133,,,,
+mid/G135_11.851002,smallgrid/SEARCH.md,smallgrid/grids/G135_11.851002.txt,smallgrid/receipts/G135_11.851002.json,smallhigh/extra/7e3c23325a68f35a8b3743868be3364666f1a4dc862c45ceea9d7b70eac64978.json,9.24,135,,,,
+mid/G136_11.898002,smallgrid/SEARCH.md,smallgrid/grids/G136_11.898002.txt,smallgrid/receipts/G136_11.898002.json,smallhigh/extra/ab234edb4c2f4885e9a5d975c4a0cd33f3fd8ed8f9357c678e750433c412d70a.json,11.75,136,,,,
+mid/G137_11.93677,smallgrid/SEARCH.md,smallgrid/grids/G137_11.93677.txt,smallgrid/receipts/G137_11.93677.json,smallhigh/extra/c9ba52927232f9412c152cb9c4ce5e23c2d76983ecaa3985d6257dbcdb28973e.json,9.38,137,,,,
+mid/G146_12.31761,smallgrid/SEARCH.md,smallgrid/grids/G146_12.31761.txt,smallgrid/receipts/G146_12.31761.json,smallhigh/extra/a078af74260e0473ff9ea4b864fa5f9ae11d3efa820db980e39dafd39392ee70.json,11.52,146,,,,
+mid/G147_12.3608,smallgrid/SEARCH.md,smallgrid/grids/G147_12.3608.txt,smallgrid/receipts/G147_12.3608.json,smallhigh/extra/f64906e01c6ff9a088d04dbaa466c9e4a589bb291fa0e72beef9492c23b65f3e.json,11.90,147,,,,
+mid/G148_12.40313,smallgrid/SEARCH.md,smallgrid/grids/G148_12.40313.txt,smallgrid/receipts/G148_12.40313.json,smallhigh/extra/d5a61011433c721e98406d403ba3d5b7aafac16cc5509f61ec7b8d939d37d42b.json,16.39,148,,,,
+mid/G149_12.447,smallgrid/SEARCH.md,smallgrid/grids/G149_12.447.txt,smallgrid/receipts/G149_12.447.json,smallhigh/extra/2f5592c04591a99886611f731fb5cf1bc1efb9b0d82f1e7ecd3d4dbeeb29ad2c.json,14.20,149,,,,
+mid/G150_12.491422,smallgrid/SEARCH.md,smallgrid/grids/G150_12.491422.txt,smallgrid/receipts/G150_12.491422.json,smallhigh/extra/988674299d597848c5542bc050b2965288960727cc0853b65e47d87d2a46d4fe.json,15.74,150,,,,
+mid/G151_12.541084,smallgrid/SEARCH.md,smallgrid/grids/G151_12.541084.txt,smallgrid/receipts/G151_12.541084.json,smallhigh/extra/c3341941c3277b7d730d9b6f9f912ddab53159194bf122e0584cdf443c1f63e0.json,15.68,151,16.03,128 151 152,,
+mid/G152_12.583594,smallgrid/SEARCH.md,smallgrid/grids/G152_12.583594.txt,smallgrid/receipts/G152_12.583594.json,smallhigh/extra/578cc91ac40da1798544a9cbe246c30afb907ab47f083a1370d4a4cb295dc100.json,16.39,152,,,,
+mid/G153_12.614064,smallgrid/SEARCH.md,smallgrid/grids/G153_12.614064.txt,smallgrid/receipts/G153_12.614064.json,smallhigh/extra/37b33cb7dc9f74714501f65ae4812d174002786bb26211306610a996c32ee24c.json,12.03,153,12.47,153 154,,
+mid/G154_12.668814,smallgrid/SEARCH.md,smallgrid/grids/G154_12.668814.txt,smallgrid/receipts/G154_12.668814.json,smallhigh/extra/f4a89f1676501fceddd5ae7ee87659d0487d09020c53af5aef84c375453ed570.json,20.47,154,,,,
+mid/G155_12.701034,smallgrid/SEARCH.md,smallgrid/grids/G155_12.701034.txt,smallgrid/receipts/G155_12.701034.json,smallhigh/extra/ee2ecb06367e0ffda64203d26877b7a94a605db7a17951353c3f086ce65ffa04.json,15.17,155,15.16,132 155 156,,
+mid/G156_12.744564,smallgrid/SEARCH.md,smallgrid/grids/G156_12.744564.txt,smallgrid/receipts/G156_12.744564.json,smallhigh/extra/21165f7e4ae72e30aa637202ccfab88dc130f2c66a9e7aabee4dc495df489830.json,22.83,156,,,,
+mid/G157_12.745002,smallgrid/SEARCH.md,smallgrid/grids/G157_12.745002.txt,smallgrid/receipts/G157_12.745002.json,smallhigh/extra/fe5f865668b8f04e154e5a494540903258180b22fb8e887846b2bcdae43b0ba3.json,11.52,157,,,,
+mid/G158_12.79726,smallgrid/SEARCH.md,smallgrid/grids/G158_12.79726.txt,smallgrid/receipts/G158_12.79726.json,smallhigh/extra/9b3d12b229de4cfb1b5c1ce044162e4647a32c79eda55ffe412f02598437bae3.json,12.29,158,,,,
+mid/G159_12.8193,smallgrid/SEARCH.md,smallgrid/grids/G159_12.8193.txt,smallgrid/receipts/G159_12.8193.json,smallhigh/extra/c929831f7bb00e3dfe5667fae64e3beaad2afcf3bdf21e751806012d2647eb5e.json,20.34,159,,,,
+mid/G160_12.86619,smallgrid/SEARCH.md,smallgrid/grids/G160_12.86619.txt,smallgrid/receipts/G160_12.86619.json,smallhigh/extra/ba4fe29135d09c0b49764b5243813112bde8ecda75f59105e73587b3c701a8d6.json,13.01,160,,,,
+mid/G161_12.910142,smallgrid/SEARCH.md,smallgrid/grids/G161_12.910142.txt,smallgrid/receipts/G161_12.910142.json,smallhigh/extra/aa55f3195f6d536cb29a91580898f897d68a3562c445d5574a6c71b42898217c.json,18.41,161,,,,
+mid/G162_12.949692,smallgrid/SEARCH.md,smallgrid/grids/G162_12.949692.txt,smallgrid/receipts/G162_12.949692.json,smallhigh/extra/41646dde2e850d2e42cf3693af6439d277f7f3c580aae59abde36a69312b6ed0.json,15.88,162,,,,
+mid/G170_13.24879,smallgrid/SEARCH.md,smallgrid/grids/G170_13.24879.txt,smallgrid/receipts/G170_13.24879.json,smallhigh/extra/102d9a17167df6321b93350070be932956d9c4583bf2af55e1a22ae33433d0d0.json,11.51,170,,,,
+mid/G171_13.297634,smallgrid/SEARCH.md,smallgrid/grids/G171_13.297634.txt,smallgrid/receipts/G171_13.297634.json,smallhigh/extra/0082b9ad79326d3647fd12462a33f6fa8bb25e605acbbdb4b0f1970784eb6839.json,16.13,171,,,,
+mid/G172_13.329002,smallgrid/SEARCH.md,smallgrid/grids/G172_13.329002.txt,smallgrid/receipts/G172_13.329002.json,smallhigh/extra/770140831f5fcedd89dcee5349a8a6ab6b4a40e1beb78b55c50cac7819548c58.json,15.75,172,,,,
+mid/G173_13.370582,smallgrid/SEARCH.md,smallgrid/grids/G173_13.370582.txt,smallgrid/receipts/G173_13.370582.json,smallhigh/extra/994745125a4fea7fae93a82d01f6821852b71b68ee71459a01c8b42f7bcb6091.json,18.98,173,,,,
+mid/G174_13.408832,smallgrid/SEARCH.md,smallgrid/grids/G174_13.408832.txt,smallgrid/receipts/G174_13.408832.json,smallhigh/extra/babd409be789932561880d533c5b95d83624368f7cfb2770e7daaa9420ef35d2.json,21.37,174,,,,
+mid/G175_13.446382,smallgrid/SEARCH.md,smallgrid/grids/G175_13.446382.txt,smallgrid/receipts/G175_13.446382.json,smallhigh/extra/58559506071f2c2783fee28ab10b06faeb262ed624a982316520977b4e0fed0a.json,24.45,175,,,,
+mid/G176_13.49054,smallgrid/SEARCH.md,smallgrid/grids/G176_13.49054.txt,smallgrid/receipts/G176_13.49054.json,smallhigh/extra/ffc3afef3bab9f0552c0b88742f8a8f43bddce9caff4ab098b2e5e767a5d0fd3.json,15.71,176,,,,
+mid/G177_13.540294,smallgrid/SEARCH.md,smallgrid/grids/G177_13.540294.txt,smallgrid/receipts/G177_13.540294.json,smallhigh/extra/dce6f503e32f653887ee98f297a032722d2ee6980153ed4b6db6003934b91878.json,19.72,177,,,,
+mid/G178_13.564254,smallgrid/SEARCH.md,smallgrid/grids/G178_13.564254.txt,smallgrid/receipts/G178_13.564254.json,smallhigh/extra/a1066d1b7a56160ad22f7d76c2118ca18b00de57d93e577e8c2e4de42f59d9f5.json,14.14,178,13.30,178 179,,
+mid/G179_13.608084,smallgrid/SEARCH.md,smallgrid/grids/G179_13.608084.txt,smallgrid/receipts/G179_13.608084.json,smallhigh/extra/e886d626ab6905e18ed9b1a9160d8241d46f5c9941ed4d8dd0e914f762df31aa.json,16.28,179,,,,
+mid/G180_13.660724,smallgrid/SEARCH.md,smallgrid/grids/G180_13.660724.txt,smallgrid/receipts/G180_13.660724.json,smallhigh/extra/4f1d8956e18c8b8c2cc3677dd8566f93a09ae03f1db7c3f708c6256ca559a779.json,26.33,180,,,,
+mid/G181_13.689224,smallgrid/SEARCH.md,smallgrid/grids/G181_13.689224.txt,smallgrid/receipts/G181_13.689224.json,smallhigh/extra/e20ec55f1ed90be077a190dd410068fd26bd2d794272f65724ff11a286eb719f.json,18.33,181,,,,
+mid/G182_13.726444,smallgrid/SEARCH.md,smallgrid/grids/G182_13.726444.txt,smallgrid/receipts/G182_13.726444.json,smallhigh/extra/a9676151ef76741623dfd4388015f6886ac358de126faef28d48896806b34d35.json,21.10,182,,,,
+mid/G183_13.73035,smallgrid/SEARCH.md,smallgrid/grids/G183_13.73035.txt,smallgrid/receipts/G183_13.73035.json,smallhigh/extra/400ddc701e22517ab1767cbec23036dd17a14390317ea40d167bac7f33fc32a9.json,14.41,183,,,,
+mid/G184_13.77394,smallgrid/SEARCH.md,smallgrid/grids/G184_13.77394.txt,smallgrid/receipts/G184_13.77394.json,smallhigh/extra/50d793482e5dde138ea1ebe0f2dd0bcf1c5339d6808c8feb833c82f57adbc1ad.json,14.63,184,,,,
+mid/G185_13.81478,smallgrid/SEARCH.md,smallgrid/grids/G185_13.81478.txt,smallgrid/receipts/G185_13.81478.json,smallhigh/extra/0db03d928b2ad9350a7b5e5d84f07f88a61fa33fe2bcf11231c14ee07b1fe9eb.json,16.12,185,,,,
+mid/G186_13.85342,smallgrid/SEARCH.md,smallgrid/grids/G186_13.85342.txt,smallgrid/receipts/G186_13.85342.json,smallhigh/extra/c2375f7ed77db89cd07f0e390f232247c06840a5b1765ad869022990dcdde6fe.json,16.52,186,,,,
+mid/G187_13.880002,smallgrid/SEARCH.md,smallgrid/grids/G187_13.880002.txt,smallgrid/receipts/G187_13.880002.json,smallhigh/extra/82edfe53e8619823cc6b2ea9f4e94b2af7ce90ebd8184ef1061db3aac3c767c4.json,16.23,187,,,,
+mid/G188_13.921002,smallgrid/SEARCH.md,smallgrid/grids/G188_13.921002.txt,smallgrid/receipts/G188_13.921002.json,smallhigh/extra/53c38236a46fc4529d0f7009f11411a0a7c7f90e89b3906b84a420df9233278a.json,22.80,188,,,,
+mid/G189_13.955002,smallgrid/SEARCH.md,smallgrid/grids/G189_13.955002.txt,smallgrid/receipts/G189_13.955002.json,smallhigh/extra/38a9e9f91392ae6c831d3ff928a44209159f9221f0dbec526ac833cdc9bfeff1.json,19.72,189,,,,
+mid/G198_14.275364,smallgrid/SEARCH.md,smallgrid/grids/G198_14.275364.txt,smallgrid/receipts/G198_14.275364.json,smallhigh/extra/1a78b93b8225e8a79087e9a3159df61dfeba63452d61f91538b1a1d40b2af7ea.json,17.80,198,,,,
+mid/G199_14.307002,smallgrid/SEARCH.md,smallgrid/grids/G199_14.307002.txt,smallgrid/receipts/G199_14.307002.json,smallhigh/extra/bea412f8668f7ace252aa1d6ad1604ec89e14d2769338753567624d8c574779f.json,16.45,199,,,,
+mid/G200_14.342112,smallgrid/SEARCH.md,smallgrid/grids/G200_14.342112.txt,smallgrid/receipts/G200_14.342112.json,smallhigh/extra/aed62870e34323b5f54374a67d6b37e89be5f8b647e8e2a6d5dfb07f19749740.json,20.37,200,,,,
+period/CQP166000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP166000000-7-12w0.022-11400-158-26.txt,large/fields/CQP166000000-7-12w0.022-11400-158-26.json,,12.44,734 847 906,,,,
+period/CQP196000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP196000000-7-12w0.022-11400-158-26.txt,large/fields/CQP196000000-7-12w0.022-11400-158-26.json,,13.47,682,,,,
+period/CQP209000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP209000000-7-12w0.022-11400-158-26.txt,large/fields/CQP209000000-7-12w0.022-11400-158-26.json,,14.47,736 849,,,,
+period/CQP225000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP225000000-7-12w0.022-11400-158-26.txt,large/fields/CQP225000000-7-12w0.022-11400-158-26.json,,14.84,683 792 909,,,,
+period/CQP237000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP237000000-7-12w0.022-11400-158-26.txt,large/fields/CQP237000000-7-12w0.022-11400-158-26.json,,15.77,583 684 793 910,,,,
+period/CQP245000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP245000000-7-12w0.022-11400-158-26.txt,large/fields/CQP245000000-7-12w0.022-11400-158-26.json,,16.72,851 972,,,,
+period/CQP260000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP260000000-7-12w0.022-11400-158-26.txt,large/fields/CQP260000000-7-12w0.022-11400-158-26.json,,18.36,584 685 794,,,,
+period/CQP267000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP267000000-7-12w0.022-11400-158-26.txt,large/fields/CQP267000000-7-12w0.022-11400-158-26.json,,17.89,406 491 537 634 739 852 912 973,,,,
+period/CQP280000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP280000000-7-12w0.022-11400-158-26.txt,large/fields/CQP280000000-7-12w0.022-11400-158-26.json,,18.15,448 686 974,,,,
+period/CQP288000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP288000000-7-12w0.022-11400-158-26.txt,large/fields/CQP288000000-7-12w0.022-11400-158-26.json,,19.26,330 367 407 492 538 585 635 740 795 796 853 913,,,,
+period/CQP310000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP310000000-7-12w0.022-11400-158-26.txt,large/fields/CQP310000000-7-12w0.022-11400-158-26.json,,20.85,368 449 493 586 636 687 741 797 854 914 975 976,,,,
+period/CQP325000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP325000000-7-12w0.022-11400-158-26.txt,large/fields/CQP325000000-7-12w0.022-11400-158-26.json,,23.92,408 450 539 587 688 742 855 915,,,,
+period/CQP336000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP336000000-7-12w0.022-11400-158-26.txt,large/fields/CQP336000000-7-12w0.022-11400-158-26.json,,22.35,369 494 637 689 798 856 977,,,,
+period/CQP350000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP350000000-7-12w0.022-11400-158-26.txt,large/fields/CQP350000000-7-12w0.022-11400-158-26.json,,25.15,332 409 451 495 540 588 638 690 743 799 857 916 917 978,,,,
+period/CQP370000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP370000000-7-12w0.022-11400-158-26.txt,large/fields/CQP370000000-7-12w0.022-11400-158-26.json,,27.11,333 370 410 452 496 541 542 589 639 691 744 745 800 801 858 918 979 980,,,,
+period/CQP395000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP395000000-7-12w0.022-11400-158-26.txt,large/fields/CQP395000000-7-12w0.022-11400-158-26.json,,27.29,371 411 453 497 590 640 692 746 802 859 919 981,,,,
+period/CQP427000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP427000000-7-12w0.022-11400-158-26.txt,large/fields/CQP427000000-7-12w0.022-11400-158-26.json,,30.57,592,,,,
+period/CQP430000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/CQP430000000-7-12w0.022-11400-158-26.txt,large/fields/CQP430000000-7-12w0.022-11400-158-26.json,,32.28,642,,,,
+period/CVP176933000-7-12w0.016-7500-139-31,large/PERIODIC.md,large/fields/CVP176933000-7-12w0.016-7500-139-31.txt,large/fields/CVP176933000-7-12w0.016-7500-139-31.json,,15.37,533 681 790 968,,,,
+period/CVP182852000-7-12w0.022-10500-139-30,large/PERIODIC.md,large/fields/CVP182852000-7-12w0.022-10500-139-30.txt,large/fields/CVP182852000-7-12w0.022-10500-139-30.json,,13.02,630 735 907,,,,
+period/CVP189115000-7-12w0.022-10500-139-29,large/PERIODIC.md,large/fields/CVP189115000-7-12w0.022-10500-139-29.txt,large/fields/CVP189115000-7-12w0.022-10500-139-29.json,,13.12,488 848,,,,
+period/CVP193023000-7-12w0.022-10500-139-31,large/PERIODIC.md,large/fields/CVP193023000-7-12w0.022-10500-139-31.txt,large/fields/CVP193023000-7-12w0.022-10500-139-31.json,,13.54,581 969,,,,
+period/CVP199413000-7-12w0.022-10500-139-30,large/PERIODIC.md,large/fields/CVP199413000-7-12w0.022-10500-139-30.txt,large/fields/CVP199413000-7-12w0.022-10500-139-30.json,,13.84,791 908,,,,
+period/CVP211000000-7-12w0.022-11900-154-31,large/PERIODIC.md,large/fields/CVP211000000-7-12w0.022-11900-154-31.txt,large/fields/CVP211000000-7-12w0.022-11900-154-31.json,,13.23,489 582 970,,,,
+period/CVP226000000-7-12w0.022-11900-154-31,large/PERIODIC.md,large/fields/CVP226000000-7-12w0.022-11900-154-31.txt,large/fields/CVP226000000-7-12w0.022-11900-154-31.json,,14.49,737 850 971,,,,
+period/CVP249000000-7-12w0.022-11900-154-30,large/PERIODIC.md,large/fields/CVP249000000-7-12w0.022-11900-154-30.txt,large/fields/CVP249000000-7-12w0.022-11900-154-30.json,,16.29,536 633,,,,
+period/CVP254000000-7-12w0.022-11900-154-30,large/PERIODIC.md,large/fields/CVP254000000-7-12w0.022-11900-154-30.txt,large/fields/CVP254000000-7-12w0.022-11900-154-30.json,,16.70,911,,,,
+period/CVP416553000-7-12w0.022-10300-137-22,large/PERIODIC.md,large/fields/CVP416553000-7-12w0.022-10300-137-22.txt,large/fields/CVP416553000-7-12w0.022-10300-137-22.json,,33.07,412 454 747,,,,
+period/CY2200P649999980-6-u33-15000-125-27,large/PERIODIC.md,large/fields/CY2200P649999980-6-u33-15000-125-27.txt,large/fields/CY2200P649999980-6-u33-15000-125-27.json,,22.45,381,,,,
+period/CY2500P571999980-6-u43-12700-135-28,large/PERIODIC.md,large/fields/CY2500P571999980-6-u43-12700-135-28.txt,large/fields/CY2500P571999980-6-u43-12700-135-28.json,,26.07,340 378 418 649 701,,,,
+period/CY3600P240000000-5-u24-18500-122-27,large/PERIODIC.md,large/fields/CY3600P240000000-5-u24-18500-122-27.txt,large/fields/CY3600P240000000-5-u24-18500-122-27.json,,,,,,4.21,328 329 330 331 332 366 367 368 369 405 406 407 408 409 446 447 448 449 450 451 490 491 492 493 494 535 536 537 538 539 540 583 584 585 586 587 632 633 634 635 636 637 683 684 685 686 687 688 737 738 739 740 741 742 792 793 794 795 796 797 798 850 851 852 853 854 855 909 910 911 912 913 914 915 971 972 973 974 975 976 977
+period/CY4500P366666660-5-u24-15000-125-27,large/PERIODIC.md,large/fields/CY4500P366666660-5-u24-15000-125-27.txt,large/fields/CY4500P366666660-5-u24-15000-125-27.json,,,,7.44,332 333 334 335 336 370 371 372 373 374 409 410 411 412 413 414 451 452 453 454 455 456 495 496 497 498 499 500 540 541 542 543 544 545 546 588 589 590 591 592 593 594 637 638 639 640 641 642 643 644 689 690 691 692 693 694 695 696 743 744 745 746 747 748 749 750 798 799 800 801 802 803 804 805 806 856 857 858 859 860 861 862 863 864 916 917 918 919 920 921 922 923 977 978 979 980 981 982 983 984 985,,
+period/CY4500P619999980-6-u33-15000-125-27,large/PERIODIC.md,large/fields/CY4500P619999980-6-u33-15000-125-27.txt,large/fields/CY4500P619999980-6-u33-15000-125-27.json,,22.24,271,,,,
+period/CY6400P240000000-4-u15-21000-122-27,large/PERIODIC.md,large/fields/CY6400P240000000-4-u15-21000-122-27.txt,large/fields/CY6400P240000000-4-u15-21000-122-27.json,,,,3.16,328 329 330 331 366 367 368 369 405 406 407 408 446 447 448 449 450 490 491 492 493 494 536 537 538 539 583 584 585 586 587 632 633 634 635 636 684 685 686 687 688 737 738 739 740 741 742 793 794 795 796 797 850 851 852 853 854 855 910 911 912 913 914 915 971 972 973 974 975 976,,
+period/CY6400P593333340-4-u22-21000-122-27,large/PERIODIC.md,large/fields/CY6400P593333340-4-u22-21000-122-27.txt,large/fields/CY6400P593333340-4-u22-21000-122-27.json,,,,,,2.57,341 342 343 379 380 381 382 419 420 421 422 461 462 463 464 505 506 507 508 551 552 553 554 555 599 600 601 602 603 649 650 651 652 653 701 702 703 704 705 706 755 756 757 758 759 760 811 812 813 814 815 816 870 871 872 873 874 930 931 932 933 934 935 992 993 994 995 996 997
+period/CY750P540000000-6-u44-13200-132-29,large/PERIODIC.md,large/fields/CY750P540000000-6-u44-13200-132-29.txt,large/fields/CY750P540000000-6-u44-13200-132-29.json,,23.84,339 377 417 459 503 549 597 647 648 699 700 753 754 810 868 928 990,,,,
+period/ES735000000-4-u32-19000-100-26-9000-1,large/PERIODIC.md,large_end/fields/ES735000000-4-u32-19000-100-26-9000-1.txt,large_end/fields/ES735000000-4-u32-19000-100-26-9000-1.json,,,,,,4.00,344 345 346 347 348 349 383 384 385 386 387 423 424 425 426 427 428 465 466 467 468 469 470 509 510 511 512 513 514 515 556 557 558 559 560 561 562 604 605 606 607 608 609 610 654 655 656 657 658 659 660 661 707 708 709 710 711 712 713 714 761 762 763 764 765 766 767 768 817 818 819 820 821 822 823 824 825 875 876 877 878 879 880 881 882 883 936 937 938 939 940 941 942 943 944 998 999 1000
+period/ES777000000-4-u42-19000-100-26-3000-1,large/PERIODIC.md,large_end/fields/ES777000000-4-u42-19000-100-26-3000-1.txt,large_end/fields/ES777000000-4-u42-19000-100-26-3000-1.json,,,,4.25,185 214 244 245 277 312 348 387 427 428 470 514 515 561 610 660 661 713 767 768 824 825 882 883 943 944,,
+period/ES844000000-4-u32-19000-100-26-3000-1,large/PERIODIC.md,large_end/fields/ES844000000-4-u32-19000-100-26-3000-1.txt,large_end/fields/ES844000000-4-u32-19000-100-26-3000-1.json,,,,,,3.99,279 350 351 352 388 389 390 429 430 431 471 472 473 474 516 517 518 519 563 564 565 611 612 613 614 662 663 664 665 715 716 717 718 769 770 771 772 773 826 827 828 829 830 884 885 886 887 888 945 946 947 948 949
+period/ES851000000-5-u52-18500-100-27-2000-1,large/PERIODIC.md,large_end/fields/ES851000000-5-u52-18500-100-27-2000-1.txt,large_end/fields/ES851000000-5-u52-18500-100-27-2000-1.json,,,,11.34,186 187 215 216 246 278 279 313 314 349 350 351 388 389 429 430 471 472 473 516 517 562 563 564 611 612 613 662 663 664 714 715 716 769 770 771 826 827 828 884 885 886 887 945 946 947,,
+period/ES892000000-6-u51-14000-100-27-1500-1,large/PERIODIC.md,large_end/fields/ES892000000-6-u51-14000-100-27-1500-1.txt,large_end/fields/ES892000000-6-u51-14000-100-27-1500-1.json,,23.93,280 431 474,,,,
+period/ES916000000-6-u51-14000-100-27-1500-1,large/PERIODIC.md,large_end/fields/ES916000000-6-u51-14000-100-27-1500-1.txt,large_end/fields/ES916000000-6-u51-14000-100-27-1500-1.json,,25.31,352 353 391 432 475 520 567 616 666 667 719 774 831 890 951,24.20,248 281 316 352 353 391 432 475 520 567 616 666 667 719 774 831 890 951,,
+period/ES934000000-4-u41-19000-100-26-3000-1,large/PERIODIC.md,large_end/fields/ES934000000-4-u41-19000-100-26-3000-1.txt,large_end/fields/ES934000000-4-u41-19000-100-26-3000-1.json,,,,,,5.74,353 354 391 392 393 432 433 434 475 476 477 520 521 522 566 567 568 569 615 616 617 618 666 667 668 669 719 720 721 722 774 775 776 777 831 832 833 834 889 890 891 892 893 950 951 952 953 954
+period/ES934000000-5-u52-18500-100-27-2000-1,large/PERIODIC.md,large_end/fields/ES934000000-5-u52-18500-100-27-2000-1.txt,large_end/fields/ES934000000-5-u52-18500-100-27-2000-1.json,,14.09,392 433 476,13.60,189 218 392 433 476,,
+period/ET381000000-5-u34-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/ET381000000-5-u34-25-3000-1180-132-960.txt,large_end/fields/ET381000000-5-u34-25-3000-1180-132-960.json,,,,,,10.72,333 334 335 336 370 371 372 373 374 410 411 412 413 414 452 453 454 455 456 495 496 497 498 499 500 541 542 543 544 545 546 588 589 590 591 592 593 594 638 639 640 641 642 643 644 689 690 691 692 693 694 695 696 743 744 745 746 747 748 749 750 799 800 801 802 803 804 805 806 856 857 858 859 860 861 862 863 864 916 917 918 919 920 921 922 923 924 978 979 980 981 982 983 984 985 986
+period/ET416500020-5-u34-26-2850-310-488-480,large/PERIODIC.md,large_end/fields/ET416500020-5-u34-26-2850-310-488-480.txt,large_end/fields/ET416500020-5-u34-26-2850-310-488-480.json,,71.50,498 803 861 921,,,,
+period/ET424999980-5-u34-26-2400-540-286-660,large/PERIODIC.md,large_end/fields/ET424999980-5-u34-26-2400-540-286-660.txt,large_end/fields/ET424999980-5-u34-26-2400-540-286-660.json,,14.06,544 983,,,,
+period/ET431500020-5-u34-26-2850-480-315-620,large/PERIODIC.md,large_end/fields/ET431500020-5-u34-26-2850-480-315-620.txt,large_end/fields/ET431500020-5-u34-26-2850-480-315-620.json,,14.43,335 373 694 748,,,,
+period/ET471499980-5-u34-26-2400-540-286-660,large/PERIODIC.md,large_end/fields/ET471499980-5-u34-26-2400-540-286-660.txt,large_end/fields/ET471499980-5-u34-26-2400-540-286-660.json,,14.15,456 500 546 594 644 696 750 806 864 924 986,,,,
+period/ET552400020-5-u43-26-2200-970-160-790,large/PERIODIC.md,large_end/fields/ET552400020-5-u43-26-2200-970-160-790.txt,large_end/fields/ET552400020-5-u43-26-2200-970-160-790.json,,13.52,598 991,,,,
+period/ET555700020-5-u43-26-2200-970-160-790,large/PERIODIC.md,large_end/fields/ET555700020-5-u43-26-2200-970-160-790.txt,large_end/fields/ET555700020-5-u43-26-2200-970-160-790.json,,13.23,460 504 550 755 811 869 929,12.78,237 339 377 378 418 460 504 550 598 648 649 700 701 754 755 810 811 868 869 924 928 929 986 991 992,,
+period/ET579000000-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/ET579000000-5-u43-25-3000-1180-132-960.txt,large_end/fields/ET579000000-5-u43-25-3000-1180-132-960.json,,,,12.21,270 304 340 419 461 505 551 599 650 702 756 812 870 930 931 993,,
+period/ET604999980-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/ET604999980-5-u43-25-3000-1180-132-960.txt,large_end/fields/ET604999980-5-u43-25-3000-1180-132-960.json,,,,13.01,208 239 271 305 341 342 379 380 420 462 506 507 552 553 600 601 651 703 704 757 758 813 814 871 872 932 933 994 995,,
+period/ET646999980-5-u33-26-2700-860-150-800,large/PERIODIC.md,large_end/fields/ET646999980-5-u33-26-2700-860-150-800.txt,large_end/fields/ET646999980-5-u33-26-2700-860-150-800.json,,14.42,508 653 705 816 874 997,14.05,181 182 209 210 240 272 273 306 307 343 381 382 421 422 463 464 465 508 509 554 555 602 603 604 652 653 654 705 706 759 760 761 815 816 817 873 874 875 876 934 935 936 996 997 998,,
+period/ET670999980-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/ET670999980-5-u43-25-3000-1180-132-960.txt,large_end/fields/ET670999980-5-u43-25-3000-1180-132-960.json,,13.17,210 422 555 603 706,,,,
+period/ET671000000-6-u33-26-3000-1190-124-1000,large/PERIODIC.md,large_end/fields/ET671000000-6-u33-26-3000-1190-124-1000.txt,large_end/fields/ET671000000-6-u33-26-3000-1190-124-1000.json,,28.57,307 343 464,,,,
+period/ET721000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/ET721000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/ET721000000-5-u43-26-2700-1180-132-1000.json,,,,15.77,183 184 211 212 213 241 242 243 274 275 276 308 309 310 311 344 345 346 347 383 384 385 386 423 424 425 426 466 467 468 469 510 511 512 513 556 557 558 559 560 605 606 607 608 609 655 656 657 658 659 707 708 709 710 711 712 762 763 764 765 766 818 819 820 821 822 823 877 878 879 880 881 937 938 939 940 941 942 999 1000,,
+period/ET754999980-5-u43-26-2700-1080-132-880,large/PERIODIC.md,large_end/fields/ET754999980-5-u43-26-2700-1080-132-880.txt,large_end/fields/ET754999980-5-u43-26-2700-1080-132-880.json,,12.86,468,,,,
+period/ET898999980-5-u42-26-2100-930-148-790,large/PERIODIC.md,large_end/fields/ET898999980-5-u42-26-2100-930-148-790.txt,large_end/fields/ET898999980-5-u42-26-2100-930-148-790.json,,,,11.92,188 217 247 280 315 390 431 474 518 519 565 566 614 615 665 717 718 772 773 829 830 888 889 948 949 950,,
+period/EW540-620--300-CQP410000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large_end/fields/EW540-620--300-CQP410000000-7-12w0.022-11400-158-26.txt,large_end/fields/EW540-620--300-CQP410000000-7-12w0.022-11400-158-26.json,,36.82,334 372 543 591 641 693 860 920 982,,,,
+period/EW540-660-0-ET438000000-5-u34-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/EW540-660-0-ET438000000-5-u34-25-3000-1180-132-960.txt,large_end/fields/EW540-660-0-ET438000000-5-u34-25-3000-1180-132-960.json,,14.15,413 455 499 545 593 804 862 922 984,,,,
+period/EW540-660-0-ET456000000-5-u34-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/EW540-660-0-ET456000000-5-u34-25-3000-1180-132-960.txt,large_end/fields/EW540-660-0-ET456000000-5-u34-25-3000-1180-132-960.json,,15.21,336 374 414 643 695 749 805 863 923 985,,,,
+period/EW540-660-0-ET585000000-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/EW540-660-0-ET585000000-5-u43-25-3000-1180-132-960.txt,large_end/fields/EW540-660-0-ET585000000-5-u43-25-3000-1180-132-960.json,,17.51,419 461 505 551 599 650 702 756 812 870 930 931 992 993,,,,
+period/EW540-660-0-ET604999980-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/EW540-660-0-ET604999980-5-u43-25-3000-1180-132-960.txt,large_end/fields/EW540-660-0-ET604999980-5-u43-25-3000-1180-132-960.json,,17.59,341 379 420 462 506 552 600 601 651 703 757 813 814 871 872 932 994,,,,
+period/EW540-660-0-ET634999980-5-u43-25-3000-1180-132-960,large/PERIODIC.md,large_end/fields/EW540-660-0-ET634999980-5-u43-25-3000-1180-132-960.txt,large_end/fields/EW540-660-0-ET634999980-5-u43-25-3000-1180-132-960.json,,17.05,342 380 421 463 507 553 554 602 652 704 758 759 815 873 933 934 995 996,,,,
+period/EW540-660-0-ET688000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET688000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET688000000-5-u43-26-2700-1180-132-1000.json,,16.10,241 273 344 382 423 465 509 510 556 604 605 654 655 707 760 761 762 817 818 875 876 877 935 936 937 998 999,,,,
+period/EW540-660-0-ET721000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET721000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET721000000-5-u43-26-2700-1180-132-1000.json,,15.20,345 383 384 424 466 467 511 557 558 606 656 708 709 763 819 820 878 938 939 1000,,,,
+period/EW540-660-0-ET747000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET747000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET747000000-5-u43-26-2700-1180-132-1000.json,,14.99,346 425 512 559 607 657 658 710 764 765 821 879 880 940,,,,
+period/EW540-660-0-ET764000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET764000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET764000000-5-u43-26-2700-1180-132-1000.json,,15.03,347 385 426 513 560 608 659 711 766 822 881 941 942,,,,
+period/EW540-660-0-ET792000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET792000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET792000000-5-u43-26-2700-1180-132-1000.json,,14.94,348 386 427 469 470 514 561 609 660 712 713 767 823 824 882 943,,,,
+period/EW540-660-0-ET815000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET815000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET815000000-5-u43-26-2700-1180-132-1000.json,,14.69,214 312 349 387 388 428 471 515 516 562 610 611 661 662 714 768 769 825 826 883 884 944 945,,,,
+period/EW540-660-0-ET855000000-5-u43-26-2700-1180-132-1000,large/PERIODIC.md,large_end/fields/EW540-660-0-ET855000000-5-u43-26-2700-1180-132-1000.txt,large_end/fields/EW540-660-0-ET855000000-5-u43-26-2700-1180-132-1000.json,,14.70,350 389 429 472 517 563 564 612 663 715 716 770 771 827 885 886 946 947,,,,
+period/EW540-660-0-ET878000000-5-u52-26-2000-1140-142-940,large/PERIODIC.md,large_end/fields/EW540-660-0-ET878000000-5-u52-26-2000-1140-142-940.txt,large_end/fields/EW540-660-0-ET878000000-5-u52-26-2000-1140-142-940.json,,15.70,314 351 390 430 473 518 565 613 614 664 717 772 828 829 887 888 948,,,,
+period/EW540-660-0-ET898999980-5-u42-26-2100-930-148-790,large/PERIODIC.md,large_end/fields/EW540-660-0-ET898999980-5-u42-26-2100-930-148-790.txt,large_end/fields/EW540-660-0-ET898999980-5-u42-26-2100-930-148-790.json,,13.80,519 566 615 665 718 773 830 889 949 950,,,,
+period/EZE658CQP146000000-7-12w0.022-11400-158-26,large/PERIODIC.md,large/fields/EZE658CQP146000000-7-12w0.022-11400-158-26.txt,large/fields/EZE658CQP146000000-7-12w0.022-11400-158-26.json,,27.60,629 789 846 967,,,,
+period/JYP521500000-6-sixw0.027-5700-130-26,large/PERIODIC.md,frontier/fam/fields/JYP521500000-6-sixw0.027-5700-130-26.txt,frontier/fam/fields/JYP521500000-6-sixw0.027-5700-130-26.json,,46.86,338 376,,,,
+period/RP400_293_17232000000_10015700,large/PERIODIC.md,large/fields/RP400_293_17232000000_10015700.txt,large/fields/RP400_293_17232000000_10015700.json,,24.53,535 632,,,,
+period/RP441_292_17205000000_10015700,large/PERIODIC.md,large/fields/RP441_292_17205000000_10015700.txt,large/fields/RP441_292_17205000000_10015700.json,,21.80,534 631,,,,
+period/RP441_294_17249000000_10015700,large/PERIODIC.md,large/fields/RP441_294_17249000000_10015700.txt,large/fields/RP441_294_17249000000_10015700.json,,27.25,490 738,,,,
+period/RP529_291_17159000000_10015700,large/PERIODIC.md,large/fields/RP529_291_17159000000_10015700.txt,large/fields/RP529_291_17159000000_10015700.json,,19.96,580,,,,
+period/RP529_295_17256000000_10015700,large/PERIODIC.md,large/fields/RP529_295_17256000000_10015700.txt,large/fields/RP529_295_17256000000_10015700.json,,21.46,447,,,,
+period/RP625_298_17333000000_10015700,large/PERIODIC.md,large/fields/RP625_298_17333000000_10015700.txt,large/fields/RP625_298_17333000000_10015700.json,,26.80,331,,,,
+polish,frontier/polish/README.md,frontier/polish/endpoints.csv,frontier/polish/geometry.log,,,,122.04,301 337 338 375 376 415 416 417 457 458 459 501 502 503 547 548 549 595 596 597 645 646 647 697 698 699 751 752 753 807 808 809 865 866 867 925 926 927 987 988 989 990,,
+projection/325_1805522220,single/PROJECTION.md,single/fields/325_1805522220.txt,single/fields/325_1805522220.log,,,,0.02,325,0.00,325
+projection/326_1811077780,single/PROJECTION.md,single/fields/326_1811077780.txt,single/fields/326_1811077780.log,,,,0.00,326,0.00,326
+projection/579_2412475000,single/PROJECTION.md,single/fields/579_2412475000.txt,single/fields/579_2412475000.log,,,,0.01,327 364 403 444 487 532 579,0.01,327 364 403 444 487 532 579
+projection/580_2414482590,single/PROJECTION.md,single/fields/580_2414482590.txt,single/fields/580_2414482590.log,,,,0.00,365 404 445 488 489 533 534 580 581,,
+projection/629_2513866240,single/PROJECTION.md,single/fields/629_2513866240.txt,single/fields/629_2513866240.log,,,,0.01,629 630,,
+projection/680_2613296360,single/PROJECTION.md,single/fields/680_2613296360.txt,single/fields/680_2613296360.log,,,,0.00,680 681,0.01,365 404 445 488 533 580 629 680
+projection/734_2714479480,single/PROJECTION.md,single/fields/734_2714479480.txt,single/fields/734_2714479480.log,,,,,,0.02,489 534 581 582 630 631 681 682 734 735
+projection/735_2716130800,single/PROJECTION.md,single/fields/735_2716130800.txt,single/fields/735_2716130800.log,,,,0.02,535 582 631 682 683 735 736,,
+projection/906_3014444220,single/PROJECTION.md,single/fields/906_3014444220.txt,single/fields/906_3014444220.log,,,,0.02,790 847 906,,
+projection/962_3103196770,single/PROJECTION.md,single/fields/962_3103196770.txt,single/fields/962_3103196770.log,,,,0.01,362 401 442 485 530 577 626 677 730 785 842 901 962,0.01,362 401 442 485 530 577 626 677 730 785 842 901 962
+projection/963_3106432260,single/PROJECTION.md,single/fields/963_3106432260.txt,single/fields/963_3106432260.log,,,,0.01,363 402 443 486 531 578 627 678 731 786 843 902 963,0.01,363 402 443 486 531 578 627 678 731 786 843 902 963
+projection/964_3109434680,single/PROJECTION.md,single/fields/964_3109434680.txt,single/fields/964_3109434680.log,,,,0.01,628 679 732 733 787 788 844 845 903 904 964 965,0.01,628 679 732 733 787 788 844 845 903 904 964 965
+projection/966_3112467720,single/PROJECTION.md,single/fields/966_3112467720.txt,single/fields/966_3112467720.log,,,,0.01,734 789 846 905 966,0.02,789 790 846 847 905 906 966 967
+projection/967_3112880000,single/PROJECTION.md,single/fields/967_3112880000.txt,single/fields/967_3112880000.log,,,,0.00,967,,
+projection/968_3115368370,single/PROJECTION.md,single/fields/968_3115368370.txt,single/fields/968_3115368370.log,,,,0.02,791 848 907 968,0.01,736 791 848 907 968
+projection/969_3116784560,single/PROJECTION.md,single/fields/969_3116784560.txt,single/fields/969_3116784560.log,,,,0.01,792 849 908 909 969 970,0.02,849 908 969 970
+refit,analytical/eighteen/refit.md,analytical/eighteen/refit.csv,analytical/eighteen/refit_sanitizer.txt,,14.84,,15.76,249 282 317 354 393 434 477 521 522 568 569 617 618 668 669 720 721 722 775 776 777 832 833 834 891 892 893 952 953 954,,
+shifted/75,analytical/shifted/README.md,analytical/shifted/75/,analytical/shifted/receipt.log,,23.13,75,,,,
+strict,frontier/strict/README.md,frontier/strict/endpoints.csv,frontier/strict/geometry.log,,196.78,337 375 415 416 457 458 501 502 547 548 595 596 645 646 697 698 751 752 807 808 809 865 866 867 925 926 927 987 988 989,,,,
+strip/101,smallhigh/METHOD.md,ref/grids/G101_10.30841.txt,smallhigh/receipts/101.json,,,,4.04,101,0.13,101
+strip/102,smallhigh/METHOD.md,ref/grids/G102_10.366636.txt,smallhigh/receipts/102.json,,,,5.43,102,0.21,102
+strip/103,smallhigh/METHOD.md,ref/grids/G103_10.417096.txt,smallhigh/receipts/103.json,,,,5.93,103,0.16,103
+strip/104,smallhigh/METHOD.md,ref/grids/G104_10.465101.txt,smallhigh/receipts/104.json,,,,6.16,104,0.10,104
+strip/105,smallhigh/METHOD.md,ref/grids/G105_10.511208.txt,smallhigh/receipts/105.json,,,,6.59,105,0.14,105
+strip/106,smallhigh/METHOD.md,ref/grids/G106_10.541695.txt,smallhigh/receipts/106.json,,,,5.40,106,0.13,106
+strip/107,smallhigh/METHOD.md,ref/grids/G107_10.61024.txt,smallhigh/receipts/107.json,,,,5.40,107,0.13,107
+strip/108,smallhigh/METHOD.md,ref/grids/G108_10.665244.txt,smallhigh/receipts/108.json,,,,6.25,108,0.16,108
+strip/109,smallhigh/METHOD.md,ref/grids/G109_10.713064.txt,smallhigh/receipts/109.json,,,,6.57,109,0.15,109
+strip/110,smallhigh/METHOD.md,ref/grids/G110_10.76048.txt,smallhigh/receipts/110.json,,,,7.25,110,0.17,110
+strip/111,smallhigh/METHOD.md,ref/grids/G111_10.815511.txt,smallhigh/receipts/111.json,,,,12.37,111 112,0.17,111 112
+strip/113,smallhigh/METHOD.md,ref/grids/G113_10.870412.txt,smallhigh/receipts/113.json,,,,,,0.08,113
+strip/114,smallhigh/METHOD.md,ref/grids/G114_10.89485.txt,smallhigh/receipts/114.json,,,,,,0.18,114
+strip/122,smallhigh/METHOD.md,ref/grids/G122_11.3.txt,smallhigh/receipts/122.json,,,,10.83,122,0.35,122
+strip/123,smallhigh/METHOD.md,ref/grids/G123_11.33235.txt,smallhigh/receipts/123.json,,,,6.15,123,0.13,123
+strip/124,smallhigh/METHOD.md,ref/grids/G124_11.38087.txt,smallhigh/receipts/124.json,,,,7.40,124,0.14,124
+strip/125,smallhigh/METHOD.md,ref/grids/G125_11.426927.txt,smallhigh/receipts/125.json,,,,7.60,125,0.16,125
+strip/126,smallhigh/METHOD.md,ref/grids/G126_11.472815.txt,smallhigh/receipts/126.json,,,,8.21,126,0.21,126
+strip/127,smallhigh/METHOD.md,ref/grids/G127_11.506.txt,smallhigh/receipts/127.json,,,,,,0.31,127
+strip/128,smallhigh/METHOD.md,ref/grids/G128_11.54.txt,smallhigh/receipts/128.json,,,,,,0.13,128
+strip/129,smallhigh/METHOD.md,ref/grids/G129_11.585.txt,smallhigh/receipts/129.json,,,,,,0.25,129
+strip/130,smallhigh/METHOD.md,ref/grids/G130_11.615.txt,smallhigh/receipts/130.json,,,,4.84,130,0.10,130
+strip/131,smallhigh/METHOD.md,ref/grids/G131_11.65396.txt,smallhigh/receipts/131.json,,,,6.40,131,0.12,131
+strip/132,smallhigh/METHOD.md,ref/grids/G132_11.699257.txt,smallhigh/receipts/132.json,,,,,,0.17,132
+strip/133,smallhigh/METHOD.md,ref/grids/G133_11.74706.txt,smallhigh/receipts/133.json,,,,7.47,133,0.12,133
+strip/134,smallhigh/METHOD.md,ref/grids/G134_11.78245.txt,smallhigh/receipts/134.json,,,,7.98,134,0.10,134
+strip/135,smallhigh/METHOD.md,ref/grids/G135_11.827986.txt,smallhigh/receipts/135.json,,,,4.64,135,0.07,135
+strip/136,smallhigh/METHOD.md,ref/grids/G136_11.882.txt,smallhigh/receipts/136.json,,,,5.54,136,0.07,136
+strip/137,smallhigh/METHOD.md,ref/grids/G137_11.924446.txt,smallhigh/receipts/137.json,,,,5.90,137,0.10,137
+strip/145,smallhigh/METHOD.md,ref/grids/G145_12.276.txt,smallhigh/receipts/145.json,,,,12.59,145,0.42,145
+strip/146,smallhigh/METHOD.md,ref/grids/G146_12.311.txt,smallhigh/receipts/146.json,,,,8.27,146,0.19,146
+strip/147,smallhigh/METHOD.md,ref/grids/G147_12.353609.txt,smallhigh/receipts/147.json,,,,8.81,147,0.18,147
+strip/148,smallhigh/METHOD.md,ref/grids/G148_12.39183.txt,smallhigh/receipts/148.json,,,,8.22,148,0.19,148
+strip/149,smallhigh/METHOD.md,ref/grids/G149_12.43738.txt,smallhigh/receipts/149.json,,,,10.44,149,0.18,149
+strip/150,smallhigh/METHOD.md,ref/grids/G150_12.475423.txt,smallhigh/receipts/150.json,,,,9.88,150,0.19,150
+strip/151,smallhigh/METHOD.md,ref/grids/G151_12.509596.txt,smallhigh/receipts/151.json,,,,,,0.18,151
+strip/152,smallhigh/METHOD.md,ref/grids/G152_12.53736.txt,smallhigh/receipts/152.json,,,,,,0.15,152
+strip/153,smallhigh/METHOD.md,ref/grids/G153_12.58.txt,smallhigh/receipts/153.json,,,,,,0.18,153
+strip/154,smallhigh/METHOD.md,ref/grids/G154_12.610765.txt,smallhigh/receipts/154.json,,,,,,0.21,154
+strip/155,smallhigh/METHOD.md,ref/grids/G155_12.65.txt,smallhigh/receipts/155.json,,,,,,0.20,155
+strip/156,smallhigh/METHOD.md,ref/grids/G156_12.685737.txt,smallhigh/receipts/156.json,,,,,,0.28,156
+strip/157,smallhigh/METHOD.md,ref/grids/G157_12.718975.txt,smallhigh/receipts/157.json,,,,6.56,157,0.07,157
+strip/158,smallhigh/METHOD.md,ref/grids/G158_12.759861.txt,smallhigh/receipts/158.json,,,,7.55,158,0.07,158
+strip/159,smallhigh/METHOD.md,ref/grids/G159_12.808134.txt,smallhigh/receipts/159.json,,,,17.91,159,0.20,159
+strip/160,smallhigh/METHOD.md,ref/grids/G160_12.85875.txt,smallhigh/receipts/160.json,,,,9.88,160,0.14,160
+strip/161,smallhigh/METHOD.md,ref/grids/G161_12.894138.txt,smallhigh/receipts/161.json,,,,6.53,161,0.08,161
+strip/162,smallhigh/METHOD.md,ref/grids/G162_12.933693.txt,smallhigh/receipts/162.json,,,,7.24,162,0.15,162
+strip/170,smallhigh/METHOD.md,ref/grids/G170_13.245.txt,smallhigh/receipts/170.json,,,,8.72,170,0.23,170
+strip/171,smallhigh/METHOD.md,ref/grids/G171_13.281726.txt,smallhigh/receipts/171.json,,,,8.24,171,0.14,171
+strip/172,smallhigh/METHOD.md,ref/grids/G172_13.313.txt,smallhigh/receipts/172.json,,,,8.29,172,0.23,172
+strip/173,smallhigh/METHOD.md,ref/grids/G173_13.354576.txt,smallhigh/receipts/173.json,,,,8.58,173,0.18,173
+strip/174,smallhigh/METHOD.md,ref/grids/G174_13.39283.txt,smallhigh/receipts/174.json,,,,9.05,174,0.15,174
+strip/175,smallhigh/METHOD.md,ref/grids/G175_13.43038.txt,smallhigh/receipts/175.json,,,,9.34,175,0.21,175
+strip/176,smallhigh/METHOD.md,ref/grids/G176_13.468272.txt,smallhigh/receipts/176.json,,,,9.86,176,0.18,176
+strip/177,smallhigh/METHOD.md,ref/grids/G177_13.508886.txt,smallhigh/receipts/177.json,,,,11.95,177,0.31,177
+strip/178,smallhigh/METHOD.md,ref/grids/G178_13.531.txt,smallhigh/receipts/178.json,,,,,,0.20,178
+strip/179,smallhigh/METHOD.md,ref/grids/G179_13.564.txt,smallhigh/receipts/179.json,,,,,,0.18,179
+strip/180,smallhigh/METHOD.md,ref/grids/G180_13.6107.txt,smallhigh/receipts/180.json,,,,12.57,180,0.20,180
+strip/181,smallhigh/METHOD.md,ref/grids/G181_13.631.txt,smallhigh/receipts/181.json,,,,,,0.38,181
+strip/182,smallhigh/METHOD.md,ref/grids/G182_13.665.txt,smallhigh/receipts/182.json,,,,,,0.30,182
+strip/183,smallhigh/METHOD.md,ref/grids/G183_13.698.txt,smallhigh/receipts/183.json,,,,,,0.10,183
+strip/184,smallhigh/METHOD.md,ref/grids/G184_13.731.txt,smallhigh/receipts/184.json,,,,,,0.07,184
+strip/185,smallhigh/METHOD.md,ref/grids/G185_13.764.txt,smallhigh/receipts/185.json,,,,,,0.06,185
+strip/186,smallhigh/METHOD.md,ref/grids/G186_13.797.txt,smallhigh/receipts/186.json,,,,,,0.10,186
+strip/187,smallhigh/METHOD.md,ref/grids/G187_13.85404.txt,smallhigh/receipts/187.json,,,,,,0.05,187
+strip/188,smallhigh/METHOD.md,ref/grids/G188_13.896762.txt,smallhigh/receipts/188.json,,,,,,0.10,188
+strip/189,smallhigh/METHOD.md,ref/grids/G189_13.932695.txt,smallhigh/receipts/189.json,,,,,,0.08,189
+strip/197,smallhigh/METHOD.md,ref/grids/G197_14.237.txt,smallhigh/receipts/197.json,,,,19.17,197,0.41,197
+strip/198,smallhigh/METHOD.md,ref/grids/G198_14.256.txt,smallhigh/receipts/198.json,,,,9.56,198,0.20,198
+strip/199,smallhigh/METHOD.md,ref/grids/G199_14.291.txt,smallhigh/receipts/199.json,,,,10.25,199,0.14,199
+strip/200,smallhigh/METHOD.md,ref/grids/G200_14.326.txt,smallhigh/receipts/200.json,,,,11.09,200,0.21,200
+strip/201,smallhigh/METHOD.md,ref/grids/G201_14.361.txt,smallhigh/receipts/201.json,,,,10.84,201,0.17,201
+strip/202,smallhigh/METHOD.md,ref/grids/G202_14.396.txt,smallhigh/receipts/202.json,,,,11.37,202,0.15,202
+strip/203,smallhigh/METHOD.md,ref/grids/G203_14.431.txt,smallhigh/receipts/203.json,,,,11.94,203,0.18,203
+strip/204,smallhigh/METHOD.md,ref/grids/G204_14.465.txt,smallhigh/receipts/204.json,,,,12.00,204,0.15,204
+strip/205,smallhigh/METHOD.md,ref/grids/G205_14.508274.txt,smallhigh/receipts/205.json,,,,16.93,205,0.24,205
+strip/206,smallhigh/METHOD.md,ref/grids/G206_14.529.txt,smallhigh/receipts/206.json,,,,,,0.18,206
+strip/207,smallhigh/METHOD.md,ref/grids/G207_14.56.txt,smallhigh/receipts/207.json,,,,,,0.21,207
+strip/208,smallhigh/METHOD.md,ref/grids/G208_14.591.txt,smallhigh/receipts/208.json,,,,,,0.24,208
+strip/209,smallhigh/METHOD.md,ref/grids/G209_14.622.txt,smallhigh/receipts/209.json,,,,,,0.25,209
+strip/210,smallhigh/METHOD.md,ref/grids/G210_14.653.txt,smallhigh/receipts/210.json,,,,,,0.23,210
+strip/211,smallhigh/METHOD.md,ref/grids/G211_14.684.txt,smallhigh/receipts/211.json,,,,,,0.07,211
+strip/212,smallhigh/METHOD.md,ref/grids/G212_14.715.txt,smallhigh/receipts/212.json,,,,,,0.04,212
+strip/213,smallhigh/METHOD.md,ref/grids/G213_14.746.txt,smallhigh/receipts/213.json,,,,,,0.10,213
+strip/214,smallhigh/METHOD.md,ref/grids/G214_14.777.txt,smallhigh/receipts/214.json,,,,,,0.10,214
+strip/215,smallhigh/METHOD.md,ref/grids/G215_14.80771.txt,smallhigh/receipts/215.json,,,,,,0.06,215
+strip/216,smallhigh/METHOD.md,ref/grids/G216_14.86107.txt,smallhigh/receipts/216.json,,,,,,0.07,216
+strip/217,smallhigh/METHOD.md,ref/grids/G217_14.903691.txt,smallhigh/receipts/217.json,,,,,,0.09,217
+strip/218,smallhigh/METHOD.md,ref/grids/G218_14.937202.txt,smallhigh/receipts/218.json,,,,,,0.09,218
+strip/226,smallhigh/METHOD.md,ref/grids/G226_15.222.txt,smallhigh/receipts/226.json,,,,28.24,226,0.58,226
+strip/227,smallhigh/METHOD.md,ref/grids/G227_15.239.txt,smallhigh/receipts/227.json,,,,12.40,227,0.16,227
+strip/228,smallhigh/METHOD.md,ref/grids/G228_15.272.txt,smallhigh/receipts/228.json,,,,12.83,228,0.15,228
+strip/229,smallhigh/METHOD.md,ref/grids/G229_15.305.txt,smallhigh/receipts/229.json,,,,14.68,229,0.27,229
+strip/230,smallhigh/METHOD.md,ref/grids/G230_15.338.txt,smallhigh/receipts/230.json,,,,14.72,230,0.27,230
+strip/231,smallhigh/METHOD.md,ref/grids/G231_15.37.txt,smallhigh/receipts/231.json,,,,14.32,231,0.28,231
+strip/232,smallhigh/METHOD.md,ref/grids/G232_15.403.txt,smallhigh/receipts/232.json,,,,14.92,232,0.22,232
+strip/233,smallhigh/METHOD.md,ref/grids/G233_15.435.txt,smallhigh/receipts/233.json,,,,16.81,233,0.21,233
+strip/234,smallhigh/METHOD.md,ref/grids/G234_15.467.txt,smallhigh/receipts/234.json,,,,16.99,234,0.21,234
+strip/235,smallhigh/METHOD.md,ref/grids/G235_15.506.txt,smallhigh/receipts/235.json,,,,22.61,235,0.31,235
+strip/236,smallhigh/METHOD.md,ref/grids/G236_15.527.txt,smallhigh/receipts/236.json,,,,,,0.25,236
+strip/237,smallhigh/METHOD.md,ref/grids/G237_15.556.txt,smallhigh/receipts/237.json,,,,,,0.25,237
+strip/238,smallhigh/METHOD.md,ref/grids/G238_15.5965.txt,smallhigh/receipts/238.json,,,,23.94,238,0.24,238
+strip/239,smallhigh/METHOD.md,ref/grids/G239_15.614.txt,smallhigh/receipts/239.json,,,,,,0.35,239
+strip/240,smallhigh/METHOD.md,ref/grids/G240_15.644.txt,smallhigh/receipts/240.json,,,,,,0.38,240
+strip/241,smallhigh/METHOD.md,ref/grids/G241_15.673.txt,smallhigh/receipts/241.json,,,,,,0.31,241
+strip/242,smallhigh/METHOD.md,ref/grids/G242_15.702.txt,smallhigh/receipts/242.json,,,,,,0.11,242
+strip/243,smallhigh/METHOD.md,ref/grids/G243_15.731.txt,smallhigh/receipts/243.json,,,,,,0.10,243
+strip/244,smallhigh/METHOD.md,ref/grids/G244_15.75901.txt,smallhigh/receipts/244.json,,,,,,0.11,244
+strip/245,smallhigh/METHOD.md,ref/grids/G245_15.78746.txt,smallhigh/receipts/245.json,,,,,,0.10,245
+strip/246,smallhigh/METHOD.md,ref/grids/G246_15.81933.txt,smallhigh/receipts/246.json,,,,,,0.09,246
+strip/247,smallhigh/METHOD.md,ref/grids/G247_15.86634.txt,smallhigh/receipts/247.json,,,,,,0.05,247
+strip/248,smallhigh/METHOD.md,ref/grids/G248_15.909745.txt,smallhigh/receipts/248.json,,,,,,0.10,248
+strip/249,smallhigh/METHOD.md,ref/grids/G249_15.941142.txt,smallhigh/receipts/249.json,,,,,,0.09,249
+strip/257,smallhigh/METHOD.md,ref/grids/G257_16.20025.txt,smallhigh/receipts/257.json,,,,22.83,257,0.46,257
+strip/258,smallhigh/METHOD.md,ref/grids/G258_16.225.txt,smallhigh/receipts/258.json,,,,15.23,258,0.23,258
+strip/259,smallhigh/METHOD.md,ref/grids/G259_16.255.txt,smallhigh/receipts/259.json,,,,15.33,259,0.22,259
+strip/260,smallhigh/METHOD.md,ref/grids/G260_16.286.txt,smallhigh/receipts/260.json,,,,17.55,260,0.17,260
+strip/261,smallhigh/METHOD.md,ref/grids/G261_16.317.txt,smallhigh/receipts/261.json,,,,18.40,261,0.26,261
+strip/262,smallhigh/METHOD.md,ref/grids/G262_16.347.txt,smallhigh/receipts/262.json,,,,17.92,262,0.29,262
+strip/263,smallhigh/METHOD.md,ref/grids/G263_16.378.txt,smallhigh/receipts/263.json,,,,18.85,263,0.29,263
+strip/264,smallhigh/METHOD.md,ref/grids/G264_16.409.txt,smallhigh/receipts/264.json,,,,19.49,264,0.23,264
+strip/265,smallhigh/METHOD.md,ref/grids/G265_16.439.txt,smallhigh/receipts/265.json,,,,19.67,265,0.29,265
+strip/266,smallhigh/METHOD.md,ref/grids/G266_16.469.txt,smallhigh/receipts/266.json,,,,19.54,266,0.24,266
+strip/267,smallhigh/METHOD.md,ref/grids/G267_16.51.txt,smallhigh/receipts/267.json,,,,,,0.15,267
+strip/268,smallhigh/METHOD.md,ref/grids/G268_16.525.txt,smallhigh/receipts/268.json,,,,,,0.27,268
+strip/269,smallhigh/METHOD.md,ref/grids/G269_16.553.txt,smallhigh/receipts/269.json,,,,,,0.27,269
+strip/270,smallhigh/METHOD.md,ref/grids/G270_16.58.txt,smallhigh/receipts/270.json,,,,,,0.34,270
+strip/271,smallhigh/METHOD.md,ref/grids/G271_16.60801.txt,smallhigh/receipts/271.json,,,,,,0.24,271
+strip/272,smallhigh/METHOD.md,ref/grids/G272_16.635.txt,smallhigh/receipts/272.json,,,,,,0.30,272
+strip/273,smallhigh/METHOD.md,ref/grids/G273_16.662.txt,smallhigh/receipts/273.json,,,,,,0.24,273
+strip/274,smallhigh/METHOD.md,ref/grids/G274_16.69.txt,smallhigh/receipts/274.json,,,,,,0.07,274
+strip/275,smallhigh/METHOD.md,ref/grids/G275_16.71701.txt,smallhigh/receipts/275.json,,,,,,0.10,275
+strip/276,smallhigh/METHOD.md,ref/grids/G276_16.744.txt,smallhigh/receipts/276.json,,,,,,0.08,276
+strip/277,smallhigh/METHOD.md,ref/grids/G277_16.7688.txt,smallhigh/receipts/277.json,,,,,,0.08,277
+strip/278,smallhigh/METHOD.md,ref/grids/G278_16.79935.txt,smallhigh/receipts/278.json,,,,,,0.09,278
+strip/280,smallhigh/METHOD.md,ref/grids/G280_16.87436.txt,smallhigh/receipts/280.json,,,,,,0.07,280
+strip/281,smallhigh/METHOD.md,ref/grids/G281_16.915082.txt,smallhigh/receipts/281.json,,,,,,0.14,281
+strip/282,smallhigh/METHOD.md,ref/grids/G282_16.944616.txt,smallhigh/receipts/282.json,,,,,,0.11,282
+strip/290,smallhigh/METHOD.md,ref/grids/G290_17.1815.txt,smallhigh/receipts/290.json,,,,20.27,290,0.27,290
+strip/291,smallhigh/METHOD.md,ref/grids/G291_17.212.txt,smallhigh/receipts/291.json,,,,19.72,291,0.21,291
+strip/292,smallhigh/METHOD.md,ref/grids/G292_17.241.txt,smallhigh/receipts/292.json,,,,19.73,292,0.26,292
+strip/293,smallhigh/METHOD.md,ref/grids/G293_17.27.txt,smallhigh/receipts/293.json,,,,20.49,293,0.25,293
+strip/294,smallhigh/METHOD.md,ref/grids/G294_17.299.txt,smallhigh/receipts/294.json,,,,22.28,294,0.22,294
+strip/295,smallhigh/METHOD.md,ref/grids/G295_17.327.txt,smallhigh/receipts/295.json,,,,21.84,295,0.32,295
+strip/296,smallhigh/METHOD.md,ref/grids/G296_17.356.txt,smallhigh/receipts/296.json,,,,22.36,296,0.35,296
+strip/297,smallhigh/METHOD.md,ref/grids/G297_17.385.txt,smallhigh/receipts/297.json,,,,23.83,297,0.30,297
+strip/298,smallhigh/METHOD.md,ref/grids/G298_17.414.txt,smallhigh/receipts/298.json,,,,25.84,298,0.31,298
+strip/299,smallhigh/METHOD.md,ref/grids/G299_17.442.txt,smallhigh/receipts/299.json,,,,25.63,299,0.35,299
+strip/300,smallhigh/METHOD.md,ref/grids/G300_17.471.txt,smallhigh/receipts/300.json,,,,26.19,300,0.29,300
+strip/301,smallhigh/METHOD.md,ref/grids/G301_17.506.txt,smallhigh/receipts/301.json,,,,,,0.42,301
+strip/302,smallhigh/METHOD.md,ref/grids/G302_17.524.txt,smallhigh/receipts/302.json,,,,,,0.29,302
+strip/303,smallhigh/METHOD.md,ref/grids/G303_17.55.txt,smallhigh/receipts/303.json,,,,,,0.27,303
+strip/304,smallhigh/METHOD.md,ref/grids/G304_17.576.txt,smallhigh/receipts/304.json,,,,,,0.26,304
+strip/305,smallhigh/METHOD.md,ref/grids/G305_17.601.txt,smallhigh/receipts/305.json,,,,,,0.29,305
+strip/306,smallhigh/METHOD.md,ref/grids/G306_17.627.txt,smallhigh/receipts/306.json,,,,,,0.33,306
+strip/307,smallhigh/METHOD.md,ref/grids/G307_17.65301.txt,smallhigh/receipts/307.json,,,,,,0.24,307
+strip/308,smallhigh/METHOD.md,ref/grids/G308_17.679.txt,smallhigh/receipts/308.json,,,,,,0.26,308
+strip/309,smallhigh/METHOD.md,ref/grids/G309_17.705.txt,smallhigh/receipts/309.json,,,,,,0.11,309
+strip/310,smallhigh/METHOD.md,ref/grids/G310_17.73001.txt,smallhigh/receipts/310.json,,,,,,0.11,310
+strip/311,smallhigh/METHOD.md,ref/grids/G311_17.75212.txt,smallhigh/receipts/311.json,,,,,,0.08,311
+strip/312,smallhigh/METHOD.md,ref/grids/G312_17.78121.txt,smallhigh/receipts/312.json,,,,,,0.09,312
+strip/313,smallhigh/METHOD.md,ref/grids/G313_17.8096.txt,smallhigh/receipts/313.json,,,,,,0.08,313
+strip/314,smallhigh/METHOD.md,ref/grids/G314_17.84975.txt,smallhigh/receipts/314.json,,,,,,0.07,314
+strip/315,smallhigh/METHOD.md,ref/grids/G315_17.88397.txt,smallhigh/receipts/315.json,,,,,,0.10,315
+strip/316,smallhigh/METHOD.md,ref/grids/G316_17.919821.txt,smallhigh/receipts/316.json,,,,,,0.14,316
+strip/317,smallhigh/METHOD.md,ref/grids/G317_17.947702.txt,smallhigh/receipts/317.json,,,,,,0.16,317
+tiny/19,smallalt/deliver/METHOD.md,smallalt/deliver/witness/19_4.829189704185.json.gz,smallalt/deliver/proofs/19.json,,7.27,19,,,,
+tiny/28,smallalt/deliver/METHOD.md,smallalt/deliver/witness/28_5.74678432803.json.gz,smallalt/deliver/proofs/28.json,,22.15,28,21.90,28,,
+tiny/29,smallalt/deliver/METHOD.md,smallalt/deliver/witness/29_5.82123512733.json.gz,smallalt/deliver/proofs/29.json,,17.87,29,,,,
+tiny/30,smallalt/deliver/METHOD.md,smallalt/deliver/witness/30_5.89530421676.json.gz,smallalt/deliver/proofs/30.json,,15.00,30,14.59,30,,
+tiny/37,smallalt/deliver/METHOD.md,smallalt/deliver/witness/37_6.5002852346.json.gz,smallalt/deliver/proofs/37.json,,12.09,37,12.46,37,,
+tiny/38,smallalt/deliver/METHOD.md,smallalt/deliver/witness/38_6.58003657788.json.gz,smallalt/deliver/proofs/38.json,,12.45,38,,,,
+tiny/39,smallalt/deliver/METHOD.md,smallalt/deliver/witness/39_6.66385222412.json.gz,smallalt/deliver/proofs/39.json,,14.43,39,,,,
+tiny/40,smallalt/deliver/METHOD.md,smallalt/deliver/witness/40_6.7362226707.json.gz,smallalt/deliver/proofs/40.json,,18.02,40,,,,
+tiny/41,smallalt/deliver/METHOD.md,smallalt/deliver/witness/41_6.80389152444.json.gz,smallalt/deliver/proofs/41.json,,20.19,41,,,,
+tiny/42,smallalt/deliver/METHOD.md,smallalt/deliver/witness/42_6.87388022534.json.gz,smallalt/deliver/proofs/42.json,,37.42,42,,,,
+tiny/43,smallalt/deliver/METHOD.md,smallalt/deliver/witness/43_6.94335500367.json.gz,smallalt/deliver/proofs/43.json,,22.66,43,,,,
+tiny/50,smallalt/deliver/METHOD.md,smallalt/deliver/witness/50_7.43758498598.json.gz,smallalt/deliver/proofs/50.json,,7.12,50,,,,
+tiny/51,smallalt/deliver/METHOD.md,smallalt/deliver/witness/51_7.52861322598.json.gz,smallalt/deliver/proofs/51.json,,19.23,51,,,,
+tiny/52,smallalt/deliver/METHOD.md,smallalt/deliver/witness/52_7.586421023.txt,smallalt/deliver/proofs/52.json,,6.27,52,,,,
+tiny/53,smallalt/deliver/METHOD.md,smallalt/deliver/witness/53_7.6508066495.txt,smallalt/deliver/proofs/53.json,,5.40,53,,,,
+tiny/54,smallalt/deliver/METHOD.md,smallalt/deliver/witness/54_7.7144683184.txt,smallalt/deliver/proofs/54.json,,6.46,54,,,,
+tiny/55,smallalt/deliver/METHOD.md,smallalt/deliver/witness/55_7.78282603968.txt,smallalt/deliver/proofs/55.json,,11.75,55,,,,
+tiny/56,smallalt/deliver/METHOD.md,smallalt/deliver/witness/56_7.8445.txt,smallalt/deliver/proofs/56.json,,12.12,56,,,,
+tiny/57,smallalt/deliver/METHOD.md,smallalt/deliver/witness/57_7.90750328653.txt,smallalt/deliver/proofs/57.json,,15.91,57,,,,
+tiny/58,smallalt/deliver/METHOD.md,smallalt/deliver/witness/58_7.9642717086.txt,smallalt/deliver/proofs/58.json,,25.88,58,,,,
+tiny/65,smallalt/deliver/METHOD.md,smallalt/deliver/witness/65_8.38364743376.txt,smallalt/deliver/proofs/65.json,,4.63,65,,,,
+tiny/66,smallalt/deliver/METHOD.md,smallalt/deliver/witness/66_8.44703922796.json.gz,smallalt/deliver/proofs/66.json,,,,8.36,66,,
+tiny/66-new,smallalt/deliver/METHOD.md,smallalt/deliver/witness/66_8.44902849933.json.gz,smallalt/deliver/proofs/66-new.json,,9.18,66,,,,
+tiny/67,smallalt/deliver/METHOD.md,smallalt/deliver/witness/67_8.52458435192.txt,smallalt/deliver/proofs/67.json,,6.74,67,,,,
+tiny/68,smallalt/deliver/METHOD.md,smallalt/deliver/witness/68_8.58384852582.txt,smallalt/deliver/proofs/68.json,,6.06,68,,,,
+tiny/69,smallalt/deliver/METHOD.md,smallalt/deliver/witness/69_8.65288712368.txt,smallalt/deliver/proofs/69.json,,13.69,69,,,,
+tiny/70,smallalt/deliver/METHOD.md,smallalt/deliver/witness/70_8.70012433272.txt,smallalt/deliver/proofs/70.json,,8.67,70,,,,
+tiny/71,smallalt/deliver/METHOD.md,smallalt/deliver/witness/71_8.758308605.txt,smallalt/deliver/proofs/71.json,,9.17,71,,,,
+tiny/72,smallalt/deliver/METHOD.md,smallalt/deliver/witness/72_8.81970407922.txt,smallalt/deliver/proofs/72.json,,11.20,72,,,,
+tiny/73,smallalt/deliver/METHOD.md,smallalt/deliver/witness/73_8.8788118079.txt,smallalt/deliver/proofs/73.json,,15.73,73,,,,
+tiny/82,smallalt/deliver/METHOD.md,smallalt/deliver/witness/82_9.35376422328.txt,smallalt/deliver/proofs/82.json,,8.33,82,,,,
+tiny/83,smallalt/deliver/METHOD.md,smallalt/deliver/witness/83_9.41574239764.txt,smallalt/deliver/proofs/83.json,,9.89,83,,,,
+tiny/84,smallalt/deliver/METHOD.md,smallalt/deliver/witness/84_9.47726757898.txt,smallalt/deliver/proofs/84.json,,10.91,84,,,,
+tiny/86,smallalt/deliver/METHOD.md,smallalt/deliver/witness/86_9.56849999762.txt,smallalt/deliver/proofs/86.json,,11.46,86,,,,
+tiny/87,smallalt/deliver/METHOD.md,smallalt/deliver/witness/87_9.6421060284.txt,smallalt/deliver/proofs/87.json,,11.67,87,,,,
+tiny/88,smallalt/deliver/METHOD.md,smallalt/deliver/witness/88_9.69442228066.txt,smallalt/deliver/proofs/88.json,,12.90,88,,,,
+tiny/89,smallalt/deliver/METHOD.md,smallalt/deliver/witness/89_9.75497614962.txt,smallalt/deliver/proofs/89.json,,23.51,89,,,,
+tiny/90,smallalt/deliver/METHOD.md,smallalt/deliver/witness/90_9.80854875704.txt,smallalt/deliver/proofs/90.json,,35.76,90,,,,
+tiny/91,smallalt/deliver/METHOD.md,smallalt/deliver/witness/91_9.85836958133.txt,smallalt/deliver/proofs/91.json,,26.99,91,,,,
+tiny/92,smallalt/deliver/METHOD.md,smallalt/deliver/witness/92_9.9061870865.txt,smallalt/deliver/proofs/92.json,,28.08,92,,,,
+tiny/93,smallalt/deliver/METHOD.md,smallalt/deliver/witness/93_9.93357203726.txt,smallalt/deliver/proofs/93.json,,12.43,93,,,,
+tinystrip/19,smallalt/deliver/METHOD.md,ref/fields/19.json.gz,smallalt/deliver/strips/19.json,,,,4.89,19,1.18,19
+tinystrip/29,smallalt/deliver/METHOD.md,ref/fields/29.json.gz,smallalt/deliver/strips/29.json,,,,13.67,29,2.25,29
+tinystrip/30,smallalt/deliver/METHOD.md,ref/fields/30.json.gz,smallalt/deliver/strips/30.json,,,,,,1.14,30
+tinystrip/37,smallalt/deliver/METHOD.md,ref/upstream/data/finite/37.txt,smallalt/deliver/strips/37.json,,,,,,1.88,37
+tinystrip/38,smallalt/deliver/METHOD.md,ref/fields/38.json.gz,smallalt/deliver/strips/38.json,,,,11.92,38,2.15,38
+tinystrip/39,smallalt/deliver/METHOD.md,ref/fields/39.json.gz,smallalt/deliver/strips/39.json,,,,11.17,39,0.74,39
+tinystrip/40,smallalt/deliver/METHOD.md,ref/fields/40.json.gz,smallalt/deliver/strips/40.json,,,,14.78,40,1.96,40
+tinystrip/41,smallalt/deliver/METHOD.md,ref/fields/41.json.gz,smallalt/deliver/strips/41.json,,,,14.34,41,1.92,41
+tinystrip/42,smallalt/deliver/METHOD.md,ref/upstream/data/finite/42.txt,smallalt/deliver/strips/42.json,,,,26.72,42,3.56,42
+tinystrip/43,smallalt/deliver/METHOD.md,ref/fields/43.json.gz,smallalt/deliver/strips/43.json,,,,20.38,43,2.95,43
+tinystrip/50,smallalt/deliver/METHOD.md,ref/upstream/data/finite/50.txt,smallalt/deliver/strips/50.json,,,,7.36,50,0.65,50
+tinystrip/51,smallalt/deliver/METHOD.md,ref/fields/51.json.gz,smallalt/deliver/strips/51.json,,,,16.40,51,1.49,51
+tinystrip/52,smallalt/deliver/METHOD.md,ref/grids/G52_7.572291.txt,smallalt/deliver/strips/52.json,,,,2.38,52,0.11,52
+tinystrip/53,smallalt/deliver/METHOD.md,ref/grids/G53_7.641871.txt,smallalt/deliver/strips/53.json,,,,2.62,53,0.12,53
+tinystrip/54,smallalt/deliver/METHOD.md,ref/grids/G54_7.696873.txt,smallalt/deliver/strips/54.json,,,,2.56,54,0.07,54
+tinystrip/55,smallalt/deliver/METHOD.md,ref/grids/G55_7.759565.txt,smallalt/deliver/strips/55.json,,,,2.70,55,0.06,55
+tinystrip/56,smallalt/deliver/METHOD.md,ref/grids/G56_7.83208.txt,smallalt/deliver/strips/56.json,,,,4.36,56,0.13,56
+tinystrip/57,smallalt/deliver/METHOD.md,ref/grids/G57_7.895242.txt,smallalt/deliver/strips/57.json,,,,4.98,57,0.14,57
+tinystrip/58,smallalt/deliver/METHOD.md,ref/fields/58.json.gz,smallalt/deliver/strips/58.json,,,,,,1.63,58
+tinystrip/65,smallalt/deliver/METHOD.md,ref/grids/G65_8.37261.txt,smallalt/deliver/strips/65.json,,,,2.31,65,0.12,65
+tinystrip/66,smallalt/deliver/METHOD.md,ref/upstream/data/finite/66.txt,smallalt/deliver/strips/66.json,,,,,,0.52,66
+tinystrip/67,smallalt/deliver/METHOD.md,ref/upstream/data/finite/67.txt,smallalt/deliver/strips/67.json,,,,,,0.37,67
+tinystrip/68,smallalt/deliver/METHOD.md,ref/grids/G68_8.558798.txt,smallalt/deliver/strips/68.json,,,,3.30,68,0.16,68
+tinystrip/69,smallalt/deliver/METHOD.md,ref/grids/G69_8.644279.txt,smallalt/deliver/strips/69.json,,,,5.68,69,0.15,69
+tinystrip/70,smallalt/deliver/METHOD.md,ref/grids/G70_8.68363.txt,smallalt/deliver/strips/70.json,,,,3.23,70,0.09,70
+tinystrip/71,smallalt/deliver/METHOD.md,ref/grids/G71_8.74195.txt,smallalt/deliver/strips/71.json,,,,3.29,71,0.09,71
+tinystrip/72,smallalt/deliver/METHOD.md,ref/grids/G72_8.807476.txt,smallalt/deliver/strips/72.json,,,,5.70,72,0.15,72
+tinystrip/73,smallalt/deliver/METHOD.md,ref/grids/G73_8.863921.txt,smallalt/deliver/strips/73.json,,,,6.41,73,0.13,73
+tinystrip/74,smallalt/deliver/METHOD.md,ref/upstream/data/finite/74.txt,smallalt/deliver/strips/74.json,,,,,,0.34,74
+tinystrip/75,smallalt/deliver/METHOD.md,ref/grids/G75_8.954065.txt,smallalt/deliver/strips/75.json,,,,3.82,75,0.09,75
+tinystrip/82,smallalt/deliver/METHOD.md,ref/grids/G82_9.346097.txt,smallalt/deliver/strips/82.json,,,,4.41,82,0.15,82
+tinystrip/83,smallalt/deliver/METHOD.md,ref/grids/G83_9.40036.txt,smallalt/deliver/strips/83.json,,,,4.22,83,0.12,83
+tinystrip/84,smallalt/deliver/METHOD.md,ref/grids/G84_9.4561.txt,smallalt/deliver/strips/84.json,,,,4.59,84,0.10,84
+tinystrip/85,smallalt/deliver/METHOD.md,ref/upstream/data/finite/85.txt,smallalt/deliver/strips/85.json,,,,,,0.66,85
+tinystrip/86,smallalt/deliver/METHOD.md,ref/grids/G86_9.559938.txt,smallalt/deliver/strips/86.json,,,,5.18,86,0.16,86
+tinystrip/87,smallalt/deliver/METHOD.md,ref/grids/G87_9.617147.txt,smallalt/deliver/strips/87.json,,,,4.19,87,0.09,87
+tinystrip/88,smallalt/deliver/METHOD.md,ref/grids/G88_9.675194.txt,smallalt/deliver/strips/88.json,,,,4.83,88,0.10,88
+tinystrip/89,smallalt/deliver/METHOD.md,ref/grids/G89_9.7068.txt,smallalt/deliver/strips/89.json,,,,5.14,89,0.10,89
+tinystrip/90,smallalt/deliver/METHOD.md,ref/grids/G90_9.793188.txt,smallalt/deliver/strips/90.json,,,,9.73,90,0.19,90
+tinystrip/91,smallalt/deliver/METHOD.md,ref/grids/G91_9.840676.txt,smallalt/deliver/strips/91.json,,,,9.63,91,0.17,91
+tinystrip/92,smallalt/deliver/METHOD.md,ref/grids/G92_9.889865.txt,smallalt/deliver/strips/92.json,,,,9.89,92,0.17,92
+tinystrip/93,smallalt/deliver/METHOD.md,ref/upstream/data/finite/93.txt,smallalt/deliver/strips/93.json,,,,,,0.29,93

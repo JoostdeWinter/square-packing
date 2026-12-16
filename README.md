@@ -75,6 +75,8 @@ The folder [method_n132_n157](method_n132_n157/) holds the code that produced th
 
 ## Lower bounds
 
+The folder [lower_bounds_dec16](lower_bounds_dec16/) holds a computer-assisted proof that s(k² − 6) = k for every integer 10 ≤ k ≤ 31, which gives 21 new exact values, and raised lower bounds for all 817 counts up to 1000 whose value was open on the Squares Project on 15 December 2026. Start with its `README.md`. On Windows, `Verify-Windows.cmd` runs the full check (about 14 minutes). The full check passed natively on Windows on 16 December 2026. The proofs and software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The folder [s94_proof](s94_proof/) gives the case n = 94 in a short, self-contained form.
+
 The folder [lower_bounds_2026_11_19](lower_bounds_2026_11_19/) holds lower bounds for 48 counts between 50 and 218, after Hiroaki Hosono's measures. `CLAIM.md` lists the claimed bounds.
 
 The folder [lower_n108](lower_n108/) holds a lower bound for n = 108 and n = 109: s(108) >= 10.630037940829, raised from 10.62 (Hiroaki Hosono). It rescales Hosono's measure and checks it with the Squares Project verifier at 401 directions. The computation and proof were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.

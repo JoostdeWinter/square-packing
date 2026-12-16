@@ -1,0 +1,4 @@
+PASS interrupted after one real proof chord/C628_25123000800000
+PASS damaged local progress rejected
+PASS different selection isolated
+PASS two remaining proofs completed, saved work reused once and journal removed

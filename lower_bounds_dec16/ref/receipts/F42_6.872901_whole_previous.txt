@@ -1,0 +1,2 @@
+PASS n=42 L=6.872901 roots 84 nodes 2914766 leaves 1578111 least 281474977127534 angular splits 248556
+cpu 247.131 wall 1246.541
