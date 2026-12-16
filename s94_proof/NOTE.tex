@@ -1,0 +1,388 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=23pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr,microtype}
+\usepackage[pdfauthor={Joost de Winter},pdftitle={Ninety-four unit squares},hidelinks]{hyperref}
+\definecolor{ink}{HTML}{143346}
+\definecolor{teal}{HTML}{006862}
+\definecolor{quiet}{HTML}{49616C}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal}SQUARE PACKING\quad\textbar\quad $n=94$}
+\fancyhead[R]{\small\sffamily\color{quiet}Joost de Winter}
+\fancyfoot[L]{\footnotesize\sffamily\color{quiet}Ninety-four unit squares}
+\fancyfoot[R]{\small\sffamily\color{teal}\thepage\quad/\quad5}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .55pt\hfill}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newtheoremstyle{result}{5pt}{2pt}{\normalfont}{}{\sffamily\bfseries\color{teal}}{.}{.45em}{}
+\theoremstyle{result}
+\newtheorem{lemma}{Lemma}
+\renewcommand{\proofname}{\sffamily\color{teal}Proof}
+\newcommand{\topic}[2]{\par{\color{ink}\sffamily\bfseries\Large\noindent
+  {\color{teal}#1}\quad #2\par}\vspace{2pt}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\half}{\tfrac12}
+\newcommand{\board}{[0,10]^2}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\smin}{s(94)}
+\newcommand{\reach}{R}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\fontsize{24}{28}\selectfont\color{ink}Ninety-four unit squares\par}
+{\sffamily Joost de Winter \quad\textcolor{quiet}{Independent researcher}\par}
+{\small\sffamily\color{quiet}Work by GPT-6.3 Astra\par}
+\vspace{6pt}
+\topic{1}{The packing and the budget}
+
+Let $s(n)$ be the infimum of the side lengths of squares that contain $n$ closed unit
+squares with pairwise disjoint interiors. The tiles may rotate independently.
+
+\lead{Theorem.} $\smin=10$. For the upper bound, remove six tiles from the
+$10\times10$ grid. We prove the lower bound by assigning charges to single tiles.
+
+\begin{lemma}[Strict gaps]
+If a packing exists at a side $L<10$, there is a packing in $\board$ in which
+the closed tiles are pairwise disjoint, avoid the boundary, and have no horizontal edges.
+\end{lemma}
+\begin{proof}
+Dilate the whole packing by $10/L$. Shrink each enlarged tile back to unit side
+about its own center. Each new closed tile lies inside the interior of its enlarged
+tile. It thus misses the other closed tiles and the board boundary. There are finitely
+many positive distances between these compact sets. Rotate the axis-parallel tiles
+through angles so small that each point moves by less than a third of the least
+distance. The gaps persist.
+\end{proof}
+
+A charge has a cost. Its payments to any disjoint family of closed tiles must sum
+to at most that cost. We use three kinds of nonnegative charges.
+
+\lead{Lines.} Entry $i,j$ of a $101\times100$ table distributes its weight uniformly
+on $[j/10,(j+1)/10]\times\{i/10\}$, starting at index zero. Add the transpose
+of this measure. Each tile receives the mass on it.
+The line weights started from the side-14 data in Poojan Vachharajani's
+\textit{square-packing-proofs} v1.0.0 (\url{https://doi.org/10.5281/zenodo.25241146},
+Apache-2.0) and were reoptimized for $n=94$.
+
+\lead{Points.} A row $(i,j,w)$ puts weight $w$ at $(i/20,j/20)$. A tile receives
+$w$ if it contains the point. Include all eight images under board symmetries,
+counting repeated images separately. Disjoint tiles cannot share any mass.
+
+\lead{Directional selectors.} Each selector specifies one scalar in every projection.
+A tile is paid if all its projections contain the specified scalars. Section 2 proves
+that at most one disjoint tile is paid. Again include all eight images.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lr@{\qquad}lr@{}}
+\toprule
+Lines, both orientations & $92\,479\,884\,200$ & Threshold $T$ & $999\,960\,000$\\
+Selectors & $1\,507\,465\,824$ & $94T$ & $93\,996\,240\,000$\\
+Points & $1\,906\,552$ & $94T-C$ & $6\,983\,424$\\
+\midrule
+Total cost $C$ & $93\,989\,256\,576$ & &\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table uses integer units. It remains to certify a payment of at least
+$T$ to each tile allowed by Lemma 1. The resulting inequality $94T\le C$ would contradict this budget.
+
+\newpage
+\topic{2}{Directional selectors}
+
+For a vector $v$, the projection of a tile $K$ is the interval
+$I_v(K)=\{v\cdot p:p\in K\}$. A selector is a function $q$ with
+$q(\lambda v)=\lambda q(v)$ for all real $\lambda$. Its whole weight is paid
+when $q(v)\in I_v(K)$ for every $v$. The values need not come from one point.
+
+\begin{lemma}[Exclusivity]
+Two disjoint closed tiles cannot both receive the same selector.
+\end{lemma}
+\begin{proof}
+Choose closest points $p,p'$ in the two tiles. Set $v=p'-p\ne0$. For any $x$
+in the first tile, the squared distance from $p'$ to $p+\lambda(x-p)$ has
+nonnegative right derivative at zero, by convexity and minimality. Thus
+$v\cdot x\le v\cdot p$. Similarly $v\cdot y\ge v\cdot p'$ in the second tile.
+The gap is $v\cdot(p'-p)=\|v\|^2>0$. No scalar lies in both intervals.
+\end{proof}
+
+\lead{Two charts.} Put $G=10^9$. Give $q_1(z)=q(1,z)$ and $q_2(z)=q(-z,1)$
+by linear interpolation at
+\[
+  z=-1,\ -7/20,\ -2/20,\ 0,\ 2/20,\ 7/20,\ 1.
+\]
+Each row gives a weight in table units, then the first six values of each chart
+multiplied by $G$.
+Set $q_1(1)=q_2(-1)$ and $q_2(1)=-q_1(-1)$. These identities make the
+homogeneous extension well defined on the chart boundaries. The charts cover every
+nonzero direction up to a scalar. Set $q(0)=0$.
+Under $p\mapsto Ap+d$ use $q'(v)=q(A^{\mathsf T}v)+v\cdot d$.
+This transports payments exactly. A signed coordinate permutation takes a chart
+to a chart up to sign and $z\mapsto\pm z$, so it preserves the linear pieces.
+
+\lead{Reduction.} The line table is invariant under both reflections and we add its
+transpose. The other charges occur in full symmetry orbits. Hence reflect centers
+into $x,y\le5$. Choose an edge angle modulo $\pi/2$ in $[-\pi/4,\pi/4]$,
+then interchange coordinates to reverse the sign if necessary. By Lemma 1 it suffices to treat
+$0<t=\tan\theta\le1$. Put $\sigma=\sigma(t)=\sqrt{1+t^2}$. The edge directions are
+$(1,t)/\sigma$ and $(-t,1)/\sigma$. The two projected centers are $x+zy$ and $y-zx$.
+Taking half the sum of the absolute projected edge lengths gives the same radius
+in either chart,
+\[
+  \rho(z,t)=\frac{1+zt+|z-t|}{2\sigma(t)} .
+\]
+
+\begin{lemma}[Finite selector test]
+Enclose the centers in a rectangle and the slopes in $[a,b]$.
+At each knot test both charts for all rectangle corners with radius
+$\min(\rho(z,a),\rho(z,b))$, capped at $\sigma(a)/2$ if $z\in[a,b]$.
+Also test $z=a,b$ with radius $\sigma(a)/2$. Passing suffices throughout the box.
+\end{lemma}
+\begin{proof}\small
+Put $p_1=x+zy$, $p_2=y-zx$ and $e_i(z)=q_i(z)-p_i$.
+A test of radius $r$ means $-r\le e_i(z)\le r$. For fixed $z$ both inequalities
+are affine in the center. Since every point of the rectangle is a convex
+combination of its corners, all tests hold at any chosen center. Fix that center.
+
+\lead{Fixed knots.} Fix a knot $z$. For $t\le z$ the numerator of $\rho$ is
+$(1+z)+(z-1)t$. For $t\ge z$ it is $(1-z)+(z+1)t$. On either piece it
+has the form $A+Bt$ with $A\ge0$, and
+\[
+  \frac{d}{dt}\frac{A+Bt}{2\sigma(t)}
+   =\frac{B(1+t^2)-t(A+Bt)}{2\sigma(t)^3}
+   =\frac{B-At}{2\sigma(t)^3}.
+\]
+The sign cannot change from negative to positive, so each piece has a minimum at an
+endpoint. Besides $a,b$ only $t=z\in[a,b]$ can occur. There
+$\rho(z,z)=\sigma(z)/2\ge\sigma(a)/2$. The tested radius is therefore at most
+$\rho(z,t)$ for every allowed $t$.
+
+\lead{The moving break.} Partition $[a,b]$ at the knots it contains.
+At every partition point we have $|e_i(z)|\le\sigma(a)/2$, by the cap
+at the knots and the tests at $a,b$. Between consecutive points $e_i$
+is affine, so it remains between the same two bounds. In particular
+$|e_i(t)|\le\sigma(a)/2\le\rho(t,t)$.
+
+\lead{All directions.} Fix $t$ and split $[-1,1]$ at the knots and at $t$.
+On each piece $|z-t|$ is affine in $z$. Thus $\rho(z,t)\pm e_i(z)$ are both
+affine and, by the two steps above, nonnegative at both ends. They remain
+nonnegative throughout. This covers both charts and hence every direction.
+\end{proof}
+
+The fixed tests at $z=1$ repeat those at $-1$ up to sign and chart exchange,
+since $\rho(1,t)=\rho(-1,t)=1/\sigma(t)$. If $b=1$, the test at $z=b$ imposes
+the extra cap.
+
+\newpage
+\topic{3}{Covering the possible centers}
+
+The horizontal and vertical half-spans are both $R(t)=(1+t)/(2\sigma(t))$.
+Since $R'(t)=(1-t)/(2\sigma(t)^3)\ge0$, the center must lie in
+$[R(t),5]^2\subset[1/2,5]^2$. Divide this last square into $45^2$ closed
+cells of side $1/10$. For each cell start with the five consecutive slope
+intervals cut out by
+\[
+  0,\quad 1/16,\quad 1/8,\quad 1/4,\quad 1/2,\quad 1.
+\]
+We call one cell and one such interval a root. Only positive slopes are required.
+Where an interval touches zero, we use zero as an interpolation endpoint.
+
+\lead{Moving endpoints.} Over $[a,b]$ write each center interval as the region
+between two affine functions of $t$, called rails. Initially the rails are constant.
+On the first slope interval split each tenth $[q,q+1/10]$ at
+\[
+ q+t/2,\qquad q+1/10-t/2 .
+\]
+They are ordered because $t\le1/16<1/10$. This gives nine boxes for that
+root and keeps their edges close to the short chords near zero slope.
+
+\begin{lemma}[Coverage]
+The following operations retain every feasible pose. Intersect static coordinates
+with the lower bound $R(a)$. For small slopes $b\le1/16$, a lower rail
+$1/2+\beta t$ may instead have $\beta$ raised to any larger lower bound for
+\[
+  f(b)=\frac{1+\sigma(b)-b}{2\sigma(b)(1+\sigma(b))}.
+\]
+Split the slope interval at a common endpoint or a center interval at a shared
+affine rail. Discard only empty intervals.
+\end{lemma}
+\begin{proof}
+The static bound follows from monotonicity. For $t>0$,
+$(R(t)-1/2)/t=f(t)$. The expression $(1-t/(1+\sigma))/(2\sigma)$ decreases
+in $t$ at fixed $\sigma$ and in $\sigma\ge1$ at fixed $0\le t\le1$.
+For the latter claim the derivative has the sign of
+$-(1+\sigma)^2+t(1+2\sigma)<0$. Thus $f(t)\ge f(b)$. A shared cut covers both
+sides, including equality. Even if a rounded cut falls outside the interval,
+one child covers the whole interval at that slope. Checking rail order
+at $a,b$ suffices by affinity.
+If two rails start at the same base but the lower slope exceeds the upper,
+there is no positive feasible $t$.
+\end{proof}
+
+\lead{Points.} For a whole center cell count a point only if it lies within
+distance $1/2$ of each of the four corners. The closed disk about the point is
+convex, so it contains every center in the cell. The tile contains its own
+closed disk of radius $1/2$, and hence the point.
+
+\begin{lemma}[Eight coefficients]
+Let $\lambda$ be the linear parameter of $t$ between $a,b$.
+At this $t$ let $\mu,\nu$ interpolate between the two rails of $x,y$.
+Suppose each chosen contribution is at least the interpolation of eight numbers
+with the corresponding product weights. The sum of the contributions is at
+least the smallest of the eight entrywise sums.
+\end{lemma}
+\begin{proof}
+Each weight is the product of one factor from each of
+$(1-\lambda,\lambda),(1-\mu,\mu),(1-\nu,\nu)$. They are nonnegative
+and sum to one. Add the inequalities with these same weights, then bound
+the resulting average by its smallest entry. If rails coincide either
+endpoint can be used.
+\end{proof}
+
+\newpage
+\topic{4}{Estimating the line charges}
+
+Write $(u,v)$ for displacement from the center. The tile is given by
+$|u+tv|\le \sigma/2$ and $|v-tu|\le \sigma/2$, with $\sigma=\sigma(t)$. On a horizontal
+line at height $h$, set $d=h-y$. Solving the inequalities gives the interval
+\[
+ [x-U(-d),\,x+U(d)],\qquad
+ U(d)=\min\left\{\sigma/2-td,\frac{\sigma/2+d}{t}\right\}.
+\]
+If its endpoints are reversed, the chord is empty. On a vertical line
+at abscissa $h$ put $d=h-x$. Solving for $v$ gives
+$[y-U(d),\,y+U(-d)]$.
+
+\begin{lemma}[Chord coefficients]
+For a constant-density segment $[l,r]$, the construction below gives
+eight lower coefficients in the sense of Lemma 5 for its length in the tile.
+\end{lemma}
+\begin{proof}\small
+Choose one rail of each coordinate. On a horizontal line let $y=y_0+\beta t$,
+so $d=h-y_0-\beta t$. Substituting in $U(d)$ and using
+$\sigma-1=t^2/(1+\sigma)$ gives $U(d)=\min(A(t),B(t))$, where
+\[
+ A(t)=\sigma/2+(y_0-h)t+\beta t^2,\qquad
+ B(t)=-\beta+\frac{c}{t}+\frac{t}{2(1+\sigma)},\quad c=1/2+h-y_0.
+\]
+Write $[F](t)=(1-\lambda)F(a)+\lambda F(b)$ with $\lambda=(t-a)/(b-a)$.
+We need lower bounds affine in $t$ for both expressions at $t>0$.
+
+\lead{First cut.} Since $\sigma''=\sigma^{-3}\le1$, we have
+$A''\le 1/2+2\beta\le K$ for $K=\max(0,1/2+2\beta)$.
+The concave function $A-Kt^2/2$ lies above its secant. Rearranging gives
+\[
+ A(t)\ge [A](t)-\tfrac K2\big((1-\lambda)a^2+\lambda b^2-t^2\big)
+       =[A](t)-\tfrac K2(t-a)(b-t).
+\]
+The product is at most $(b-a)^2/4$. Thus subtracting
+$\max(0,\beta+1/4)(b-a)^2/4$ at both ends gives the desired bound.
+
+\lead{Second cut.} Put $g(t)=t/(2(1+\sigma))$. Its derivative
+$1/(2\sigma(1+\sigma))$ decreases, so $g\ge[g]$. For $c\ge0$ use the tangent
+to $c/t$ at $m=(a+b)/2$ if $a>0$, or at $m=b$ if $a=0$. Indeed,
+\[
+ \frac ct-c\left(\frac2m-\frac{t}{m^2}\right)
+   =\frac{c(t-m)^2}{tm^2}\ge0 .
+\]
+This affine bound is finite even at zero. For $c<0$ the second derivative
+$2c/t^3$ is negative. Use the secant of $c/t$ if $a>0$. If $a=0$ and
+any required $c$ is negative, omit this line on the box. Adding $-\beta$,
+the chosen reciprocal bound and $[g]$ gives the lower bound for $B$.
+
+\lead{Chord endpoints.} At $a,b$ take the smaller of the two lower bounds.
+Their interpolant lies below each affine bound, hence below $U(d)$.
+Negating $h$ and the normal rail gives the same construction for $U(-d)$.
+Add the first interpolant to the affine rail $x$ to get a lower bound $W$
+on the right endpoint. Subtract the second from $x$ to get an upper bound
+$V$ on the left. For vertical lines use $y$ and interchange the two
+interpolants, as the vertical chord formula requires.
+
+\lead{Clipping and interpolation.} For true endpoints $L,R$ put
+$J(L,R)=\min(r,R)-\max(l,L)$. The overlap is $\max(0,J(L,R))$.
+Since $V\ge L$ and $W\le R$, we have $J(L,R)\ge J(V,W)$.
+The minimum of affine functions is concave, as is the negative of a maximum.
+Thus $J(V,W)$ lies above the interpolation of its two endpoint values.
+Keep both values signed, even for an empty chord.
+
+At fixed $t>0$ the true right endpoint is a minimum of affine functions
+of the center and the left is a maximum. Consequently $J(L,R)$ is concave
+in the center. Interpolate first between the two $x$ rails and then between
+the two $y$ rails. Each of the four resulting terms is bounded below by
+the two slope values just proved. Their eight weights are precisely the
+products in Lemma 5.
+\end{proof}
+
+Multiplication by a nonnegative density preserves the bound. A whole segment
+may be omitted because its true mass is nonnegative. One must use the same
+subset at all eight entries. Clamping individual negative entries to zero
+would not follow from the lemma.
+
+\newpage
+\topic{5}{The finite certificate}
+
+\lead{Exact arithmetic.} Store coordinates in units of $1/G$ and slopes
+in units of $1/D$, where $D=2^{24}$. Parse the declared side and slope
+breaks as fractions. For $t=j/D$, compute by integer square root
+\[
+ S_j=\left\lfloor\frac{\sqrt{G^2(D^2+j^2)}}{D}\right\rfloor ,
+ \qquad S_j/G\le \sigma(t)<(S_j+1)/G .
+\]
+Taking the integer square root before division preserves the floor.
+All other calculations use integers, with signed floor division. Ceilings
+use $\lceil u\rceil=-\lfloor-u\rfloor$.
+
+\lead{Rounding directions.} Enclose center ranges outwards. Round wall
+restrictions down and the possible reach of a tile up. Use the upper $\sigma$
+bound in positive denominators for lower radii and for the last term of
+$B$. In the wall expression of Lemma 4 also round $b$ up when subtracting it.
+Use the lower $\sigma$ bound for $A$ and the common selector radius. Subtract
+the ceiling of the curvature loss. Round lower chord coefficients down,
+including negative terms. Round the left endpoint up. Each choice can
+only reduce the certified payment or enlarge the region still to check.
+Rounding a split is harmless because both children share the same cut.
+
+\lead{Line densities.} For a contiguous row, subtract its minimum weight
+uniformly and recurse on the two sides of an index attaining that minimum.
+The residual there is zero. Induction on the row length recovers every
+elementary weight. An increment $w$ on a tenth gives density $10w$.
+Segment endpoints have zero line length. This proves that the resulting
+nonnegative layers may be charged separately.
+
+\medskip
+{\color{teal}\hrule height .9pt}
+\smallskip
+\lead{The one computer step.} Run \texttt{python check.py}. Its input consists
+of \texttt{claim.txt}, \texttt{lines.txt}, \texttt{points.txt}, \texttt{selectors.txt}
+and \texttt{cover.txt} in \texttt{certificates/}. The file conventions are
+given in \texttt{FORMAT.md}. The program checks the claim and slope domain,
+nonnegativity, reflection identities, the full charge budget and $C<94T$.
+It requires every one of the $45^2\cdot5=10\,125$ roots in order.
+It reads the prescribed cuts, checks every child and permits an empty
+marker only by Lemma 4.
+
+At each remaining leaf it sums line vectors by Lemma 6, takes the minimum
+by Lemma 5 and rounds down to charge units. It adds the point credit of
+Section 3 and, if needed, weights of distinct selector copies passing
+Lemma 3 on the box. It requires the total to reach $T$. A failed check
+returns \texttt{FAIL} and a reason. The supplied files give
+
+\begin{center}
+\small\ttfamily PASS s(94) = 10 \textbar{} 10125 roots \textbar{} margin 6983424
+\end{center}
+{\color{teal}\hrule height .9pt}
+\medskip
+
+\lead{Conclusion.} Coverage gives every tile from Lemma 1 at least $T$.
+Disjointness and Lemma 2 bound their total by $C$. Thus no packing
+exists below side 10. The grid in Section 1 proves equality. \hfill$\square$
+
+\lead{Trust and review.} A reader can check the geometric deductions,
+rounding inequalities and final subtraction by hand. The remaining trust
+is in the correspondence of the checker to these rules, the supplied
+inputs, and correct execution of Python and its integer operations on
+the machine. An independent implementation can check the same data.
+\end{document}

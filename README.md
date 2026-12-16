@@ -1,10 +1,14 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds a candidate proof that s(20) = 5, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5 and s(94) = 10, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 ## Candidate proof of s(20) = 5
 
 The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with the paper, [SquareMath-s20-proof.pdf](s20_proof/SquareMath-s20-proof.pdf). `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
+
+## Candidate proof of s(94) = 10
+
+The folder [s94_proof](s94_proof/) holds a candidate computer-assisted proof that s(94) = 10: ninety-four unit squares do not fit in any square of side less than ten. Removing six tiles from the 10 × 10 grid gives the matching packing. Start with the five-page note, [NOTE.pdf](s94_proof/NOTE.pdf). The checker `check.py` is plain Python with no other packages and takes about two minutes. `tests/run_tests.py` confirms that twelve weakened or damaged certificates are rejected. The line weights started from the side-14 data in Poojan Vachharajani's [square-packing-proofs](https://doi.org/10.5281/zenodo.25241146) and were reoptimized for n = 94. The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
 ## Packings
 

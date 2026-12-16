@@ -1,0 +1,14 @@
+[
+  ["strict claim contradicted by the grid", "claim.txt", 1, "s(94) = 10", "s(94) > 10", "claim must be equality at side 10"],
+  ["missing center and slope region", "cover.txt", 2, "DELETE", "", "missing or extra center/slope root"],
+  ["one last digit changed", "lines.txt", 7, "2431059", "2431058", "line reflection mismatch"],
+  ["side 9.999999999 covers too little", "claim.txt", 2, "10", "9999999999/1000000000", "coverage side must reach exactly 10"],
+  ["last slope interval cut short", "claim.txt", 3, "1/2 1", "1/2 3/4", "slope partition is incomplete"],
+  ["one child omitted", "cover.txt", 1, "LAST", "", "incomplete or overdeep tree"],
+  ["nonempty box discarded", "cover.txt", 1, "TREE", "-........", "missing coverage or invalid node"],
+  ["insufficient charge on a coarse leaf", "cover.txt", 1, "TREE", ".........", "leaf 1 has 958249469, needs 999960000 after points"],
+  ["budget too large", "points.txt", 1, "999960000", "999800000", "charge budget is not strictly below 94 thresholds"],
+  ["line weight reduced by one at four mirrors", "lines.txt", 11, "MIRRORS", [47, 28500490, 28500489], "root (6, 46, 2): leaf 637 has 999958255, needs 999958256 after points (shortfall 1)", [6, 46, 2]],
+  ["selector removed with count corrected", "selectors.txt", 877, "DROP_SELECTOR", 332299, "root (5, 13, 2): leaf 45 has 999719784, needs 999959466 after points (shortfall 239682)", [5, 13, 2]],
+  ["point weight reduced from 955 to 205", "points.txt", 9, "18 34 955", "18 34 205", "root (5, 14, 0): leaf 614 has 999958953, needs 999958954 after points (shortfall 1)", [5, 14, 0]]
+]
