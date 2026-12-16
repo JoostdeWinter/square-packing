@@ -55,6 +55,8 @@ The folder [above324_refined](above324_refined/) holds twenty-two packings for n
 
 The folder [above324_from_n297](above324_from_n297/) holds packings for n = 332 and n = 409, which are the packing for n = 297 plus rows of axis-aligned squares. This work was performed with Claude Fable 5.2 (Anthropic) under the direction of Joost de Winter.
 
+The folder [n735_n912_n973_n978](n735_n912_n973_n978/) holds exact packings for n = 735, 912, 973 and 978, each with a smaller side than the best value recorded by the Squares Project on 16 December 2026. They recombine tilted sections of published packings or refine them. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. Earlier constructions are credited in the folder.
+
 The folder [under325_dec16](under325_dec16/) holds exact packings for n = 127, 232, 271, 304, 306 and 308, each with a smaller side than the best value recorded by the Squares Project on 16 December 2026. The constructions rebuild the patch where two structures meet, change which edges separate a few squares, or reshape pinwheels. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. Earlier constructions are credited in the folder.
 
 The folder [n636](n636/) holds an exact packing for n = 636 with side 25.7274226034282102219264, below the bound 13 + 9√2 of Göbel (1979). It combines a 408-square rectangle cut from a refined 539-square packing, a 22-square corner and two grids. The search, construction and certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
