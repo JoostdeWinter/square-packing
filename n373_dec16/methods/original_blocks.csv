@@ -1,0 +1,3 @@
+block,donor_n,source,credit,x0,y0,w,h,transpose,reflect,count
+A,498,https://www.kaggle.com/datasets/pablodiegoo/unit-square-packing-certified-bounds/versions/12,pablodiegoo/unit-square-packing-certified-bounds (CC0: Public Domain),8,0,13,6,1,x,84
+B,498,https://www.kaggle.com/datasets/pablodiegoo/unit-square-packing-certified-bounds/versions/12,pablodiegoo/unit-square-packing-certified-bounds (CC0: Public Domain),8,0,13,6,0,xy,84
