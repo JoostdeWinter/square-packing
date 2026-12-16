@@ -15,7 +15,7 @@ import re
 import sys
 
 HERE = Path(__file__).resolve().parent
-CASES = (127, 232, 271, 304, 306, 308)
+CASES = (127, 232, 271, 306, 308)
 
 
 def require(ok, message):

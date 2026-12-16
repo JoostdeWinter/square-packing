@@ -1,24 +1,22 @@
-# s(735), s(912), s(973) and s(978): smaller certified upper bounds
+# s(735), s(912) and s(978): smaller certified upper bounds
 
-Four exact rational packings that improve the SquareMath upper bounds. Each also beats every public coordinate collection checked on 16 December 2026 (Alex Chilton's starter kit and the Squares-Feeder public file).
+Three exact rational packings that improve the SquareMath upper bounds. Each also beats every public coordinate collection checked on 16 December 2026 (Alex Chilton's starter kit and the Squares-Feeder public file).
 
 | n | SquareMath bound (16 Dec 2026) | New side, rounded up | Decrease |
 |---:|---:|---:|---:|
 | 735 | 27.60024228531471 | 27.598709869299 | 0.001532416016 |
 | 912 | 30.69190109705246 | 30.687995153017 | 0.003905944036 |
-| 973 | 31.66783743472717 | 31.666661134929 | 0.001176299799 |
 | 978 | 31.75066954813810 | 31.748913583427 | 0.001755964712 |
 
-The exact sides are rational numbers, given in full in the witness files. On the Kaggle per-puzzle leaderboard of 15 December 2026, teams report smaller sides at all four counts. Their coordinates are not public.
+The exact sides are rational numbers, given in full in the witness files. On the Kaggle per-puzzle leaderboard of 15 December 2026, teams report smaller sides at all three counts. Their coordinates are not public.
 
 ## Construction
 
 - **735.** A tilted diagonal band whose two ends come from mizeroluckygall's 534-square packing, through prvsiyan's collection (version 105). JoeGun's (jonathan1506) 735-square packing served as a structural reference. See [notes/n0735.md](notes/n0735.md).
 - **912.** Starts from the 912-square packing in the Squares-Feeder collection, which the public Kaggle data credit to goodpjw2008. A tilted region with a 21 × 9 grid footprint was duplicated and transposed, and both remaining areas were refilled.
-- **973.** A refinement by scaled linear programming of Seddik Turki's packing (seddiktrk, version 4), which is built on prvsiyan's collection.
 - **978.** Combines a tilted section from the Squares-Feeder 540-square packing with one from the 978-square packing in Evan Daniel's atlas, credited to areebbb. The grid footprints are 9 × 18 and 13 × 22. The second section was transposed and the contacts refined.
 
-The licences of the source material are in credits/. Global optimality is open for all four counts.
+The licences of the source material are in credits/. Global optimality is open for all three counts.
 
 ## Verification
 
@@ -26,4 +24,4 @@ Run `python3 check.py` with Python 3.9 or later. It uses exact rational arithmet
 
 ## Credits
 
-The constructions and refinements were made with GPT-6.3 Astra. Please keep the credits to mizeroluckygall, jonathan1506, prvsiyan, goodpjw2008, Seddik Turki, areebbb and Evan Daniel for the starting layouts.
+The constructions and refinements were made with GPT-6.3 Astra. Please keep the credits to mizeroluckygall, jonathan1506, prvsiyan, goodpjw2008, areebbb and Evan Daniel for the starting layouts.

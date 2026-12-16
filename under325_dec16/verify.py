@@ -8,7 +8,7 @@ from to_witness import witness
 from verification.projections import verify as project
 
 ROOT = Path(__file__).resolve().parent
-MAIN = (127,232,271,304,306,308)
+MAIN = (127,232,271,306,308)
 
 def require(ok, message):
     if not ok:
@@ -64,7 +64,7 @@ def run(n, record, row=None, double=False):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('n',nargs='*',type=int,help='counts to check, default is the six main results')
+    parser.add_argument('n',nargs='*',type=int,help='counts to check, default is the five main results')
     parser.add_argument('--appendix',action='store_true',help='also check every finite-witness refinement')
     parser.add_argument('--double',action='store_true',help='also run full projections on the appendix')
     args=parser.parse_args()

@@ -13,7 +13,7 @@ import re
 import sys
 
 HERE = Path(__file__).resolve().parent
-CASES = (127, 232, 271, 304, 306, 308)
+CASES = (127, 232, 271, 306, 308)
 S = 10**96                    # coordinates and interval endpoints in units 1/S
 PLACES = 10**15
 

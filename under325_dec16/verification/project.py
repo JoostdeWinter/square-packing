@@ -15,7 +15,7 @@ def main():
     args=parser.parse_args()
     schema=ROOT/'witnesses'/'witness.schema.yaml'
     with TemporaryDirectory() as work:
-        for n in (args.n or [127,232,271,304,306,308]):
+        for n in (args.n or [127,232,271,306,308]):
             src=ROOT/'witnesses'/f'n{n}.yaml'
             receipt=ROOT/'verification'/'receipts'/f'n{n}.json'
             if not src.is_file():

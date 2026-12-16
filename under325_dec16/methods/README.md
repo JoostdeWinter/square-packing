@@ -1,4 +1,4 @@
-# How the six improvements were found
+# How the five improvements were found
 
 The search drew on the earlier square-packing work for 332, 497 and 592, the public Kaggle coordinate compilation and the per-puzzle score snapshot. Three ideas were particularly useful. Rebuild only the patch where two structures meet. Let a small set of squares change which edges separate them. Refit the entire arrangement before converting it to a rational certificate.
 
@@ -7,7 +7,6 @@ The search drew on the earlier square-packing work for 332, 497 and 592, the pub
 | 127 | Shift the tilted band and rebuild its right end. Give two neighboring squares the same angle temporarily, then release them. | [Band construction](127/README.md) · [Angle step](bridges/README.md) |
 | 232 | Exploit the spare space beside a column by turning 43 squares together and lowering six upright squares. | [Turning the block](232/METHOD-232.md) |
 | 271 | A 6 × 6 pinwheel core leaves two contacts where an upright square can tilt. Adjust both simultaneously. | [Pinwheel and second improvement](271/Construction.md) |
-| 304 | Match the conflicts between a 303-square donor and a 304-square recipient. Exchange 17 for 17 and optimize locally, then globally. | [Exact patch and shorter sketch](304/README.md) |
 | 306 | Change which edges separate two squares from their neighbors. The visible change is small, but it frees the limiting contacts. | [Two-angle test](306/Method.md) |
 | 308 | Build a 7 × 7 pinwheel with uneven arms. Change the support choices at the end of two arms. | [Pinwheel profiles](308/Construction.md) |
 
@@ -17,7 +16,7 @@ The geometry scripts generate numerical candidates. Some have small residual ove
 
 [targets.csv](targets.csv) lists 18 counts below 325 where the supplied 15 December snapshot reduced the prior side by more than 10⁻¹⁰. Its signed gaps are the side in the indicated certificate minus the published Kaggle side, with the initial gap measured from the old project witness. Positive values mean there is room to catch the snapshot. The search was heuristic. The shortlist covers these benchmark gaps only.
 
-At 303 and 295 the snapshot suggests more than 0.005 of room. At 229 a column can slide but a neighbor blocks the motion. For further attempts, change a neighboring group together with that column. At 304 the 17-for-17 transfer succeeded where the unrelated 341-square crop stalled just outside the old bound. This makes equal-size substitutions from adjacent counts a useful move to test for 303 and 305.
+At 303 and 295 the snapshot suggests more than 0.005 of room. At 229 a column can slide but a neighbor blocks the motion. For further attempts, change a neighboring group together with that column.
 
 ## Precision and proof
 

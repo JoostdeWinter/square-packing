@@ -8,7 +8,7 @@ from polish import loadpath, rational, writecert, packcheck
 base=Path(__file__).resolve().parent
 sys.path.insert(0,str(base.parent))
 from cornercheck import check
-cases=[127,232,271,304,306,308]
+cases=[127,232,271,306,308]
 with TemporaryDirectory() as directory:
     for n in (list(map(int,sys.argv[1:])) or cases):
         if n not in cases:

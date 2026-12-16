@@ -24,7 +24,7 @@ Two algorithms check the main certificates.
 1. [cornercheck.py](../cornercheck.py) constructs integer-scaled vertices. It accepts a pair immediately if the horizontal or vertical spans are disjoint. Otherwise it tests whether an edge of one square has all vertices of the other on its exterior side or on the line.
 2. [projections.py](projections.py) clears denominators and applies the projection inequality to every pair. It uses no spatial pruning and no trigonometric functions.
 
-The [recorded projection margins](projection-margins.json) come from a separate all-pairs computation with exact fractions. All 211,381 pairs have positive separating margin. Some squares touch the box. The smallest pair margin among the six is about 1.33 × 10⁻⁷⁶ at 232. A rounded drawing or a floating-point tolerance would be inadequate for this test.
+The [recorded projection margins](projection-margins.json) come from a separate all-pairs computation with exact fractions. All 165,325 pairs have positive separating margin. Some squares touch the box. The smallest pair margin among the five is about 1.33 × 10⁻⁷⁶ at 232. A rounded drawing or a floating-point tolerance would be inadequate for this test.
 
 The early recovery checker had two edge directions reversed. This release contains the correction and regression tests. The independent projection test and the upstream verifier both pass the same six certificates.
 
@@ -42,4 +42,4 @@ To repeat the upstream run, use a local [project checkout at e0bd829](https://gi
 python3 verification/project.py
 ```
 
-The exact verifier also accepts individual cases, for example `python3 verification/project.py 127 304`. This replay compares both clearances, the count, the number of pairs and the side against the receipt. The new [witnesses](../witnesses/) are unchanged lossless conversions of the six rational certificates. Upstream acceptance of a submission is a separate decision.
+The exact verifier also accepts individual cases, for example `python3 verification/project.py 127 306`. This replay compares both clearances, the count, the number of pairs and the side against the receipt. The new [witnesses](../witnesses/) are unchanged lossless conversions of the five rational certificates. Upstream acceptance of a submission is a separate decision.

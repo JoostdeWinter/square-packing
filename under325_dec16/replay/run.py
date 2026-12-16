@@ -11,9 +11,9 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent
-CASES = (127, 232, 271, 304, 306, 308)
+CASES = (127, 232, 271, 306, 308)
 CURVE = {127, 306}
-FLATTEN = {232, 271, 304}
+FLATTEN = {232, 271}
 RADS = "5 6 8 10 13 16 19 22 25 28 31 34 37 40 43 46 49 52 55 58 61 64 67 70"
 
 
@@ -57,7 +57,7 @@ def replay(n, work, dest):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("counts", metavar="N", type=int, nargs="*",
-                        help="one or more of 127 232 271 304 306 308, default all six")
+                        help="one or more of 127 232 271 306 308, default all five")
     parser.add_argument("--output", "--out", type=Path, metavar="NEW_DIR",
                         help="keep results and logs in a new directory")
     parser.add_argument("--reference-dir", type=Path, metavar="DIR",
