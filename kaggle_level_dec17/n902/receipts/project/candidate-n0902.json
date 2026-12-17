@@ -1,0 +1,18 @@
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field_certificate": {
+    "field": "Q",
+    "preconditions": "degree-one rational field"
+  },
+  "id": "W-double-stair-20261217-n0902",
+  "limitations": "Verifies witness feasibility and its upper bound, not global optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "254152398252070430426913439849667782650359366452522316994388466889971943622751/29164361858239593525381220453831019548241824644861296780936088920049480093757934570312500000000",
+  "minimum_containment_clearance": "0",
+  "n": 902,
+  "operation": "verify",
+  "pairs_tested": 406351,
+  "side": "305140787740619704216119/10000000000000000000000",
+  "verification_passed": true
+}

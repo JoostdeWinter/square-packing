@@ -1,0 +1,18 @@
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field_certificate": {
+    "field": "Q",
+    "preconditions": "degree-one rational field"
+  },
+  "id": "W-n1024-n0544",
+  "limitations": "Verifies witness feasibility and its upper bound, not global optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "51650470532235698350261517936244538480633025578138397924084021/238651756511582102238484342499427343052616404520435459488585000000000000000",
+  "minimum_containment_clearance": "1000000000000001/1000000000000000000000000000001000000000000000",
+  "n": 544,
+  "operation": "verify",
+  "pairs_tested": 147696,
+  "side": "118978523610253783/5000000000000000",
+  "verification_passed": true
+}

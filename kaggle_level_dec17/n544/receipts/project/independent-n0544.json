@@ -1,0 +1,13 @@
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field": "Q",
+  "limitations": "Verifies witness feasibility and its upper bound, not optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "108813247829482408279616208199488604628162634134035217567254353374443489650021/12431029029173751005931845475313378527571402899092444827243227176136451180405445098876953125000",
+  "minimum_containment_clearance": "0",
+  "n": 544,
+  "pairs_tested": 147696,
+  "side": "464729092681633845713/19531250000000000000",
+  "verification_passed": true
+}

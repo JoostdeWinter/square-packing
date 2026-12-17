@@ -1,0 +1,29 @@
+{
+  "author": "Sergio Fernández Rubio (GeiserX)",
+  "claim_only_note": null,
+  "delta_vs_evand": 1.1651088982489455e-09,
+  "derived_by_deletion_from": null,
+  "evand_credit": {
+    "catalog": "evand/square-packing@06d9a459",
+    "date": "2026-11-20",
+    "src": "Kaggle competition notebook",
+    "url": "https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings",
+    "who": "prvsiyan"
+  },
+  "evand_ref": 24.596043116632003,
+  "kind": "rational",
+  "n": 581,
+  "pairs_tested": 1328,
+  "route1_checker": "sqpack.witness+sqpack.verify(exact-spatial-mpq)",
+  "route1_ok": true,
+  "route2_checker": "devtools.check_rational_witness_independent(exact-spatial-mpq)",
+  "route2_ok": true,
+  "sha256": "e0c0f356623983619a20d9c63dcaefe99ce81d6a8a6a4b219b3c8ee33b05a015",
+  "side_exact": "122980215588985561/5000000000000000",
+  "side_float": 24.596043117797112,
+  "source_date": "2026-11-18",
+  "source_name": "GeiserX/squares-in-squares (data/submission-best.csv.gz, Kaggle ref 58514241)",
+  "source_tier": "geiserx_f64",
+  "source_url": "https://github.com/GeiserX/squares-in-squares/tree/71e8a1c9",
+  "witness_file": "n-0581.yaml"
+}

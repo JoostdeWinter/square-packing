@@ -1,0 +1,29 @@
+{
+  "author": "avazaku",
+  "claim_only_note": null,
+  "delta_vs_evand": 4.970246436641901e-12,
+  "derived_by_deletion_from": null,
+  "evand_credit": {
+    "catalog": "evand/square-packing@06d9a459",
+    "date": "2026-12-01",
+    "src": "Kaggle competition notebook",
+    "url": "https://www.kaggle.com/code/avazaku/squares-in-squares-contact-residual-search",
+    "who": "avazaku"
+  },
+  "evand_ref": 23.795704722045787,
+  "kind": "rational",
+  "n": 544,
+  "pairs_tested": 1411,
+  "route1_checker": "sqpack.witness+sqpack.verify(exact-spatial-mpq)",
+  "route1_ok": true,
+  "route2_checker": "devtools.check_rational_witness_independent(exact-spatial-mpq)",
+  "route2_ok": true,
+  "sha256": "b93ab862d17ef1a5dd53373f06921952340ef9f4b40aefc9f1a5cf105ea407d7",
+  "side_exact": "118978523610253783/5000000000000000",
+  "side_float": 23.795704722050758,
+  "source_date": "2026-12-01",
+  "source_name": "Kaggle competition notebook",
+  "source_tier": "evand_seed",
+  "source_url": "https://www.kaggle.com/code/avazaku/squares-in-squares-contact-residual-search",
+  "witness_file": "n-0544.yaml"
+}

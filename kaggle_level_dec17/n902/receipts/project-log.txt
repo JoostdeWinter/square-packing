@@ -1,0 +1,10 @@
+Thu Dec 17 00:22:24 UTC 2026 starting
+  n=902  contracted reference minus candidate  0.00257904463012
+  candidate  n-0902.yaml
+  independent  n-0902.yaml
+  reference  n-0902.yaml
+n=902  all OK  397.08 s
+  n=902  checking reference
+  n=902  checking contracted_reference
+n=902  routes OK  221.47 s
+Thu Dec 17 00:32:49 UTC 2026 complete

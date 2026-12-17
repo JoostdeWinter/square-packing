@@ -1,0 +1,29 @@
+{
+  "author": "malyshevdanil",
+  "claim_only_note": null,
+  "delta_vs_evand": -5.378311129788926e-10,
+  "derived_by_deletion_from": null,
+  "evand_credit": {
+    "catalog": "evand/square-packing@06d9a459",
+    "date": "2026-11-24",
+    "src": "Kaggle competition notebook",
+    "url": "https://www.kaggle.com/code/malyshevdanil/squares-in-squares-living-atlas-of-tight-packings",
+    "who": "malyshevdanil"
+  },
+  "evand_ref": 30.516657819235977,
+  "kind": "rational",
+  "n": 902,
+  "pairs_tested": 2181,
+  "route1_checker": "sqpack.witness+sqpack.verify(exact-spatial-mpq)",
+  "route1_ok": true,
+  "route2_checker": "devtools.check_rational_witness_independent(exact-spatial-mpq)",
+  "route2_ok": true,
+  "sha256": "094f99be23582901ce4e47007aba94d9cdace17508cd8e7b00923550618b34f6",
+  "side_exact": "76291644546745367/2500000000000000",
+  "side_float": 30.516657818698146,
+  "source_date": "2026-11-24",
+  "source_name": "Kaggle competition notebook",
+  "source_tier": "evand_seed",
+  "source_url": "https://www.kaggle.com/code/malyshevdanil/squares-in-squares-living-atlas-of-tight-packings",
+  "witness_file": "n-0902.yaml"
+}

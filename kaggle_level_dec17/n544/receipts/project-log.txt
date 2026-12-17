@@ -1,0 +1,10 @@
+Wed Dec 16 22:03:12 UTC 2026 starting
+  n=544  contracted reference minus candidate  0.00157517674617
+  candidate  n-0544.yaml
+  independent  n-0544.yaml
+  reference  n-0544.yaml
+n=544  all OK  165.17 s
+  n=544  checking reference
+  n=544  checking contracted_reference
+n=544  routes OK  194.44 s
+Wed Dec 16 22:09:28 UTC 2026 complete
