@@ -1,0 +1,25 @@
+{
+  "candidate_offers_checked": {
+    "ceiling_12": "30.598801627958",
+    "ceiling_16": "30.5988016279579714",
+    "ceiling_18": "30.598801627957971301",
+    "exact": "7470410553700676587/244140625000000000",
+    "register_form": "30.598801627957971300352"
+  },
+  "candidate_sha256": "5de6b9fcb3aaa3caec48e6e09c29ddce5d4ee449ccdd5342466e403bebe9821d",
+  "compact_sha256": "7f842a7752c6d73fc17beaee88c7723e48729b18b111c16a638adc6f66480179",
+  "identical_compact_and_corner_poses": true,
+  "n": 907,
+  "reference_alignment_test": {
+    "axis_aligned_squares": 429,
+    "exact_final_L_excluded_by_alignment": true,
+    "most_sharing_x": 25,
+    "most_sharing_y": 27,
+    "required_long_arm": 30
+  },
+  "reference_ceiling_12": "30.602479907183",
+  "reference_sha256": "58fecea4ff5ca54354bd9c9f8ce797111fe12b70e13a91bfcecd3ce696ee7614",
+  "revision": "95cef1654a567b5ace2ffef36370c3ec4dba0223",
+  "scope": "Local format and side checks only. No filing or project decision.",
+  "strictly_lower_12_place_ceiling": true
+}

@@ -1,0 +1,19 @@
+{
+  "n": "549",
+  "collection": "cosmorin/squares-in-squares-database",
+  "source_url": "https://www.kaggle.com/datasets/cosmorin/squares-in-squares-database/versions/11",
+  "member": "chimera_submission.csv",
+  "sha256": "06014b592caba6795270facf6aae70dc04357c65736dfa84179776989b57a79e",
+  "coordinate_block_sha256": "fe13facd6f80b0bab1227dfcceb34c025dae99872109a4c892b6d13c338d2a52",
+  "raw": "23.889561757693600316",
+  "adjusted": "23.889561757693330454",
+  "adjusted_minus_Kaggle": "0.00005452308624736688098475849516799281781807485249",
+  "file": "cosmorin_squares-in-squares-database--11.zip",
+  "idx": "1",
+  "nrows": "60",
+  "nblocks": "31",
+  "squaremath": "23.889564168800445",
+  "kaggle": "23.88950723460708308711901524150483200718218192514751",
+  "team": "Sunstone North Lab",
+  "gain_possible": "0.00005452308624736688098475849516799281781807485249"
+}

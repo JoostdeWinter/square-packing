@@ -75,7 +75,7 @@ The folder [method_n132_n157](method_n132_n157/) holds the code that produced th
 
 ## Lower bounds
 
-The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified packings of 544, 581 and 902 squares, each below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified packings of 544, 549, 581, 847, 902 and 907 squares, each below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [n373_dec16](n373_dec16/) holds an exactly certified packing of 373 unit squares at side 19.800019930719293, below the Squares Project value of 19.803695436 on 16 December 2026. Its two tilted blocks started from pablodiegoo's public CC0 dataset. The search and the certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 

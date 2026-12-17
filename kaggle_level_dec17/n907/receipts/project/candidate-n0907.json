@@ -1,0 +1,18 @@
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field_certificate": {
+    "field": "Q",
+    "preconditions": "degree-one rational field"
+  },
+  "id": "W-strip-extension-20261217-n0907",
+  "limitations": "Verifies witness feasibility and its upper bound, not global optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "1041239511720012431677940617167897747253/106936561563959369285599283370067437560791015625000000000",
+  "minimum_containment_clearance": "0",
+  "n": 907,
+  "operation": "verify",
+  "pairs_tested": 410871,
+  "side": "7470410553700676587/244140625000000000",
+  "verification_passed": true
+}

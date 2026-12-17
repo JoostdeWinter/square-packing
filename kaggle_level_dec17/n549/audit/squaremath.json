@@ -1,0 +1,29 @@
+{
+  "author": "prvsiyan",
+  "claim_only_note": null,
+  "delta_vs_evand": 9.297451697420911e-12,
+  "derived_by_deletion_from": null,
+  "evand_credit": {
+    "catalog": "evand/square-packing@06d9a459",
+    "date": "2026-11-20",
+    "src": "Kaggle competition notebook",
+    "url": "https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings",
+    "who": "prvsiyan"
+  },
+  "evand_ref": 23.889564168791146,
+  "kind": "rational",
+  "n": 549,
+  "pairs_tested": 1289,
+  "route1_checker": "sqpack.witness+sqpack.verify(exact-spatial-mpq)",
+  "route1_ok": true,
+  "route2_checker": "devtools.check_rational_witness_independent(exact-spatial-mpq)",
+  "route2_ok": true,
+  "sha256": "40c2b4e531d659cde518ff4845c3ff0d693147ccb045721d5c46a3d7bd24ef18",
+  "side_exact": "4777912833760089/200000000000000",
+  "side_float": 23.889564168800444,
+  "source_date": "2026-11-20",
+  "source_name": "Kaggle competition notebook",
+  "source_tier": "evand_seed",
+  "source_url": "https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings",
+  "witness_file": "n-0549.yaml"
+}

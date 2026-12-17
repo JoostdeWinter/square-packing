@@ -1,0 +1,28 @@
+[
+  {
+    "n": "534",
+    "L_ours": "23.596043116631794",
+    "L_public_nb": "23.596043116631794",
+    "L_union": "23.596043116631794",
+    "L_lb": "23.59604311663167",
+    "L_front": "23.59604311663167",
+    "credit": "JoeGun (jonathan1506) - Fault DP, FQ, Stretch",
+    "change": "",
+    "lb_team": "Nevska",
+    "origin": "jazivxt",
+    "improved_here": "0"
+  },
+  {
+    "n": "907",
+    "L_ours": "30.602479906531556",
+    "L_public_nb": "30.60247990653142",
+    "L_union": "30.602479906531556",
+    "L_lb": "30.598801627976318",
+    "L_front": "30.598801627976318",
+    "credit": "sigmaborov - Certified Contact Polish (merge + polish)",
+    "change": "",
+    "lb_team": "Sunstone North Lab",
+    "origin": "jazivxt",
+    "improved_here": "0"
+  }
+]
