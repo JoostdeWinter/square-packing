@@ -110,6 +110,7 @@ Above 324 squares:
 <a href="above324_from_n297/figures/n409.png"><img src="above324_from_n297/figures/n409.png" alt="Packing of 409 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n421.png"><img src="pinwheels_dec16/figures/n421.png" alt="Packing of 421 squares" width="120"></a>
 <a href="n497_n592/figures/n497.png"><img src="n497_n592/figures/n497.png" alt="Packing of 497 squares" width="120"></a>
+<a href="kaggle_level_dec17/n533/n533.png"><img src="kaggle_level_dec17/n533/n533.png" alt="Packing of 533 squares" width="120"></a>
 <a href="kaggle_level_dec17/n544/n544.png"><img src="kaggle_level_dec17/n544/n544.png" alt="Packing of 544 squares" width="120"></a>
 <a href="kaggle_level_dec17/n549/n549.png"><img src="kaggle_level_dec17/n549/n549.png" alt="Packing of 549 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n556.png"><img src="pinwheels_dec16/figures/n556.png" alt="Packing of 556 squares" width="120"></a>
@@ -118,6 +119,7 @@ Above 324 squares:
 <a href="n636/n636.png"><img src="n636/n636.png" alt="Packing of 636 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n707.png"><img src="pinwheels_dec16/figures/n707.png" alt="Packing of 707 squares" width="120"></a>
 <a href="n735_n912_n978/figures/n735.png"><img src="n735_n912_n978/figures/n735.png" alt="Packing of 735 squares" width="120"></a>
+<a href="kaggle_level_dec17/n789/n789.png"><img src="kaggle_level_dec17/n789/n789.png" alt="Packing of 789 squares" width="120"></a>
 <a href="kaggle_level_dec17/n847/n847.png"><img src="kaggle_level_dec17/n847/n847.png" alt="Packing of 847 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n876.png"><img src="pinwheels_dec16/figures/n876.png" alt="Packing of 876 squares" width="120"></a>
 <a href="kaggle_level_dec17/n902/n902.png"><img src="kaggle_level_dec17/n902/n902.png" alt="Packing of 902 squares" width="120"></a>
@@ -130,7 +132,7 @@ Above 324 squares:
 
 ## Lower bounds
 
-The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified packings of 544, 549, 581, 847, 902 and 907 squares, each below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified packings of 533, 544, 549, 581, 789, 847, 902 and 907 squares, each below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [n373_dec16](n373_dec16/) holds an exactly certified packing of 373 unit squares at side 19.800019930719293, below the Squares Project value of 19.803695436 on 16 December 2026. Its two tilted blocks started from pablodiegoo's public CC0 dataset. The search and the certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
