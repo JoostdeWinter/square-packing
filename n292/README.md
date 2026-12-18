@@ -1,5 +1,7 @@
 # n = 292
 
+![Packing of 292 squares](n292_record.png)
+
 292 unit squares in a square of side
 
     17.5900164428464147126481796 (rounded up at 25 places)
@@ -28,7 +30,7 @@ A public merged submission for the Kaggle competition (bestbryant/claude_code_sq
 
 - `n292_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n292_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, corners, rational).
-- `n292_record.png`: figure of the packing.
+- `n292_record.png`: figure of the packing. Tilted squares are orange.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `check_area.py`: second exact checker with separate code. It clips each close pair of squares and requires an intersection of area 0. Run `python3 -B check_area.py`.
 - `REGISTRATION.md`: the registration request for the Squares Project, in the form of its template.

@@ -1,5 +1,7 @@
 # An exact upper bound for 847 unit squares
 
+![Packing of 847 squares](n847.png)
+
 **s(847) ≤ 29.5917693484302277517312**. The rational side is **36122765317907992861/1220703125000000000**. This is a numerical tie with Max Gridnev’s earlier per-puzzle score. The certificate proves feasibility. Priority and optimality remain open.
 
 ![Reference and proposed coordinates](comparison.svg)

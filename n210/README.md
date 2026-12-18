@@ -1,5 +1,7 @@
 # s(210) ≤ 14.971210632446: smaller certified upper bound than T-370
 
+![Packing of 210 squares](n210.png)
+
 The packing of 210 unit squares fits in a square of side **14.971210632445025053223527**, rounding the exact rational side upward at 24 decimal places. The 12-place upper bound changes from 14.971210662216 to **14.971210632446**.
 
 | Comparison | Earlier side rounded upward at 24 places | Decrease in side |

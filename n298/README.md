@@ -1,5 +1,7 @@
 # n = 298
 
+![Packing of 298 squares](n298_record.png)
+
 298 unit squares in a square of side
 
     17.77688038930522116717186223829529150690686652613363...

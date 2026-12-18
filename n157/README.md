@@ -1,5 +1,7 @@
 # n = 157
 
+![Packing of 157 squares](n157_record.png)
+
 157 unit squares in a square of side
 
     12.99330261134322364133727935496577166311874424252458...
@@ -28,7 +30,7 @@ The Kaggle competition "Squares in Squares" has a per-puzzle leaderboard that li
 
 - `n157_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n157_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, center-basis, rational).
-- `n157_record.png`: figure. Tilted squares are yellow.
+- `n157_record.png`: figure of the packing. Tilted squares are orange.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `SHA256SUMS`: checksums of the files above.
 

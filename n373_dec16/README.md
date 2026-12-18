@@ -1,5 +1,7 @@
 # n = 373: a packing at side 19.800019930719293
 
+![Packing of 373 squares](n373.png)
+
 This folder holds an exactly certified packing of 373 unit squares in a square of side
 
 ```text

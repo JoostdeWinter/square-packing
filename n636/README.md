@@ -1,5 +1,7 @@
 # A 636-square packing below Göbel’s bound
 
+![Packing of 636 squares](n636.png)
+
 **15 December 2026** · Joost de Winter · Made with GPT-6.3 Astra
 
 **The certified side is 25.7274226034282102219264.** This reduces the SquareMath entry of 13 + 9√2 by approximately 0.00049945793. It is an upper bound. Cats and boxes 😼 have a smaller Kaggle score by approximately 0.00722.

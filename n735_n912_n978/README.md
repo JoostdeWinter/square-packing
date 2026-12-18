@@ -25,3 +25,11 @@ Run `python3 check.py` with Python 3.9 or later. It uses exact rational arithmet
 ## Credits
 
 The constructions and refinements were made with GPT-6.3 Astra. Please keep the credits to mizeroluckygall, jonathan1506, prvsiyan, goodpjw2008, areebbb and Evan Daniel for the starting layouts.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="figures/n735.png"><img src="figures/n735.png" alt="Packing of 735 squares" width="280"></a>
+<a href="figures/n912.png"><img src="figures/n912.png" alt="Packing of 912 squares" width="280"></a>
+<a href="figures/n978.png"><img src="figures/n978.png" alt="Packing of 978 squares" width="280"></a>

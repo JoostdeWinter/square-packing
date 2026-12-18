@@ -1,5 +1,7 @@
 # n = 270
 
+![Packing of 270 squares](n270_record.png)
+
 270 unit squares in a square of side exactly
 
     16927314216351701364094693919616632628260321141481608494025753/1000000000000000000000000000000000000000000000000000000000000
@@ -21,7 +23,7 @@ The certificate proves the upper bound s(270) <= side. It makes no statement on 
 
 - `n270_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n270_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, corners, rational).
-- `n270_record.png`: figure of the packing. The 78 tilted squares are orange.
+- `n270_record.png`: figure of the packing. Tilted squares are orange.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `check_area.py`: second exact checker with separate code. It clips each close pair of squares and requires an intersection of area 0. Run `python3 -B check_area.py`.
 - `REGISTRATION.md`: the registration request for the Squares Project, in the form of its template.

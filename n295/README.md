@@ -1,5 +1,7 @@
 # n = 295
 
+![Packing of 295 squares](n295_record.png)
+
 295 unit squares in a square of side
 
     17.6996934417152215000000000 (rounded up at 25 places)

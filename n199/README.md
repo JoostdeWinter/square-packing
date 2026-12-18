@@ -1,5 +1,7 @@
 # n = 199
 
+![Packing of 199 squares](n199_record.png)
+
 199 unit squares in a square of side
 
     14.61468985328358057514628890087947061618972730200175769881...
@@ -24,7 +26,8 @@ The certificate proves the upper bound s(199) <= side. The local optimality stat
 
 - `n199_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n199_witness.yaml`: the same packing in the Squares Project witness format (center-basis, rational).
-- `n199_record.png`: figure. The core is grey and yellow and the border is blue.
+- `n199_record.png`: figure of the packing. Tilted squares are orange.
+- `n199_structure.png`: the same packing with the 172-square core in grey and yellow and the 27 added squares in blue.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `SHA256SUMS`: checksums of the files above.
 

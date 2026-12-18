@@ -1,5 +1,7 @@
 # An exact upper bound for 549 unit squares
 
+![Packing of 549 squares](n549.png)
+
 **s(549) ≤ 23.889507234607017534209**. The rational side is **23889507234607017534209/1000000000000000000000**. This is a numerical tie with Sunstone North Lab’s earlier per-puzzle score. The certificate proves feasibility. Priority and optimality remain open.
 
 ![Reference and proposed coordinates](comparison.svg)

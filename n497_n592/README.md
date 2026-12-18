@@ -26,3 +26,10 @@ The files in witnesses/ hold the same data in the Squares Project Witness/v2 for
 ## Credits
 
 The refinements and the combination were made with GPT-6.3 Astra. Please keep the credits to areebbb, avazaku and prvsiyan for the starting layouts, and to Evan Daniel for the atlas.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="figures/n497.png"><img src="figures/n497.png" alt="Packing of 497 squares" width="280"></a>
+<a href="figures/n592.png"><img src="figures/n592.png" alt="Packing of 592 squares" width="280"></a>

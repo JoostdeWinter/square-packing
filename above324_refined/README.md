@@ -44,3 +44,30 @@ Each certificate carries a margin above the numerical optimum, which is the floa
 ## Method and AI assistance
 
 The descent test, local optimization, rational certificates and checking were produced with Claude (Anthropic) under the direction of Joost de Winter.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="n0597.png"><img src="n0597.png" alt="Packing of 597 squares" width="200"></a>
+<a href="n0632.png"><img src="n0632.png" alt="Packing of 632 squares" width="200"></a>
+<a href="n0637.png"><img src="n0637.png" alt="Packing of 637 squares" width="200"></a>
+<a href="n0655.png"><img src="n0655.png" alt="Packing of 655 squares" width="200"></a>
+<a href="n0684.png"><img src="n0684.png" alt="Packing of 684 squares" width="200"></a>
+<a href="n0685.png"><img src="n0685.png" alt="Packing of 685 squares" width="200"></a>
+<a href="n0744.png"><img src="n0744.png" alt="Packing of 744 squares" width="200"></a>
+<a href="n0750.png"><img src="n0750.png" alt="Packing of 750 squares" width="200"></a>
+<a href="n0754.png"><img src="n0754.png" alt="Packing of 754 squares" width="200"></a>
+<a href="n0756.png"><img src="n0756.png" alt="Packing of 756 squares" width="200"></a>
+<a href="n0805.png"><img src="n0805.png" alt="Packing of 805 squares" width="200"></a>
+<a href="n0814.png"><img src="n0814.png" alt="Packing of 814 squares" width="200"></a>
+<a href="n0864.png"><img src="n0864.png" alt="Packing of 864 squares" width="200"></a>
+<a href="n0865.png"><img src="n0865.png" alt="Packing of 865 squares" width="200"></a>
+<a href="n0869.png"><img src="n0869.png" alt="Packing of 869 squares" width="200"></a>
+<a href="n0918.png"><img src="n0918.png" alt="Packing of 918 squares" width="200"></a>
+<a href="n0921.png"><img src="n0921.png" alt="Packing of 921 squares" width="200"></a>
+<a href="n0924.png"><img src="n0924.png" alt="Packing of 924 squares" width="200"></a>
+<a href="n0935.png"><img src="n0935.png" alt="Packing of 935 squares" width="200"></a>
+<a href="n0970.png"><img src="n0970.png" alt="Packing of 970 squares" width="200"></a>
+<a href="n0989.png"><img src="n0989.png" alt="Packing of 989 squares" width="200"></a>
+<a href="n0991.png"><img src="n0991.png" alt="Packing of 991 squares" width="200"></a>

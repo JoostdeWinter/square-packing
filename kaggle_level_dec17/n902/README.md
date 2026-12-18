@@ -1,5 +1,7 @@
 # A packing of 902 unit squares
 
+![Packing of 902 squares](n902.png)
+
 **s(902) ≤ 30.5140787740619704216119.**
 
 A shorter valid ceiling is **30.514078774062**. The earlier Kaggle score belongs to **mambo**. The difference of 9.36 × 10⁻¹³ is a numerical tie in practice. The contribution is a construction that gives a smaller side than the public coordinates in the survey.

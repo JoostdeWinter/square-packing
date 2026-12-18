@@ -1,5 +1,7 @@
 # n = 132
 
+![Packing of 132 squares](n132_record.png)
+
 132 unit squares in a square of side
 
     11.97604838360340752372871695271367782454646197183552...
@@ -28,7 +30,7 @@ The Kaggle competition "Squares in Squares" has a per-puzzle leaderboard that li
 
 - `n132_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n132_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, center-basis, rational).
-- `n132_record.png`: figure. Tilted squares are yellow.
+- `n132_record.png`: figure of the packing. Tilted squares are orange.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `SHA256SUMS`: checksums of the files above.
 

@@ -31,9 +31,29 @@ The certificates prove the upper bounds. The local optimality statements rest on
 ## Files
 
 - `nNNNN.cert`: exact rational certificate. First data line: n and the side. Then one line per square: centre x, centre y, and t = tan(theta/2) for the rotation angle theta.
-- `nNNNN.png`: figures for n = 413, 494, 543, 547, 753 and 810. Tilted squares are yellow.
+- `nNNNN.png`: a figure for each count. Tilted squares are orange.
 - `verify_cert.py`: exact checker (containment and pairwise disjoint interiors, rational arithmetic). Run `python3 -B verify_cert.py` (Python 3.10 or later, standard library only).
 
 ## Method and AI assistance
 
 The sub-window search, local optimization, high-precision solution, rational certificates, checking and figures were produced with Claude (Anthropic) under the direction of Joost de Winter.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="n0413.png"><img src="n0413.png" alt="Packing of 413 squares" width="200"></a>
+<a href="n0494.png"><img src="n0494.png" alt="Packing of 494 squares" width="200"></a>
+<a href="n0539.png"><img src="n0539.png" alt="Packing of 539 squares" width="200"></a>
+<a href="n0543.png"><img src="n0543.png" alt="Packing of 543 squares" width="200"></a>
+<a href="n0547.png"><img src="n0547.png" alt="Packing of 547 squares" width="200"></a>
+<a href="n0590.png"><img src="n0590.png" alt="Packing of 590 squares" width="200"></a>
+<a href="n0738.png"><img src="n0738.png" alt="Packing of 738 squares" width="200"></a>
+<a href="n0739.png"><img src="n0739.png" alt="Packing of 739 squares" width="200"></a>
+<a href="n0753.png"><img src="n0753.png" alt="Packing of 753 squares" width="200"></a>
+<a href="n0794.png"><img src="n0794.png" alt="Packing of 794 squares" width="200"></a>
+<a href="n0809.png"><img src="n0809.png" alt="Packing of 809 squares" width="200"></a>
+<a href="n0810.png"><img src="n0810.png" alt="Packing of 810 squares" width="200"></a>
+<a href="n0851.png"><img src="n0851.png" alt="Packing of 851 squares" width="200"></a>
+<a href="n0867.png"><img src="n0867.png" alt="Packing of 867 squares" width="200"></a>
+<a href="n0910.png"><img src="n0910.png" alt="Packing of 910 squares" width="200"></a>

@@ -41,3 +41,10 @@ The value recorded for 332 before this packing was T-174 plus the same 35 square
 **Lineage and credit.** The packing of 297 squares in this repository, which builds on T-174. The added squares at 332 are those of the row it supersedes. The corner arrangement at 409 is my own.
 
 **AI assistance.** The construction and the checks were produced with Claude Fable 5.2 (Anthropic) under my direction.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="figures/n332.png"><img src="figures/n332.png" alt="Packing of 332 squares" width="280"></a>
+<a href="figures/n409.png"><img src="figures/n409.png" alt="Packing of 409 squares" width="280"></a>

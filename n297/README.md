@@ -1,5 +1,7 @@
 # n = 297
 
+![Packing of 297 squares](n297_record.png)
+
 297 unit squares in a square of side
 
     17.73945555828895172457454811760973557490907042860652...
@@ -32,7 +34,8 @@ The per-puzzle leaderboard of the Kaggle competition "Squares in Squares" listed
 - `n297_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n297_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, center-basis, rational).
 - `n297_solution_250_digits.txt`: the solution of the contact equations. The first line is the side. Each further line gives x, y and the angle in radians of one square.
-- `n297_record.png`: figure of the packing.
+- `n297_record.png`: figure of the packing. Tilted squares are orange.
+- `n297_structure.png`: the same packing with the two groups of leaning columns in colour.
 - `n297_before_after.png`: figure of the Squares Project record and the new packing.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `check_area.py`: second exact checker with separate code. It clips each close pair of squares and requires an intersection of area 0. Run `python3 -B check_area.py`.

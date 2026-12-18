@@ -1,5 +1,7 @@
 # A packing of 544 unit squares
 
+![Packing of 544 squares](n544.png)
+
 The rational coordinates in this archive prove
 
 **s(544) ≤ 23.7941295452996529005056.**

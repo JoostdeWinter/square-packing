@@ -1,5 +1,7 @@
 # n = 264
 
+![Packing of 264 squares](n264_record.png)
+
 264 unit squares in a square of side
 
     16.77028852771517313623914155889176924025173211369384...

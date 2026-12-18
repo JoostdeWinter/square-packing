@@ -34,3 +34,16 @@ Both use exact integer arithmetic. The first checks the walls and separates ever
 ## Credits
 
 The search, constructions and certificates were made with GPT-6.3 Astra. The pinwheel idea follows Evan Daniel's packings.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="figures/n343.png"><img src="figures/n343.png" alt="Packing of 343 squares" width="280"></a>
+<a href="figures/n421.png"><img src="figures/n421.png" alt="Packing of 421 squares" width="280"></a>
+<a href="figures/n556.png"><img src="figures/n556.png" alt="Packing of 556 squares" width="280"></a>
+<a href="figures/n707.png"><img src="figures/n707.png" alt="Packing of 707 squares" width="280"></a>
+<a href="figures/n876.png"><img src="figures/n876.png" alt="Packing of 876 squares" width="280"></a>
+<a href="figures/n937.png"><img src="figures/n937.png" alt="Packing of 937 squares" width="280"></a>
+<a href="figures/n999.png"><img src="figures/n999.png" alt="Packing of 999 squares" width="280"></a>
+<a href="figures/n1000.png"><img src="figures/n1000.png" alt="Packing of 1000 squares" width="280"></a>

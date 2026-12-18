@@ -16,3 +16,14 @@ Start with each subfolder's README. Run `python3 verify.py` inside a subfolder f
 Sources: 549 starts from cosmorin's Squares in Squares database v11 (the Union register credits JoeGun (jonathan1506) and venkateshwar jambula for that layout). 847 and 907 use two copies of the 19-square end pattern from the 534-square packing in Evgen Dvorkin's Packing Atlas v55. 544 combines public packings from goodpjw2008's Union Register v179 and jinusun's Bank Merge + Hopper v77. 581 is a new diagonal-strip construction that uses a 19-square end pattern from Evgen Dvorkin's Packing Atlas v55 and no 581-square coordinates. 902 starts from the public layout in Alex Chilton's starter kit v193. Each subfolder's SOURCES.md and notices/ give the full credits and licences.
 
 The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. No optimality or priority claim is made.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="n544/n544.png"><img src="n544/n544.png" alt="Packing of 544 squares" width="280"></a>
+<a href="n549/n549.png"><img src="n549/n549.png" alt="Packing of 549 squares" width="280"></a>
+<a href="n581/n581.png"><img src="n581/n581.png" alt="Packing of 581 squares" width="280"></a>
+<a href="n847/n847.png"><img src="n847/n847.png" alt="Packing of 847 squares" width="280"></a>
+<a href="n902/n902.png"><img src="n902/n902.png" alt="Packing of 902 squares" width="280"></a>
+<a href="n907/n907.png"><img src="n907/n907.png" alt="Packing of 907 squares" width="280"></a>

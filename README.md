@@ -74,6 +74,60 @@ The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
 
+## Gallery
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it. The folders [above324](above324/) and [above324_refined](above324_refined/) show their 37 further packings.
+
+Below 325 squares:
+
+<a href="n90/n90_record.png"><img src="n90/n90_record.png" alt="Packing of 90 squares" width="120"></a>
+<a href="n127/n127_record.png"><img src="n127/n127_record.png" alt="Packing of 127 squares" width="120"></a>
+<a href="n132/n132_record.png"><img src="n132/n132_record.png" alt="Packing of 132 squares" width="120"></a>
+<a href="n157/n157_record.png"><img src="n157/n157_record.png" alt="Packing of 157 squares" width="120"></a>
+<a href="n172/n172_record.png"><img src="n172/n172_record.png" alt="Packing of 172 squares" width="120"></a>
+<a href="n199/n199_record.png"><img src="n199/n199_record.png" alt="Packing of 199 squares" width="120"></a>
+<a href="n210/n210.png"><img src="n210/n210.png" alt="Packing of 210 squares" width="120"></a>
+<a href="n211/n211.png"><img src="n211/n211.png" alt="Packing of 211 squares" width="120"></a>
+<a href="n227/n227_record.png"><img src="n227/n227_record.png" alt="Packing of 227 squares" width="120"></a>
+<a href="n229/n229_record.png"><img src="n229/n229_record.png" alt="Packing of 229 squares" width="120"></a>
+<a href="n260/n260_record.png"><img src="n260/n260_record.png" alt="Packing of 260 squares" width="120"></a>
+<a href="n262/n262_record.png"><img src="n262/n262_record.png" alt="Packing of 262 squares" width="120"></a>
+<a href="n264/n264_record.png"><img src="n264/n264_record.png" alt="Packing of 264 squares" width="120"></a>
+<a href="n268/n268_record.png"><img src="n268/n268_record.png" alt="Packing of 268 squares" width="120"></a>
+<a href="n270/n270_record.png"><img src="n270/n270_record.png" alt="Packing of 270 squares" width="120"></a>
+<a href="n292/n292_record.png"><img src="n292/n292_record.png" alt="Packing of 292 squares" width="120"></a>
+<a href="n295/n295_record.png"><img src="n295/n295_record.png" alt="Packing of 295 squares" width="120"></a>
+<a href="n297/n297_record.png"><img src="n297/n297_record.png" alt="Packing of 297 squares" width="120"></a>
+<a href="n298/n298_record.png"><img src="n298/n298_record.png" alt="Packing of 298 squares" width="120"></a>
+<a href="n299/n299_record.png"><img src="n299/n299_record.png" alt="Packing of 299 squares" width="120"></a>
+<a href="n305/n305_record.png"><img src="n305/n305_record.png" alt="Packing of 305 squares" width="120"></a>
+
+Above 324 squares:
+
+<a href="above324_from_n297/figures/n332.png"><img src="above324_from_n297/figures/n332.png" alt="Packing of 332 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n343.png"><img src="pinwheels_dec16/figures/n343.png" alt="Packing of 343 squares" width="120"></a>
+<a href="n373_dec16/n373.png"><img src="n373_dec16/n373.png" alt="Packing of 373 squares" width="120"></a>
+<a href="above324_from_n297/figures/n409.png"><img src="above324_from_n297/figures/n409.png" alt="Packing of 409 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n421.png"><img src="pinwheels_dec16/figures/n421.png" alt="Packing of 421 squares" width="120"></a>
+<a href="n497_n592/figures/n497.png"><img src="n497_n592/figures/n497.png" alt="Packing of 497 squares" width="120"></a>
+<a href="kaggle_level_dec17/n544/n544.png"><img src="kaggle_level_dec17/n544/n544.png" alt="Packing of 544 squares" width="120"></a>
+<a href="kaggle_level_dec17/n549/n549.png"><img src="kaggle_level_dec17/n549/n549.png" alt="Packing of 549 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n556.png"><img src="pinwheels_dec16/figures/n556.png" alt="Packing of 556 squares" width="120"></a>
+<a href="kaggle_level_dec17/n581/n581.png"><img src="kaggle_level_dec17/n581/n581.png" alt="Packing of 581 squares" width="120"></a>
+<a href="n497_n592/figures/n592.png"><img src="n497_n592/figures/n592.png" alt="Packing of 592 squares" width="120"></a>
+<a href="n636/n636.png"><img src="n636/n636.png" alt="Packing of 636 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n707.png"><img src="pinwheels_dec16/figures/n707.png" alt="Packing of 707 squares" width="120"></a>
+<a href="n735_n912_n978/figures/n735.png"><img src="n735_n912_n978/figures/n735.png" alt="Packing of 735 squares" width="120"></a>
+<a href="kaggle_level_dec17/n847/n847.png"><img src="kaggle_level_dec17/n847/n847.png" alt="Packing of 847 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n876.png"><img src="pinwheels_dec16/figures/n876.png" alt="Packing of 876 squares" width="120"></a>
+<a href="kaggle_level_dec17/n902/n902.png"><img src="kaggle_level_dec17/n902/n902.png" alt="Packing of 902 squares" width="120"></a>
+<a href="kaggle_level_dec17/n907/n907.png"><img src="kaggle_level_dec17/n907/n907.png" alt="Packing of 907 squares" width="120"></a>
+<a href="n735_n912_n978/figures/n912.png"><img src="n735_n912_n978/figures/n912.png" alt="Packing of 912 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n937.png"><img src="pinwheels_dec16/figures/n937.png" alt="Packing of 937 squares" width="120"></a>
+<a href="n735_n912_n978/figures/n978.png"><img src="n735_n912_n978/figures/n978.png" alt="Packing of 978 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n999.png"><img src="pinwheels_dec16/figures/n999.png" alt="Packing of 999 squares" width="120"></a>
+<a href="pinwheels_dec16/figures/n1000.png"><img src="pinwheels_dec16/figures/n1000.png" alt="Packing of 1000 squares" width="120"></a>
+
 ## Lower bounds
 
 The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified packings of 544, 549, 581, 847, 902 and 907 squares, each below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.

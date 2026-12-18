@@ -1,5 +1,7 @@
 # n = 90
 
+![Packing of 90 squares](n90_record.png)
+
 90 unit squares in a square of side
 
     9.9940387666098521323
@@ -24,7 +26,7 @@ A public merged submission for the Kaggle competition "Squares in Squares" (best
 
 - `n90_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n90_witness.yaml`: the same packing as a Squares Project witness file (Witness/v2, corners, rational).
-- `n90_record.png`: figure of the packing.
+- `n90_record.png`: figure of the packing. Tilted squares are orange.
 - `n90_before_after.png`: figure of T-303 and the new packing.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `check_area.py`: second exact checker with separate code. It clips each close pair of squares and requires an intersection of area 0. Run `python3 -B check_area.py`.

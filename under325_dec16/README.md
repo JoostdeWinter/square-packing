@@ -39,3 +39,13 @@ The references are [the Squares Project witnesses](https://github.com/jlevy/squa
 Against [inversion’s 15 December per-puzzle snapshot](https://www.kaggle.com/code/inversion/squares-in-squares-per-puzzle-leaderboard?scriptVersionId=383219173), the full-decimal 127 result is shorter by about 3.02 × 10⁻¹⁴. The 232 result agrees to all 50 displayed decimal places. At 308 the difference of about 1.70 × 10⁻³⁹ in our favor is too small to distinguish the constructions in practice. The snapshot still has shorter sides at 271 and 306. No submission was made to either site.
 
 [Source credits and terms](credits/SOURCES.md) accompany the answers. Keep the earlier constructors’ names and source notices with any reused material.
+
+## Figures
+
+Tilted squares are orange and upright squares are blue. Click a figure to enlarge it.
+
+<a href="figures/n127.png"><img src="figures/n127.png" alt="Packing of 127 squares" width="280"></a>
+<a href="figures/n232.png"><img src="figures/n232.png" alt="Packing of 232 squares" width="280"></a>
+<a href="figures/n271.png"><img src="figures/n271.png" alt="Packing of 271 squares" width="280"></a>
+<a href="figures/n306.png"><img src="figures/n306.png" alt="Packing of 306 squares" width="280"></a>
+<a href="figures/n308.png"><img src="figures/n308.png" alt="Packing of 308 squares" width="280"></a>

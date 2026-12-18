@@ -1,5 +1,7 @@
 # n = 172
 
+![Packing of 172 squares](n172_record.png)
+
 172 unit squares in a square of side
 
     13.61468985328358057514628890087947061618972730200175769881498026931092424681356737007190165664341823032345866914...
@@ -27,7 +29,7 @@ The same packing with a border of 27 axis-aligned squares gives the packing in [
 - `n172_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
 - `n172_optimum_300_digits.txt`: side, centres and edge directions at the local optimum, truncated to 300 decimals. Squares that can move without changing the side keep the position they have in the certificate.
 - `n172_witness.yaml`: the same packing in the Squares Project witness format (center-basis, rational).
-- `n172_record.png`: figure. Tilted squares are yellow.
+- `n172_record.png`: figure of the packing. Tilted squares are orange.
 - `verify_exact.py`: exact checker. Run `python3 -B verify_exact.py` (Python 3.10 or later, standard library only).
 - `SHA256SUMS`: checksums of the files above.
 

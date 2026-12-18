@@ -1,5 +1,7 @@
 # An exact upper bound for 907 unit squares
 
+![Packing of 907 squares](n907.png)
+
 **s(907) ≤ 30.598801627957971300352**. The rational side is **7470410553700676587/244140625000000000**. This is a numerical tie with mambo’s earlier per-puzzle score. The certificate proves feasibility. Priority and optimality remain open.
 
 ![Reference and proposed coordinates](comparison.svg)

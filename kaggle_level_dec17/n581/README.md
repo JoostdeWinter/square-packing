@@ -1,5 +1,7 @@
 # An explicit packing of 581 unit squares
 
+![Packing of 581 squares](n581.png)
+
 The enclosed rational coordinates prove the upper bound
 
 **s(581) ≤ 24.5937748817863849602048 = 240173582829945165627 / 9765625000000000000.**
