@@ -1,0 +1,26 @@
+[
+  {
+    "roots": 68607,
+    "nodes": 3824014,
+    "depth": 30,
+    "margin": 283481,
+    "n": 189,
+    "kind": "charges",
+    "sanitize": false,
+    "cpu": 49.93,
+    "jobs": 2,
+    "digest": "8d62c4f97624fc567f04cd97d657d7484bf4d760f21e3a21cc3171f18397ee0a"
+  },
+  {
+    "roots": 68607,
+    "nodes": 3824014,
+    "depth": 30,
+    "margin": 283481,
+    "n": 189,
+    "kind": "charges",
+    "sanitize": true,
+    "cpu": 107.28,
+    "jobs": 2,
+    "digest": "8d62c4f97624fc567f04cd97d657d7484bf4d760f21e3a21cc3171f18397ee0a"
+  }
+]

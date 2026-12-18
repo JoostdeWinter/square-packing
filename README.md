@@ -1,6 +1,6 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5 and s(94) = 10, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5 and s(94) = 10, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 ## Candidate proof of s(20) = 5
 
@@ -80,6 +80,8 @@ The folder [kaggle_level_dec17](kaggle_level_dec17/) holds exactly certified pac
 The folder [n373_dec16](n373_dec16/) holds an exactly certified packing of 373 unit squares at side 19.800019930719293, below the Squares Project value of 19.803695436 on 16 December 2026. Its two tilted blocks started from pablodiegoo's public CC0 dataset. The search and the certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [lower_bounds_dec16](lower_bounds_dec16/) holds a computer-assisted proof that s(k² − 6) = k for every integer 10 ≤ k ≤ 31, which gives 21 new exact values, and raised lower bounds for all 817 counts up to 1000 whose value was open on the Squares Project on 15 December 2026. Start with its `README.md`. On Windows, `Verify-Windows.cmd` runs the full check (about 14 minutes). The full check passed natively on Windows on 16 December 2026. The proofs and software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The folder [s94_proof](s94_proof/) gives the case n = 94 in a short, self-contained form.
+
+The folder [lower_bounds_dec18](lower_bounds_dec18/) holds a computer-assisted proof that s(k² − 7) = k for k = 15, 16, 17 and 18, which gives the exact values s(218) = 15, s(249) = 16, s(282) = 17 and s(317) = 18, and raised lower bounds for 205 further counts below 325. Start with [Seven-Deletions.pdf](lower_bounds_dec18/Seven-Deletions.pdf). The full check passed natively on Windows on 18 December 2026 (about 18 minutes with eight workers), and a second checker confirmed the four exact values. The proofs and software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [lower_bounds_2026_11_19](lower_bounds_2026_11_19/) holds lower bounds for 48 counts between 50 and 218, after Hiroaki Hosono's measures. `CLAIM.md` lists the claimed bounds.
 
