@@ -1,0 +1,13 @@
+n,part,stride,matched_output,v1_cpu_s,v2_cpu_s
+137,0,64,PASS 137 part 0 of 64 threshold 997806050 cost 136699428804 margin 46 roots 552 nodes 38886 depth 23 failures 0,0.298799,0.204829
+137,1,64,PASS 137 part 1 of 64 threshold 997806050 cost 136699428804 margin 46 roots 552 nodes 156039 depth 27 failures 0,0.697574,0.672929
+189,0,64,PASS 189 part 0 of 64 threshold 997880658 cost 188599444308 margin 54 roots 1072 nodes 219835 depth 29 failures 0,1.30347,0.87791
+189,1,64,PASS 189 part 1 of 64 threshold 997880658 cost 188599444308 margin 54 roots 1072 nodes 120289 depth 29 failures 0,0.946491,0.710156
+354,0,64,PASS 354 part 0 of 64 threshold 999618643 cost 353864999500 margin 122 roots 886 nodes 87664 depth 21 failures 0,0.512307,0.429794
+354,1,64,PASS 354 part 1 of 64 threshold 999618643 cost 353864999500 margin 122 roots 886 nodes 87325 depth 22 failures 0,0.528045,0.364288
+433,0,64,PASS 433 part 0 of 64 threshold 999885112 cost 432950253228 margin 268 roots 1324 nodes 212435 depth 25 failures 0,1.37572,0.982247
+433,1,64,PASS 433 part 1 of 64 threshold 999885112 cost 432950253228 margin 268 roots 1324 nodes 511198 depth 26 failures 0,2.20297,1.9052
+833,0,64,PASS 833 part 0 of 64 threshold 999887292 cost 832906113692 margin 544 roots 2332 nodes 243288 depth 24 failures 0,1.8431,1.26592
+833,1,64,PASS 833 part 1 of 64 threshold 999887292 cost 832906113692 margin 544 roots 2332 nodes 267736 depth 26 failures 0,2.04623,1.46849
+1082,0,64,PASS 1082 part 0 of 64 threshold 997757407 cost 1079573513936 margin 438 roots 4032 nodes 639210 depth 32 failures 0,4.9241,3.75013
+1082,1,64,PASS 1082 part 1 of 64 threshold 997757407 cost 1079573513936 margin 438 roots 4032 nodes 344796 depth 26 failures 0,4.25153,2.52199

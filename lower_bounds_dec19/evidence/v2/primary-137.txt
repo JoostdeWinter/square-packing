@@ -1,0 +1,8 @@
+PASS 137 part 0 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 469529 depth 29 failures 0 CPU 2.18036
+PASS 137 part 1 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 533853 depth 27 failures 0 CPU 2.41686
+PASS 137 part 2 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 508082 depth 28 failures 0 CPU 2.45332
+PASS 137 part 3 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 465423 depth 29 failures 0 CPU 2.23915
+PASS 137 part 4 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 485986 depth 28 failures 0 CPU 2.29292
+PASS 137 part 5 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 605697 depth 28 failures 0 CPU 2.59859
+PASS 137 part 6 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 507847 depth 28 failures 0 CPU 2.40573
+PASS 137 part 7 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4410 nodes 527909 depth 32 failures 0 CPU 2.36109

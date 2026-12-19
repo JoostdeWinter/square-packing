@@ -1,0 +1,31 @@
+# Checker changes and timing
+
+The original line checker is in Turbo-packing-extended.zip, under seven/proofs/src/line.cpp. It is byte-identical to shortened/src/line.cpp and repair33/direct/src/line.cpp. The repeating-grid original is repeating/check.cpp. Both carry the MIT license reproduced here. The line.cpp and repeat.cpp files in this folder are optimized derivatives. Use --original for the unmodified C++ files. The selector and area checkers use the source in the original ZIPs. The second equality checker in replay.cpp is adapted from seven/proofs/src/replay.cpp, derived from Hakan Karakuş’s work. Its Apache 2.0 license is included. Additional notices are in the original seven/proofs/credits folder.
+
+## Why the arithmetic is preserved
+
+1. The tilt denominator is the constant 2²⁴. Arithmetic right shift gives floor division by this power of two on the target compilers. A compile-time assertion checks the shift of −1. Two common endpoint losses are precomputed from their original integer formulas.
+2. When z is nonnegative, the second endpoint expression has the form c + floor(z f / G). Its minimum with the integer A equals A whenever z f ≥ (A − c)G. The comparison uses a signed 128-bit product. If the comparison fails, the code performs the division. For z < 0 and t > 0, floor(z D / t) equals −1 − floor((−z D − 1) / t).
+3. Each row has an ordered index of overlapping segments. The short list is used only if the possible interval fits within its window. All segments are on the nonnegative board. If the lower endpoint lies below zero, the window begins at zero. Segments that only touch the boundary have zero positive overlap. When the upper end is out of the window, the checker uses the full original row.
+4. For eight nonnegative overlaps with both factors fitting in 32 bits, each product fits in an unsigned 64-bit integer. The sum retains every carry and is restored to the signed 128-bit accumulator before the minimum is evaluated. Oversized terms use the original 128-bit products. Mixed-sign terms use the guarded path described below. The AVX-512 path and the scalar path use the same test.
+5. The minimum over eight vertices can only decrease as more vertices are examined. When the candidate has already failed to beat the incumbent, its remaining vertices cannot change the choice. Threshold comparisons use the exact integer product before division.
+
+The optimized program still visits all starting regions. Each raw PASS record identifies the count, partition, budget, margin, starting regions, visits, deepest level and failures. The audit reconciles these with the original logs. Matching counts are a useful regression check. The mathematical argument and its hypotheses remain in the original packages.
+
+## Version 2
+
+**Main checker.** A cache entry contains both tilt endpoints, the signed distance from the grid line, the slope and the four resulting reaches. Those inputs fix every argument used in the reach formulas on the current board. The full key is checked on every hit. A collision causes recomputation. Each process runs one board. The two center projections are computed once per direction and box.
+
+**Signed contributions.** For the narrow path, both factors must fit signed 32 bits. The running totals start nonnegative and below 2⁶². A new term has magnitude at most 2⁶², so each trial addition fits signed 64 bits. Only a strictly improved minimum is accepted, so all lanes stay nonnegative. Before another round, if any lane reaches 2⁶² the checker returns to signed 128-bit arithmetic. A factor outside the stated range also triggers the wider path. Candidate order, ties and the original swap-with-last removal are preserved.
+
+**Second implementation.** This program retains its own rail formulas, bisection, subset choice and subdivision. The program accepts a runtime board side and square count, checks their relation, and compiles once per grid resolution. The 15 equalities use only resolutions 10 and 12. The level table checks the tilt and the endpoint cache checks both tilts, displacement and slope. Only intervals touching the possible range can matter. The local index retains their original order and falls back to the full row when necessary.
+
+A segment is retained by the second method exactly when the sum of its eight signed widths is positive. For signed 32-bit widths the sum fits signed 64 bits. The vector path uses signed 32-bit factors and keeps a low word, its carry, and the sign extension of each product. Reassembly uses high × 2⁶⁴ + unsigned low. Larger operands use the original signed 128-bit products. The scalar implementation is also available.
+
+**Accounting.** Both grid reflections are checked first. Cell costs are rounded before multiplying by symmetry counts. An unpaired central row or cell is counted once. Area calculations lift the coordinates and masses to separate common integer denominators and preserve the original rounding directions. The --compare option runs the archived calculation too. All 36 grid results agreed and both area input strings were byte-identical.
+
+## Validation records
+
+The matched primary runs used offsets 0 and 1 of 64 for 137, 189, 354, 433, 833 and 1082. The secondary pairs used the same offsets at 354, 834 and 1082. Both versions used -O3 -UNDEBUG -std=c++17 -march=native on Linux. For primary checks the time comes from each checker's process clock. Secondary CPU time combines user and system time of the child process. The output before timing matched within each pair. The large first part at 1082 accounts for a large fraction of sampled second-check work. See evidence/v2/primary.csv and second.csv. The older evidence/benchmark.csv compares the archived and version 1 sources.
+
+The 51 additional samples in samples.csv use offset 2 of 64. These are partial checks only. Four AVX2-only samples matched the AVX-512 output exactly before timing. GCC undefined-behavior checks passed on small portable samples of both checker families. The two programs in tests compare the accumulation logic with scalar signed 128-bit calculations on 20,000 synthetic cases each, including operands near and beyond 32-bit limits. Build commands appear in their first lines. These are regression tests. The mathematical arguments remain in the original archives.

@@ -1,0 +1,461 @@
+SQUAREMATH    /    40 LOWER BOUNDS    /    19 DECEMBER 2026
+Verification record for Discoveries-2026-12-18-to-19.zip
+
+STATUS
+All 40 selected bounds have at least one full geometric check on record.
+There are 15 equalities, 23 non-strict lower bounds and 2 strict lower bounds.
+
+21 fresh primary replays here                               PASS 21/21
+  12 repeating grids and 9 shortened boards
+  1,794,345 starting regions, 255,054,775 boxes visited, 0 failures
+  168 of 168 partitions finished in 11 min 37.8 s elapsed time
+  Every root count, visit count and maximum depth matched the original.
+  Partition output includes costs, thresholds and positive margins.
+
+ 4 earlier full replays in the discovery archive             PASS 4/4
+  30 and 58 include full selector weights, primary plus second checker.
+  38 and 43 cover all 84 angular roots each with strict inequalities.
+
+15 equalities in the original Turbo records                  PASS 15/15
+  Both geometric implementations have saved passes for sides 19 through 33.
+  A separate Linux primary run was reported in the supplied conversation.
+  The equality rows below use the original logs. This run did not repeat
+  those 15 whole searches or independently rebuild their weights.
+
+Use the strongest certificate for each n. Five weaker shortened-board
+certificates were omitted at 58, 162, 353, 392 and 433. The 17 second checks
+are additional evidence. They are optional for a one-check-per-count review.
+No conclusion about the Windows crash follows from these Linux results.
+
+SELECTED ENDPOINTS
+New = geometric replay in this run. Earlier = discovery archive replay.
+Turbo = saved equality record. For 38 and 43, roots are angular regions.
+
+    n    bound                      source      roots      visits   depth
+   30    >= 21011063/3564000        Earlier    12,943     3228808      40
+   38    > 6.580066127955           Earlier        84           -       -
+   43    > 6.943630445770           Earlier        84           -       -
+   58    >= 7.98035                 Earlier    11,767     7829366      51
+  137    >= 2993/250                New        35,287     4104326      32
+  162    >= 25961/2000              New        42,588     9993802      30
+  189    >= 13993/1000              New        68,607     9415882      38
+  217    >= 374/25                  New        77,175     6565430      38
+  248    >= 31929/2000              New        65,863     5576683      28
+  281    >= 1697/100                New        54,208    15174514      41
+  316    >= 8987/500                New        60,543    19484436      32
+  352    >= 4733/250                New        68,607     4621495      31
+  353    >= 18971/1000              New        68,607    17384383      37
+  354    = 19                       Turbo      56,700     5672885      29
+  391    >= 2492/125                New        75,712     5107293      30
+  392    >= 799/40                  New        75,712    21481414      37
+  393    = 20                       Turbo      63,175     6090725      31
+  432    >= 20939/1000              New        84,700     7170470      28
+  433    >= 10487/500               New        84,700    23002599      50
+  434    = 21                       Turbo      70,000     7023132      30
+  476    >= 21957/1000              New        86,247     8185757      31
+  477    = 22                       Turbo      77,175     7931691      32
+  521    >= 229589/10000            New        94,192     9155171      37
+  522    = 23                       Turbo      84,700     9027014      32
+  568    >= 119803/5000             New       102,487    10483330      31
+  569    = 24                       Turbo      92,575    10345665      41
+  617    >= 124811/5000             New       111,132    11927319      34
+  618    = 25                       Turbo     100,800    10011949      29
+  668    >= 259637/10000            New       120,127    13709330      34
+  669    = 26                       Turbo     109,375    11775496      32
+  721    >= 5393/200                New       129,472    15313511      34
+  722    = 27                       Turbo     118,300    13202723      32
+  776    >= 279663/10000            New       139,167    17666100      43
+  777    = 28                       Turbo     127,575    14656157      32
+  833    >= 144837/5000             New       149,212    19531530      42
+  834    = 29                       Turbo     137,200    16564486      35
+  893    = 30                       Turbo     211,932    15795531      32
+  954    = 31                       Turbo     226,800    17946113      32
+ 1017    = 32                       Turbo     242,172    20512685      32
+ 1082    = 33                       Turbo     258,048    23813179      35
+
+FRESH RUN DETAILS
+Linux x86-64, GCC 14.2.0, AMD EPYC 9V74, 9 concurrent workers.
+The optimized line and repeating-grid checkers used the archived inputs.
+Build flags were -std=c++17 -O3 -UNDEBUG -march=native.
+Each checker received board, resolution, n, shorten, threshold, lines.txt,
+partition index and stride 8. The 8 residue classes cover all starting boxes.
+The timeline has cumulative wall time and cumulative CPU of completed parts.
+It excludes compilation and packaging. Other tests ran concurrently.
+The bundled driver reproduces this partition layout with --run remaining.
+
+Start Sat Dec 19 09:31:47 2026 21 255054775
+PASS 137 nodes 4104326 elapsed 15.1 CPU used 26.0
+PASS 162 nodes 9993802 elapsed 47.5 CPU used 82.8
+PASS 217 nodes 6565430 elapsed 69.6 CPU used 133.6
+PASS 248 nodes 5576683 elapsed 86.9 CPU used 180.7
+PASS 281 nodes 15174514 elapsed 125.0 CPU used 252.7
+PASS 316 nodes 19484436 elapsed 160.5 CPU used 346.9
+PASS 352 nodes 4621495 elapsed 178.8 CPU used 377.5
+PASS 353 nodes 17384383 elapsed 220.8 CPU used 476.1
+PASS 391 nodes 5107293 elapsed 231.5 CPU used 502.4
+PASS 392 nodes 21481414 elapsed 293.7 CPU used 635.5
+PASS 432 nodes 7170470 elapsed 318.4 CPU used 654.8
+PASS 433 nodes 23002599 elapsed 360.5 CPU used 776.2
+PASS 189 nodes 9415882 elapsed 403.9 CPU used 860.0
+PASS 476 nodes 8185757 elapsed 412.2 CPU used 898.0
+PASS 521 nodes 9155171 elapsed 432.3 CPU used 932.9
+PASS 568 nodes 10483330 elapsed 460.4 CPU used 1004.9
+PASS 617 nodes 11927319 elapsed 493.3 CPU used 1067.2
+PASS 668 nodes 13709330 elapsed 537.6 CPU used 1154.1
+PASS 721 nodes 15313511 elapsed 586.8 CPU used 1248.2
+PASS 776 nodes 17666100 elapsed 641.9 CPU used 1371.0
+PASS 833 nodes 19531530 elapsed 697.8 CPU used 1481.2
+
+PREVIOUS FULL RUNS FOR 30 AND 58    /    ORIGINAL OUTPUT
+
+Digests OK 118
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+cover 30 PASS 30 part 1 of 3 margin 20 roots 4314 nodes 789349 depth 40 CPU 12.9454
+cover 30 PASS 30 part 2 of 3 margin 20 roots 4314 nodes 1036497 depth 33 CPU 15.2444
+cover 30 PASS 30 part 0 of 3 margin 20 roots 4315 nodes 1402962 depth 33 CPU 16.2996
+VERIFIED cover n=30 roots=12943 nodes=3228808
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+cover 58 PASS 58 part 2 of 3 margin 4 roots 3922 nodes 2435758 depth 42 CPU 28.6544
+cover 58 PASS 58 part 0 of 3 margin 4 roots 3923 nodes 2586382 depth 46 CPU 30.5481
+cover 58 PASS 58 part 1 of 3 margin 4 roots 3922 nodes 2807226 depth 51 CPU 31.5428
+VERIFIED cover n=58 roots=11767 nodes=7829366
+COMPLETE 2 cases 75.7 seconds
+Digests OK 118
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+cross 30 PASS 1 18036 1038680 527957 401 39 29921599420 20
+cross 30 PASS 2 18036 1474438 745882 355 45 29921599420 20
+cross 30 PASS 0 18050 1484700 751001 374 33 29921599420 20
+VERIFIED cross n=30 roots=54122 nodes=3997818
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+cross 58 PASS 0 20754 3451772 1735902 361 51 57999999764 4
+cross 58 PASS 1 20712 3424510 1722243 368 49 57999999764 4
+cross 58 PASS 2 20712 2841194 1430609 344 47 57999999764 4
+VERIFIED cross n=58 roots=62178 nodes=9717476
+COMPLETE CROSS 2 cases 173.9 seconds
+
+PREVIOUS FULL RUNS FOR 38 AND 43    /    SELECTED OUTPUT
+
+PASS 38 > 6.580066127955 84 angular roots
+PASS 43 > 6.943630445770 84 angular roots
+
+15 EQUALITIES    /    ARCHIVED TURBO OUTPUT, BOTH CHECKERS
+
+seven/proofs/logs/354_first.txt
+PASS 354 part 0 of 1 threshold 999618643 cost 353864999500 margin 122 roots 56700 nodes 5672885 depth 29 failures 0 CPU 59.7433
+Reconciled 56700 roots   5672885 visits   depth 29
+
+seven/proofs/logs/354_second.txt
+354   total <= 353864999500   required 354 x 999618643   margin 122
+PASS s(354) = 19   259200 roots   12687534 visits   depth 37   606.36 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/393_first.txt
+PASS 393 part 0 of 1 threshold 999605598 cost 392844999828 margin 186 roots 63175 nodes 6090725 depth 31 failures 0 CPU 72.8374
+Reconciled 63175 roots   6090725 visits   depth 31
+
+seven/proofs/logs/393_second.txt
+393   total <= 392844999828   required 393 x 999605598   margin 186
+PASS s(393) = 20   288800 roots   12823398 visits   depth 40   721.28 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/434_first.txt
+PASS 434 part 0 of 1 threshold 999645226 cost 433846028032 margin 52 roots 70000 nodes 7023132 depth 30 failures 0 CPU 79.74
+Reconciled 70000 roots   7023132 visits   depth 30
+
+seven/proofs/logs/434_second.txt
+434   total <= 433846028032   required 434 x 999645226   margin 52
+PASS s(434) = 21   320000 roots   14384690 visits   depth 41   544.35 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/477_first.txt
+PASS 477 part 0 of 1 threshold 999677216 cost 476846031692 margin 340 roots 77175 nodes 7931691 depth 32 failures 0 CPU 98.3414
+Reconciled 77175 roots   7931691 visits   depth 32
+
+seven/proofs/logs/477_second.txt
+477   total <= 476846031692   required 477 x 999677216   margin 340
+PASS s(477) = 22   352800 roots   16043110 visits   depth 42   478.51 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/522_first.txt
+PASS 522 part 0 of 1 threshold 999707043 cost 521847075924 margin 522 roots 84700 nodes 9027014 depth 32 failures 0 CPU 101.539
+Reconciled 84700 roots   9027014 visits   depth 32
+
+seven/proofs/logs/522_second.txt
+522   total <= 521847075924   required 522 x 999707043   margin 522
+PASS s(522) = 23   387200 roots   17894472 visits   depth 42   660.35 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/569_first.txt
+PASS 569 part 0 of 1 threshold 999746978 cost 568856029924 margin 558 roots 92575 nodes 10345665 depth 41 failures 0 CPU 110.978
+Reconciled 92575 roots   10345665 visits   depth 41
+
+seven/proofs/logs/569_second.txt
+569   total <= 568856029924   required 569 x 999746978   margin 558
+PASS s(569) = 24   423200 roots   20606356 visits   depth 46   590.99 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/618_first.txt
+PASS 618 part 0 of 1 threshold 999615386 cost 617762308020 margin 528 roots 100800 nodes 10011949 depth 29 failures 0 CPU 126.133
+Reconciled 100800 roots   10011949 visits   depth 29
+
+seven/proofs/logs/618_second.txt
+618   total <= 617762308020   required 618 x 999615386   margin 528
+PASS s(618) = 25   460800 roots   18928984 visits   depth 36   609.85 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/669_first.txt
+PASS 669 part 0 of 1 threshold 999700823 cost 668799850484 margin 103 roots 109375 nodes 11775496 depth 32 failures 0 CPU 145.828
+Reconciled 109375 roots   11775496 visits   depth 32
+
+seven/proofs/logs/669_second.txt
+669   total <= 668799850484   required 669 x 999700823   margin 103
+PASS s(669) = 26   500000 roots   21612200 visits   depth 39   535.06 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/722_first.txt
+PASS 722 part 0 of 1 threshold 999709900 cost 721790547592 margin 208 roots 118300 nodes 13202723 depth 32 failures 0 CPU 157.7323
+Reconciled 118300 roots   13202723 visits   depth 32
+
+seven/proofs/logs/722_second.txt
+722   total <= 721790547592   required 722 x 999709900   margin 208
+PASS s(722) = 27   540800 roots   24081930 visits   depth 39   891.59 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/777_first.txt
+PASS 777 part 0 of 1 threshold 999696935 cost 776764518152 margin 343 roots 127575 nodes 14656157 depth 32 failures 0 CPU 177.7656
+Reconciled 127575 roots   14656157 visits   depth 32
+
+seven/proofs/logs/777_second.txt
+777   total <= 776764518152   required 777 x 999696935   margin 343
+PASS s(777) = 28   583200 roots   26651138 visits   depth 39   694.60 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/834_first.txt
+PASS 834 part 0 of 1 threshold 999702005 cost 833751471856 margin 314 roots 137200 nodes 16564486 depth 35 failures 0 CPU 206.3383
+Reconciled 137200 roots   16564486 visits   depth 35
+
+seven/proofs/logs/834_second.txt
+834   total <= 833751471856   required 834 x 999702005   margin 314
+PASS s(834) = 29   627200 roots   30445874 visits   depth 43   1080.19 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/893_first.txt
+PASS 893 part 0 of 1 threshold 997682103 cost 890930117096 margin 883 roots 211932 nodes 15795531 depth 32 failures 0 CPU 282.8492
+Reconciled 211932 roots   15795531 visits   depth 32
+
+seven/proofs/logs/893_second.txt
+893   total <= 890930117096   required 893 x 997682103   margin 883
+Checking 32 partitions on 4 workers
+PASS s(893) = 30   968832 roots   25562408 visits   depth 51   504.95 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/954_first.txt
+PASS 954 part 0 of 1 threshold 997726089 cost 951830688096 margin 810 roots 226800 nodes 17946113 depth 32 failures 0 CPU 304.2786
+Reconciled 226800 roots   17946113 visits   depth 32
+
+seven/proofs/logs/954_second.txt
+954   total <= 951830688096   required 954 x 997726089   margin 810
+Checking 32 partitions on 4 workers
+PASS s(954) = 31   1036800 roots   28717160 visits   depth 40   440.69 s elapsed
+COMPLETE   1 charge certificates
+
+seven/proofs/logs/1017_first.txt
+PASS 1017 part 0 of 1 threshold 997729904 cost 1014691312192 margin 176 roots 242172 nodes 20512685 depth 32 failures 0 CPU 341.8517
+Reconciled 242172 roots   20512685 visits   depth 32
+
+seven/proofs/logs/1017_second.txt
+1017   total <= 1014691312192   required 1017 x 997729904   margin 176
+Checking 32 partitions on 4 workers
+PASS s(1017) = 32   1107072 roots   32852628 visits   depth 40   713.74 s elapsed
+COMPLETE   1 charge certificates
+
+repair33/direct/logs/first.txt
+1082   total <= 1079573513936   required 1082 x 997757407   margin 438
+PASS s(1082) = 33   258048 roots   23813179 visits   depth 35   388.56 s elapsed
+COMPLETE   1 charge certificates
+
+repair33/direct/logs/second.txt
+1082   total <= 1079573513936   required 1082 x 997757407   margin 438
+PASS s(1082) = 33   1179648 roots   38453062 visits   depth 53   676.33 s elapsed
+COMPLETE   1 charge certificates
+
+SHA-256    /    INPUTS AND FRESH CHECKER SOURCES
+
+bd8f2651ad7dc6be7e6273410a76b2e1f433d937e2df8e1612d45a1430f06c59  SquareMath-24h-Handoff.zip
+e7b74dad506885e51febc93725ef36c9e2c87e7dd59e91f730953797721be9b0  SquareMath-Integer-Proofs.zip
+c0e8a863cf349408aaffd6d613e392e68e52b17e37b0acec9e5d9020f44789ba  Turbo-packing-extended.zip
+bf43945b89c58a0c5854e6b0202b57721c65dc5ff512dc548a6c31be9556101d  checkers/line.cpp
+92402f1ff989efa312028299e9bdd8d2fbbd6857cb8d9de0ab32b6dcc07f172e  checkers/repeat.cpp
+
+21 FRESH REPLAYS    /    168 RAW PARTITION OUTPUTS
+
+PASS 137 part 0 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 469529 depth 29 failures 0 CPU 3.08727
+PASS 137 part 1 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 533853 depth 27 failures 0 CPU 3.29982
+PASS 137 part 2 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 508082 depth 28 failures 0 CPU 3.30935
+PASS 137 part 3 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 465423 depth 29 failures 0 CPU 3.02778
+PASS 137 part 4 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 485986 depth 28 failures 0 CPU 3.20477
+PASS 137 part 5 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 605697 depth 28 failures 0 CPU 3.53502
+PASS 137 part 6 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4411 nodes 507847 depth 28 failures 0 CPU 3.27039
+PASS 137 part 7 of 8 threshold 997806050 cost 136699428804 margin 46 roots 4410 nodes 527909 depth 32 failures 0 CPU 3.30161
+PASS 162 part 0 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5324 nodes 1170545 depth 28 failures 0 CPU 5.8071
+PASS 162 part 1 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5324 nodes 1381322 depth 30 failures 0 CPU 6.83417
+PASS 162 part 2 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5324 nodes 996194 depth 28 failures 0 CPU 5.53919
+PASS 162 part 3 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5324 nodes 1741213 depth 30 failures 0 CPU 7.54801
+PASS 162 part 4 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5323 nodes 801941 depth 29 failures 0 CPU 4.74316
+PASS 162 part 5 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5323 nodes 1522370 depth 29 failures 0 CPU 7.117
+PASS 162 part 6 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5323 nodes 1126346 depth 29 failures 0 CPU 5.64041
+PASS 162 part 7 of 8 threshold 997812291 cost 161645591060 margin 82 roots 5323 nodes 1253871 depth 30 failures 0 CPU 6.36161
+PASS 189 part 0 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1231401 depth 31 failures 0 CPU 8.02395
+PASS 189 part 1 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 979226 depth 31 failures 0 CPU 7.55242
+PASS 189 part 2 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1239255 depth 33 failures 0 CPU 7.9362
+PASS 189 part 3 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1110517 depth 29 failures 0 CPU 7.39978
+PASS 189 part 4 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1218751 depth 35 failures 0 CPU 7.81853
+PASS 189 part 5 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1154796 depth 30 failures 0 CPU 7.63772
+PASS 189 part 6 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1202253 depth 38 failures 0 CPU 7.72957
+PASS 189 part 7 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8575 nodes 1279683 depth 30 failures 0 CPU 8.04533
+PASS 217 part 0 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 835535 depth 25 failures 0 CPU 7.19618
+PASS 217 part 1 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 1163737 depth 30 failures 0 CPU 8.59901
+PASS 217 part 2 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 801204 depth 28 failures 0 CPU 7.51851
+PASS 217 part 3 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 742903 depth 28 failures 0 CPU 7.07264
+PASS 217 part 4 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 734882 depth 25 failures 0 CPU 6.92748
+PASS 217 part 5 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 737601 depth 25 failures 0 CPU 6.71321
+PASS 217 part 6 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9647 nodes 761016 depth 38 failures 0 CPU 6.77567
+PASS 217 part 7 of 8 threshold 997780743 cost 216518421116 margin 115 roots 9646 nodes 788552 depth 25 failures 0 CPU 7.13255
+PASS 248 part 0 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 682695 depth 28 failures 0 CPU 5.8194
+PASS 248 part 1 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 662194 depth 28 failures 0 CPU 5.73207
+PASS 248 part 2 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 670667 depth 25 failures 0 CPU 5.5577
+PASS 248 part 3 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 709153 depth 28 failures 0 CPU 5.91524
+PASS 248 part 4 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 737936 depth 28 failures 0 CPU 6.1003
+PASS 248 part 5 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 705314 depth 25 failures 0 CPU 6.05678
+PASS 248 part 6 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8233 nodes 706462 depth 28 failures 0 CPU 6.07416
+PASS 248 part 7 of 8 threshold 997747152 cost 247441293480 margin 216 roots 8232 nodes 702262 depth 25 failures 0 CPU 5.88417
+PASS 281 part 0 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 2322096 depth 30 failures 0 CPU 10.5508
+PASS 281 part 1 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 3272026 depth 31 failures 0 CPU 12.7214
+PASS 281 part 2 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 1120349 depth 36 failures 0 CPU 6.58056
+PASS 281 part 3 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 2012841 depth 31 failures 0 CPU 9.62121
+PASS 281 part 4 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 1441331 depth 29 failures 0 CPU 7.22692
+PASS 281 part 5 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 1702945 depth 30 failures 0 CPU 8.66805
+PASS 281 part 6 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 2065783 depth 34 failures 0 CPU 9.81471
+PASS 281 part 7 of 8 threshold 999864870 cost 280962028240 margin 230 roots 6776 nodes 1237143 depth 41 failures 0 CPU 6.78212
+PASS 316 part 0 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2219294 depth 30 failures 0 CPU 10.995
+PASS 316 part 1 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2579206 depth 29 failures 0 CPU 11.4626
+PASS 316 part 2 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2495071 depth 30 failures 0 CPU 11.3809
+PASS 316 part 3 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2664067 depth 30 failures 0 CPU 12.0235
+PASS 316 part 4 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2694717 depth 32 failures 0 CPU 11.6402
+PASS 316 part 5 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2378819 depth 30 failures 0 CPU 11.0886
+PASS 316 part 6 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7568 nodes 2459781 depth 30 failures 0 CPU 11.3684
+PASS 316 part 7 of 8 threshold 999849308 cost 315952381292 margin 36 roots 7567 nodes 1993481 depth 29 failures 0 CPU 9.72302
+PASS 352 part 0 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 568332 depth 28 failures 0 CPU 4.5229
+PASS 352 part 1 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 576067 depth 22 failures 0 CPU 4.41186
+PASS 352 part 2 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 576297 depth 26 failures 0 CPU 4.45833
+PASS 352 part 3 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 581771 depth 31 failures 0 CPU 4.25196
+PASS 352 part 4 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 589835 depth 25 failures 0 CPU 4.29405
+PASS 352 part 5 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 571183 depth 25 failures 0 CPU 4.46731
+PASS 352 part 6 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8576 nodes 584334 depth 28 failures 0 CPU 4.40855
+PASS 352 part 7 of 8 threshold 999819926 cost 351936613632 margin 320 roots 8575 nodes 573676 depth 25 failures 0 CPU 4.31928
+PASS 353 part 0 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2228103 depth 30 failures 0 CPU 10.2596
+PASS 353 part 1 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2178287 depth 31 failures 0 CPU 10.3088
+PASS 353 part 2 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2010410 depth 35 failures 0 CPU 9.99137
+PASS 353 part 3 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2213987 depth 30 failures 0 CPU 10.352
+PASS 353 part 4 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2236518 depth 32 failures 0 CPU 10.5976
+PASS 353 part 5 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2169276 depth 37 failures 0 CPU 10.2584
+PASS 353 part 6 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8576 nodes 2228443 depth 31 failures 0 CPU 10.3095
+PASS 353 part 7 of 8 threshold 999845693 cost 352945529596 margin 33 roots 8575 nodes 2119359 depth 31 failures 0 CPU 10.2383
+PASS 391 part 0 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 711271 depth 30 failures 0 CPU 5.48213
+PASS 391 part 1 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 642648 depth 22 failures 0 CPU 5.38792
+PASS 391 part 2 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 655730 depth 28 failures 0 CPU 5.47625
+PASS 391 part 3 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 789903 depth 28 failures 0 CPU 5.61428
+PASS 391 part 4 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 577072 depth 28 failures 0 CPU 5.07465
+PASS 391 part 5 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 562862 depth 28 failures 0 CPU 5.22164
+PASS 391 part 6 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 555788 depth 28 failures 0 CPU 4.96356
+PASS 391 part 7 of 8 threshold 999838993 cost 390937045912 margin 351 roots 9464 nodes 612019 depth 28 failures 0 CPU 5.39572
+PASS 392 part 0 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 3045067 depth 30 failures 0 CPU 14.073
+PASS 392 part 1 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 4495343 depth 30 failures 0 CPU 17.0021
+PASS 392 part 2 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 2325378 depth 37 failures 0 CPU 12.0025
+PASS 392 part 3 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 2653820 depth 30 failures 0 CPU 12.7028
+PASS 392 part 4 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 1618060 depth 29 failures 0 CPU 9.01362
+PASS 392 part 5 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 2182290 depth 30 failures 0 CPU 11.1176
+PASS 392 part 6 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 2587258 depth 35 failures 0 CPU 12.3489
+PASS 392 part 7 of 8 threshold 999857814 cost 391944262856 margin 232 roots 9464 nodes 2574198 depth 30 failures 0 CPU 12.2254
+PASS 432 part 0 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10588 nodes 876049 depth 28 failures 0 CPU 6.35813
+PASS 432 part 1 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10588 nodes 872869 depth 22 failures 0 CPU 6.3209
+PASS 432 part 2 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10588 nodes 931277 depth 28 failures 0 CPU 6.64571
+PASS 432 part 3 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10588 nodes 1044557 depth 28 failures 0 CPU 6.88442
+PASS 432 part 4 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10587 nodes 863527 depth 28 failures 0 CPU 6.37828
+PASS 432 part 5 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10587 nodes 848344 depth 28 failures 0 CPU 6.4413
+PASS 432 part 6 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10587 nodes 849126 depth 28 failures 0 CPU 6.40461
+PASS 432 part 7 of 8 threshold 999870734 cost 431944156936 margin 152 roots 10587 nodes 884721 depth 25 failures 0 CPU 6.4465
+PASS 433 part 0 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10588 nodes 2498973 depth 30 failures 0 CPU 12.795
+PASS 433 part 1 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10588 nodes 3036249 depth 32 failures 0 CPU 14.4164
+PASS 433 part 2 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10588 nodes 2660242 depth 32 failures 0 CPU 13.7907
+PASS 433 part 3 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10588 nodes 3212345 depth 32 failures 0 CPU 15.3839
+PASS 433 part 4 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10587 nodes 2559940 depth 29 failures 0 CPU 13.5101
+PASS 433 part 5 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10587 nodes 3161269 depth 32 failures 0 CPU 15.0316
+PASS 433 part 6 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10587 nodes 2518658 depth 34 failures 0 CPU 13.2556
+PASS 433 part 7 of 8 threshold 999885112 cost 432950253228 margin 268 roots 10587 nodes 3354923 depth 50 failures 0 CPU 15.6706
+PASS 476 part 0 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1019101 depth 28 failures 0 CPU 5.8056
+PASS 476 part 1 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1029948 depth 25 failures 0 CPU 5.76785
+PASS 476 part 2 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1049317 depth 31 failures 0 CPU 5.89965
+PASS 476 part 3 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1024143 depth 28 failures 0 CPU 5.71403
+PASS 476 part 4 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1027608 depth 31 failures 0 CPU 5.99309
+PASS 476 part 5 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 999594 depth 27 failures 0 CPU 6.08462
+PASS 476 part 6 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10781 nodes 1008123 depth 29 failures 0 CPU 5.98857
+PASS 476 part 7 of 8 threshold 999800422 cost 475905000448 margin 424 roots 10780 nodes 1027923 depth 26 failures 0 CPU 6.09531
+PASS 521 part 0 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 1548239 depth 31 failures 0 CPU 7.94427
+PASS 521 part 1 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 1004326 depth 25 failures 0 CPU 6.51443
+PASS 521 part 2 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 879111 depth 25 failures 0 CPU 6.17405
+PASS 521 part 3 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 1219975 depth 28 failures 0 CPU 7.1999
+PASS 521 part 4 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 1386088 depth 37 failures 0 CPU 7.36355
+PASS 521 part 5 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 934788 depth 31 failures 0 CPU 6.21934
+PASS 521 part 6 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 896393 depth 26 failures 0 CPU 6.06683
+PASS 521 part 7 of 8 threshold 999817661 cost 520905000916 margin 465 roots 11774 nodes 1286251 depth 27 failures 0 CPU 7.31146
+PASS 568 part 0 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1272143 depth 29 failures 0 CPU 7.73855
+PASS 568 part 1 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1298552 depth 25 failures 0 CPU 7.82671
+PASS 568 part 2 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1266510 depth 31 failures 0 CPU 7.65104
+PASS 568 part 3 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1294320 depth 29 failures 0 CPU 7.81408
+PASS 568 part 4 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1320619 depth 31 failures 0 CPU 7.91078
+PASS 568 part 5 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1326924 depth 29 failures 0 CPU 8.03184
+PASS 568 part 6 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12811 nodes 1400448 depth 31 failures 0 CPU 8.30482
+PASS 568 part 7 of 8 threshold 999832748 cost 567905000380 margin 484 roots 12810 nodes 1303814 depth 28 failures 0 CPU 7.79901
+PASS 617 part 0 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13892 nodes 1533901 depth 31 failures 0 CPU 8.8888
+PASS 617 part 1 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13892 nodes 1494511 depth 29 failures 0 CPU 9.23224
+PASS 617 part 2 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13892 nodes 1515153 depth 29 failures 0 CPU 8.83101
+PASS 617 part 3 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13892 nodes 1428959 depth 29 failures 0 CPU 8.99206
+PASS 617 part 4 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13891 nodes 1566954 depth 34 failures 0 CPU 8.89639
+PASS 617 part 5 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13891 nodes 1464480 depth 25 failures 0 CPU 8.76573
+PASS 617 part 6 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13891 nodes 1497941 depth 29 failures 0 CPU 8.78928
+PASS 617 part 7 of 8 threshold 999853089 cost 616909355376 margin 537 roots 13891 nodes 1425420 depth 28 failures 0 CPU 8.83249
+PASS 668 part 0 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1666080 depth 31 failures 0 CPU 10.3188
+PASS 668 part 1 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1729884 depth 26 failures 0 CPU 10.7748
+PASS 668 part 2 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1782566 depth 34 failures 0 CPU 11.1058
+PASS 668 part 3 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1735642 depth 29 failures 0 CPU 11.1403
+PASS 668 part 4 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1737210 depth 31 failures 0 CPU 10.9112
+PASS 668 part 5 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1665400 depth 25 failures 0 CPU 10.5384
+PASS 668 part 6 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15016 nodes 1707313 depth 31 failures 0 CPU 11.1031
+PASS 668 part 7 of 8 threshold 999870059 cost 667913198980 margin 432 roots 15015 nodes 1685235 depth 31 failures 0 CPU 10.9669
+PASS 721 part 0 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1592021 depth 34 failures 0 CPU 11.1034
+PASS 721 part 1 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1702210 depth 29 failures 0 CPU 11.8166
+PASS 721 part 2 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1515541 depth 26 failures 0 CPU 10.8896
+PASS 721 part 3 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 2657151 depth 31 failures 0 CPU 13.6378
+PASS 721 part 4 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 3320522 depth 29 failures 0 CPU 15.0899
+PASS 721 part 5 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1524080 depth 29 failures 0 CPU 10.9239
+PASS 721 part 6 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1411912 depth 28 failures 0 CPU 10.113
+PASS 721 part 7 of 8 threshold 999878048 cost 720912072156 margin 452 roots 16184 nodes 1590074 depth 28 failures 0 CPU 10.5756
+PASS 776 part 0 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2243181 depth 31 failures 0 CPU 13.5047
+PASS 776 part 1 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2164940 depth 31 failures 0 CPU 13.2065
+PASS 776 part 2 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2183562 depth 31 failures 0 CPU 13.3838
+PASS 776 part 3 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2149044 depth 40 failures 0 CPU 13.2813
+PASS 776 part 4 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2212044 depth 34 failures 0 CPU 13.3514
+PASS 776 part 5 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2236900 depth 28 failures 0 CPU 13.4224
+PASS 776 part 6 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17396 nodes 2275298 depth 43 failures 0 CPU 13.748
+PASS 776 part 7 of 8 threshold 999883940 cost 775909937352 margin 88 roots 17395 nodes 2201131 depth 29 failures 0 CPU 13.6019
+PASS 833 part 0 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18652 nodes 2526838 depth 42 failures 0 CPU 15.2844
+PASS 833 part 1 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18652 nodes 2470554 depth 29 failures 0 CPU 15.971
+PASS 833 part 2 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18652 nodes 2452347 depth 30 failures 0 CPU 15.4915
+PASS 833 part 3 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18652 nodes 2315158 depth 31 failures 0 CPU 15.5269
+PASS 833 part 4 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18651 nodes 2534917 depth 34 failures 0 CPU 16.1283
+PASS 833 part 5 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18651 nodes 2422943 depth 29 failures 0 CPU 15.8538
+PASS 833 part 6 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18651 nodes 2468912 depth 31 failures 0 CPU 15.4367
+PASS 833 part 7 of 8 threshold 999887292 cost 832906113692 margin 544 roots 18651 nodes 2339861 depth 29 failures 0 CPU 15.7641
+
+END OF RECORD

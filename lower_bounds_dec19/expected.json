@@ -1,0 +1,563 @@
+[
+ {
+  "n": 30,
+  "relation": ">=",
+  "endpoint": "21011063/3564000",
+  "cover": [
+   12943,
+   3228808,
+   40
+  ],
+  "cross": [
+   54122,
+   3997818,
+   45
+  ],
+  "type": "selectors"
+ },
+ {
+  "n": 38,
+  "relation": ">",
+  "endpoint": "6.580066127955",
+  "type": "area",
+  "cover": [
+   84,
+   null,
+   null
+  ]
+ },
+ {
+  "n": 43,
+  "relation": ">",
+  "endpoint": "6.943630445770",
+  "type": "area",
+  "cover": [
+   84,
+   null,
+   null
+  ]
+ },
+ {
+  "n": 58,
+  "relation": ">=",
+  "endpoint": "7.98035",
+  "cover": [
+   11767,
+   7829366,
+   51
+  ],
+  "cross": [
+   62178,
+   9717476,
+   51
+  ],
+  "type": "selectors"
+ },
+ {
+  "n": 137,
+  "relation": ">=",
+  "endpoint": "2993/250",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   35287,
+   4104326,
+   32
+  ]
+ },
+ {
+  "n": 162,
+  "relation": ">=",
+  "endpoint": "25961/2000",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   42588,
+   9993802,
+   30
+  ]
+ },
+ {
+  "n": 189,
+  "relation": ">=",
+  "endpoint": "13993/1000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   68607,
+   9415882,
+   38
+  ]
+ },
+ {
+  "n": 217,
+  "relation": ">=",
+  "endpoint": "374/25",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   77175,
+   6565430,
+   38
+  ]
+ },
+ {
+  "n": 248,
+  "relation": ">=",
+  "endpoint": "31929/2000",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   65863,
+   5576683,
+   28
+  ]
+ },
+ {
+  "n": 281,
+  "relation": ">=",
+  "endpoint": "1697/100",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   54208,
+   15174514,
+   41
+  ]
+ },
+ {
+  "n": 316,
+  "relation": ">=",
+  "endpoint": "8987/500",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   60543,
+   19484436,
+   32
+  ]
+ },
+ {
+  "n": 352,
+  "relation": ">=",
+  "endpoint": "4733/250",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   68607,
+   4621495,
+   31
+  ]
+ },
+ {
+  "n": 353,
+  "relation": ">=",
+  "endpoint": "18971/1000",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   68607,
+   17384383,
+   37
+  ]
+ },
+ {
+  "n": 354,
+  "relation": "=",
+  "endpoint": "19",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   56700,
+   5672885,
+   29
+  ],
+  "cross": [
+   259200,
+   12687534,
+   37
+  ]
+ },
+ {
+  "n": 391,
+  "relation": ">=",
+  "endpoint": "2492/125",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   75712,
+   5107293,
+   30
+  ]
+ },
+ {
+  "n": 392,
+  "relation": ">=",
+  "endpoint": "799/40",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   75712,
+   21481414,
+   37
+  ]
+ },
+ {
+  "n": 393,
+  "relation": "=",
+  "endpoint": "20",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   63175,
+   6090725,
+   31
+  ],
+  "cross": [
+   288800,
+   12823398,
+   40
+  ]
+ },
+ {
+  "n": 432,
+  "relation": ">=",
+  "endpoint": "20939/1000",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   84700,
+   7170470,
+   28
+  ]
+ },
+ {
+  "n": 433,
+  "relation": ">=",
+  "endpoint": "10487/500",
+  "group": "repeating",
+  "type": "repeat",
+  "cover": [
+   84700,
+   23002599,
+   50
+  ]
+ },
+ {
+  "n": 434,
+  "relation": "=",
+  "endpoint": "21",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   70000,
+   7023132,
+   30
+  ],
+  "cross": [
+   320000,
+   14384690,
+   41
+  ]
+ },
+ {
+  "n": 476,
+  "relation": ">=",
+  "endpoint": "21957/1000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   86247,
+   8185757,
+   31
+  ]
+ },
+ {
+  "n": 477,
+  "relation": "=",
+  "endpoint": "22",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   77175,
+   7931691,
+   32
+  ],
+  "cross": [
+   352800,
+   16043110,
+   42
+  ]
+ },
+ {
+  "n": 521,
+  "relation": ">=",
+  "endpoint": "229589/10000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   94192,
+   9155171,
+   37
+  ]
+ },
+ {
+  "n": 522,
+  "relation": "=",
+  "endpoint": "23",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   84700,
+   9027014,
+   32
+  ],
+  "cross": [
+   387200,
+   17894472,
+   42
+  ]
+ },
+ {
+  "n": 568,
+  "relation": ">=",
+  "endpoint": "119803/5000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   102487,
+   10483330,
+   31
+  ]
+ },
+ {
+  "n": 569,
+  "relation": "=",
+  "endpoint": "24",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   92575,
+   10345665,
+   41
+  ],
+  "cross": [
+   423200,
+   20606356,
+   46
+  ]
+ },
+ {
+  "n": 617,
+  "relation": ">=",
+  "endpoint": "124811/5000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   111132,
+   11927319,
+   34
+  ]
+ },
+ {
+  "n": 618,
+  "relation": "=",
+  "endpoint": "25",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   100800,
+   10011949,
+   29
+  ],
+  "cross": [
+   460800,
+   18928984,
+   36
+  ]
+ },
+ {
+  "n": 668,
+  "relation": ">=",
+  "endpoint": "259637/10000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   120127,
+   13709330,
+   34
+  ]
+ },
+ {
+  "n": 669,
+  "relation": "=",
+  "endpoint": "26",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   109375,
+   11775496,
+   32
+  ],
+  "cross": [
+   500000,
+   21612200,
+   39
+  ]
+ },
+ {
+  "n": 721,
+  "relation": ">=",
+  "endpoint": "5393/200",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   129472,
+   15313511,
+   34
+  ]
+ },
+ {
+  "n": 722,
+  "relation": "=",
+  "endpoint": "27",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   118300,
+   13202723,
+   32
+  ],
+  "cross": [
+   540800,
+   24081930,
+   39
+  ]
+ },
+ {
+  "n": 776,
+  "relation": ">=",
+  "endpoint": "279663/10000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   139167,
+   17666100,
+   43
+  ]
+ },
+ {
+  "n": 777,
+  "relation": "=",
+  "endpoint": "28",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   127575,
+   14656157,
+   32
+  ],
+  "cross": [
+   583200,
+   26651138,
+   39
+  ]
+ },
+ {
+  "n": 833,
+  "relation": ">=",
+  "endpoint": "144837/5000",
+  "group": "shortened",
+  "type": "line",
+  "cover": [
+   149212,
+   19531530,
+   42
+  ]
+ },
+ {
+  "n": 834,
+  "relation": "=",
+  "endpoint": "29",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   137200,
+   16564486,
+   35
+  ],
+  "cross": [
+   627200,
+   30445874,
+   43
+  ]
+ },
+ {
+  "n": 893,
+  "relation": "=",
+  "endpoint": "30",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   211932,
+   15795531,
+   32
+  ],
+  "cross": [
+   968832,
+   25562408,
+   51
+  ]
+ },
+ {
+  "n": 954,
+  "relation": "=",
+  "endpoint": "31",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   226800,
+   17946113,
+   32
+  ],
+  "cross": [
+   1036800,
+   28717160,
+   40
+  ]
+ },
+ {
+  "n": 1017,
+  "relation": "=",
+  "endpoint": "32",
+  "group": "seven/proofs",
+  "type": "line",
+  "cover": [
+   242172,
+   20512685,
+   32
+  ],
+  "cross": [
+   1107072,
+   32852628,
+   40
+  ]
+ },
+ {
+  "n": 1082,
+  "relation": "=",
+  "endpoint": "33",
+  "group": "repair33/direct",
+  "type": "line",
+  "cover": [
+   258048,
+   23813179,
+   35
+  ],
+  "cross": [
+   1179648,
+   38453062,
+   53
+  ]
+ }
+]

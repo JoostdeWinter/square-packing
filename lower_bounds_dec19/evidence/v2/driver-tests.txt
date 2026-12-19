@@ -1,0 +1,109 @@
+Full primary at 137
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 1.49 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-march=native'] Workers 6 Selected [137]
+Compile repeat.cpp
+OK 1/1   n=137   cover   roots=35287 visits=4104326 depth=32 elapsed=23.2s
+COMPLETE 1 count. 8 new partitions. 0 reused local partitions. Seconds including builds 23.22
+
+Repeat with two workers
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.45 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-march=native'] Workers 2 Selected [137]
+OK 1/1   n=137   cover   roots=35287 visits=4104326 depth=32 elapsed=0.0s
+COMPLETE 1 count. 0 new partitions. 8 reused local partitions. Seconds including builds 0.03
+Use --fresh to force new geometry for every selected partition.
+
+After removing one part
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.26 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-march=native'] Workers 4 Selected [137]
+Compile repeat.cpp
+OK 1/1   n=137   cover   roots=35287 visits=4104326 depth=32 elapsed=24.6s
+COMPLETE 1 count. 1 new partitions. 7 reused local partitions. Seconds including builds 24.66
+Use --fresh to force new geometry for every selected partition.
+
+Full second checker at 354
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.48 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-march=native'] Workers 6 Parts 17 Selected [354]
+Compile replay.cpp -DRESOLUTION=10
+8/17 partitions complete in 29.9s
+16/17 partitions complete in 41.8s
+OK 1/1   n=354   cross   roots=259200 visits=12687534 depth=37 elapsed=43.8s
+COMPLETE 1 count. 17 new partitions. 0 reused local partitions. Seconds including builds 43.80
+
+Reuse of the second check
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.77 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-march=native'] Workers 4 Parts 17 Selected [354]
+8/17 partitions complete in 0.0s
+16/17 partitions complete in 0.0s
+OK 1/1   n=354   cross   roots=259200 visits=12687534 depth=37 elapsed=0.0s
+COMPLETE 1 count. 0 new partitions. 17 reused local partitions. Seconds including builds 0.05
+Use --fresh to force new geometry for every selected partition.
+
+Portable second smoke tests with UBSan
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.52 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-fsanitize=undefined', '-fno-sanitize-recover=all'] Workers 8 Selected [30, 354]
+Compile selector_cross.cpp -DBOARD=6 -DTILES=30 -DRESOLUTION=14 -DSHORTEN=104422360
+Compile replay.cpp -DRESOLUTION=10
+SMOKE ONLY 30 part 0 of 64 (roots, visits, depth) [850, 28026, 18]
+SMOKE ONLY 354 part 0 of 64 (roots, visits, depth) [4064, 197114, 31]
+SMOKE ONLY. Partial tests do not establish any bound.
+
+Portable primary smoke tests with UBSan
+SHA-256 OK for 21 package files.
+Budget OK  n=30  C=29921599420  T=997386648  nT-C=20
+Budget OK  n=58  C=57999999764  T=999999996  nT-C=4
+The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.
+AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.
+15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.
+Audit time 2.32 s.
+Compiler g++ (Debian 14.2.0-19) 14.2.0
+Platform Linux-6.18.64-x86_64-with-glibc2.41 g++ (Debian 14.2.0-19) 14.2.0 ['-std=c++17', '-O3', '-UNDEBUG', '-fsanitize=undefined', '-fno-sanitize-recover=all'] Workers 8 Selected [30, 137, 354]
+Compile cover.cpp -DBOARD=6 -DTILES=30 -DRESOLUTION=14 -DSHORTEN=104422360
+Compile repeat.cpp
+Compile line.cpp
+SMOKE ONLY 137 part 0 of 64 (roots, visits, depth) [552, 38886, 23]
+SMOKE ONLY 30 part 0 of 64 (roots, visits, depth) [203, 44122, 29]
+SMOKE ONLY 354 part 0 of 64 (roots, visits, depth) [886, 87664, 21]
+SMOKE ONLY. Partial tests do not establish any bound.
+

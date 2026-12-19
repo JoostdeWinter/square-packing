@@ -1,0 +1,5 @@
+PASS 38 > 6.580066127955 84 angular roots
+PASS 43 > 6.943630445770 84 angular roots
+PASS 58 >= 1595401/200000 {'roots': 11767, 'nodes': 5728432, 'depth': 51, 'margin': 13862}
+PASS 162 >= 15415211/1188000 {'roots': 43687, 'nodes': 6305740, 'depth': 51, 'margin': 642598}
+PASS 189 >= 38786533/2772000 {'roots': 68607, 'nodes': 6885407, 'depth': 51, 'margin': 893}

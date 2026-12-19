@@ -1,0 +1,22 @@
+Start Sat Dec 19 09:31:47 2026 21 255054775
+PASS 137 nodes 4104326 elapsed 15.1 CPU used 26.0
+PASS 162 nodes 9993802 elapsed 47.5 CPU used 82.8
+PASS 217 nodes 6565430 elapsed 69.6 CPU used 133.6
+PASS 248 nodes 5576683 elapsed 86.9 CPU used 180.7
+PASS 281 nodes 15174514 elapsed 125.0 CPU used 252.7
+PASS 316 nodes 19484436 elapsed 160.5 CPU used 346.9
+PASS 352 nodes 4621495 elapsed 178.8 CPU used 377.5
+PASS 353 nodes 17384383 elapsed 220.8 CPU used 476.1
+PASS 391 nodes 5107293 elapsed 231.5 CPU used 502.4
+PASS 392 nodes 21481414 elapsed 293.7 CPU used 635.5
+PASS 432 nodes 7170470 elapsed 318.4 CPU used 654.8
+PASS 433 nodes 23002599 elapsed 360.5 CPU used 776.2
+PASS 189 nodes 9415882 elapsed 403.9 CPU used 860.0
+PASS 476 nodes 8185757 elapsed 412.2 CPU used 898.0
+PASS 521 nodes 9155171 elapsed 432.3 CPU used 932.9
+PASS 568 nodes 10483330 elapsed 460.4 CPU used 1004.9
+PASS 617 nodes 11927319 elapsed 493.3 CPU used 1067.2
+PASS 668 nodes 13709330 elapsed 537.6 CPU used 1154.1
+PASS 721 nodes 15313511 elapsed 586.8 CPU used 1248.2
+PASS 776 nodes 17666100 elapsed 641.9 CPU used 1371.0
+PASS 833 nodes 19531530 elapsed 697.8 CPU used 1481.2

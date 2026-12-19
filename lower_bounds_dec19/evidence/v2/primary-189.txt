@@ -1,0 +1,8 @@
+PASS 189 part 0 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1231401 depth 31 failures 0 CPU 6.45531
+PASS 189 part 1 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 979226 depth 31 failures 0 CPU 5.48864
+PASS 189 part 2 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1239255 depth 33 failures 0 CPU 6.38098
+PASS 189 part 3 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1110517 depth 29 failures 0 CPU 6.24275
+PASS 189 part 4 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1218751 depth 35 failures 0 CPU 6.24137
+PASS 189 part 5 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1154796 depth 30 failures 0 CPU 5.92856
+PASS 189 part 6 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8576 nodes 1202253 depth 38 failures 0 CPU 6.32717
+PASS 189 part 7 of 8 threshold 997880658 cost 188599444308 margin 54 roots 8575 nodes 1279683 depth 30 failures 0 CPU 6.76771

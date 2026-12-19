@@ -1,0 +1,4 @@
+PASS 189 part 2 of 64 threshold 997880658 cost 188599444308 margin 54 roots 1072 nodes 130289 depth 29 failures 0 CPU 1.71732
+PASS 354 part 2 of 64 threshold 999618643 cost 353864999500 margin 122 roots 886 nodes 89050 depth 21 failures 0 CPU 0.765816
+PASS 833 part 2 of 64 threshold 999887292 cost 832906113692 margin 544 roots 2332 nodes 298599 depth 27 failures 0 CPU 2.60344
+PASS 1082 part 2 of 64 threshold 997757407 cost 1079573513936 margin 438 roots 4032 nodes 266736 depth 22 failures 0 CPU 4.325
