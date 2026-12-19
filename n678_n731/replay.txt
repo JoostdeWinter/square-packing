@@ -1,0 +1,10 @@
+python check.py
+PASS  731 unit squares inside, 266,815 pairs separated
+Exact side = 27523850947699/1000000000000 = 27.523850947699
+27.5251 minus side = 1249052301/1000000000000
+PASS  678 unit squares inside, 229,503 pairs separated
+Exact side = 13261929975259/500000000000 = 26.523859950518
+
+python crosscheck.py
+PASS  n=731, encodings agree, 2,924 vertices inside, 1,771 close pairs separated
+PASS  n=678, encodings agree, 2,712 vertices inside, 1,662 close pairs separated

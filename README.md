@@ -70,6 +70,8 @@ The folder [n636](n636/) holds an exact packing for n = 636 with side 25.7274226
 
 The folder [n497_n592](n497_n592/) holds exact packings for n = 497 and n = 592, each with a smaller side than the best value recorded by the Squares Project on 15 December 2026. The 592 packing combines two tilted sections of published packings by areebbb and avazaku, and the 497 packing refines a packing by prvsiyan. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
+The folder [n678_n731](n678_n731/) holds exact packings for n = 678 and n = 731 with sides 26.523859950518 and 27.523850947699. Each is about 0.00125 below the best public coordinates of 19 December 2026 and level with the best Kaggle per-puzzle score. Both start from the public 731-square layout credited to JoeGun (jonathan1506), Malyshev Danil and Alessandro Daldossi, with three columns moved and a second tilted cluster added. The search and the certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
@@ -117,7 +119,9 @@ Above 324 squares:
 <a href="kaggle_level_dec17/n581/n581.png"><img src="kaggle_level_dec17/n581/n581.png" alt="Packing of 581 squares" width="120"></a>
 <a href="n497_n592/figures/n592.png"><img src="n497_n592/figures/n592.png" alt="Packing of 592 squares" width="120"></a>
 <a href="n636/n636.png"><img src="n636/n636.png" alt="Packing of 636 squares" width="120"></a>
+<a href="n678_n731/figures/n678.png"><img src="n678_n731/figures/n678.png" alt="Packing of 678 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n707.png"><img src="pinwheels_dec16/figures/n707.png" alt="Packing of 707 squares" width="120"></a>
+<a href="n678_n731/figures/n731.png"><img src="n678_n731/figures/n731.png" alt="Packing of 731 squares" width="120"></a>
 <a href="n735_n912_n978/figures/n735.png"><img src="n735_n912_n978/figures/n735.png" alt="Packing of 735 squares" width="120"></a>
 <a href="kaggle_level_dec17/n789/n789.png"><img src="kaggle_level_dec17/n789/n789.png" alt="Packing of 789 squares" width="120"></a>
 <a href="kaggle_level_dec17/n847/n847.png"><img src="kaggle_level_dec17/n847/n847.png" alt="Packing of 847 squares" width="120"></a>
