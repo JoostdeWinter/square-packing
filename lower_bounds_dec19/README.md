@@ -24,6 +24,12 @@ The two geometry rows sum process CPU times on the specified samples, excluding 
 
 **Full version 2 tests passed** for the main checker at 137, 189 and 354 and for the second checker at 354. Both the 8-part and 17-part second runs produced 259,200 starting regions, 12,687,534 visits and maximum depth 37. A separate sample passed for all 36 line and grid cases and all 15 secondary equality cases. Full geometric runs for the other boards remain the ones from the earlier archives.
 
+## Segment order
+
+Each row of weights is split into segments, and a checker visits them in sorted order. The grid checkers in **checkers/line.cpp** and **checkers/repeat.cpp** now sort the segments by left end and then by right end, as **checkers/replay.cpp** already did. No two segments of a row share both ends, so the order is fully determined and is the same with every C++ standard library. Before this change, the order of segments with equal left ends was left to the library.
+
+The order only affects how the search subdivides, so some visit counts changed slightly. All 40 results, thresholds, costs, margins, starting counts and maximum depths are unchanged. **expected.json** keeps the archived counts under `cover` and gives the counts of the current grid checkers under `ordered`. **evidence/ordered-36.txt** holds the 288 raw PASS lines from the full rerun of the 36 grid counts with the new order. The programs inside the three ZIPs are unchanged and keep the earlier sort, so a run with --original is compared with `cover` and can differ in visit counts on another standard library.
+
 The original 40-row evidence is in **SquareMath-40-log.txt**. The complete results table is **Lower-bounds.csv**. It contains 15 equalities, 23 non-strict lower bounds and 2 strict lower bounds. The table uses the historical comparison dates from the archive.
 
 ## Optional geometric replays
@@ -53,9 +59,10 @@ A smoke test covers only one part in 64 for 30, 137 and 354. With --cross, it co
 ## Where the records are
 
 - **evidence/v2/** contains the new full logs, sample output, performance comparisons and restart tests. See **checkers/NOTES.md** for the arithmetic and test design. The previous checker sources in evidence/v2 are for comparison only.
+- **evidence/ordered-36.txt** holds 288 raw PASS lines of the current grid checkers. The records in evidence/v2 and evidence/remaining-21.txt were made before the segment order was fixed and agree with the archived counts.
 - **evidence/remaining-21.txt** holds 168 raw PASS lines from version 1. **evidence/run-21.log** is the version 1 run timeline. The CPU column there is cumulative for completed parts across overlapping jobs.
 - **evidence/Integers-30-58.txt** and **evidence/FiveBounds-replay.txt** come from the earlier discovery ZIP. Only 38 and 43 use the latter as their strongest bound.
 - Within **Turbo-packing-extended.zip**, the first 14 equalities are in seven/proofs/logs. Side 33 is in repair33/direct/logs. Each equality has a first and a second log.
-- **expected.json** records starting counts, visits and maximum depths in that order. The area entries record only the number of angular regions. **SHA256SUMS** covers the distributed files except the manifest itself.
+- **expected.json** records starting counts, visits and maximum depths in that order. For the 36 grid counts, `cover` holds the archived counts and `ordered` the counts of the current checkers. The area entries record only the number of angular regions. **SHA256SUMS** covers the distributed files except the manifest itself.
 
 The three original ZIPs are unchanged. Their proofs, attribution, source files, alternative certificates and weaker results remain available. GPT-6.3 Astra did the work.

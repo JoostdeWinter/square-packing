@@ -41,7 +41,7 @@ def audit_files(dest):
         assert n not in checked and digest((HERE/n).read_bytes())==h, 'Changed file '+n
         checked.add(n)
     assert set(BUNDLES)|{'check40.py','Lower-bounds.csv','expected.json','accounting.py','checkers/line.cpp','checkers/repeat.cpp','checkers/replay.cpp'} <= checked
-    assert {'evidence/remaining-21.txt','evidence/FiveBounds-replay.txt','evidence/Integers-30-58.txt'} <= checked
+    assert {'evidence/remaining-21.txt','evidence/ordered-36.txt','evidence/FiveBounds-replay.txt','evidence/Integers-30-58.txt'} <= checked
     print('SHA-256 OK for',len(checked),'package files.',flush=True)
     for name,prefix in BUNDLES.items():
         # Verify the internal manifest in memory. Only materialize files
@@ -255,8 +255,23 @@ def audit(dest,compare=False):
             assert roots==32*len(range(j,((k-1)*u//2)**2,stride)) and 0<=dep<=54
             data.append([roots,v,dep])
         assert reduced(data)==c['cross']
+    # Current grid checkers. Their rows are sorted by left end and then by right end,
+    # so the visit counts no longer depend on the standard library's sort.
+    grid={n for n in cases if cases[n]['type'] in ('line','repeat')}
+    assert grid==EXACT|REMAINING and all(('ordered' in cases[n])==(n in grid) for n in cases)
+    seen=defaultdict(dict)
+    for s in (HERE/'evidence/ordered-36.txt').read_text().splitlines():
+        n,j=int(s.split()[1]),int(s.split()[3])
+        assert n in grid and j not in seen[n]
+        seen[n][j]=check_receipt(s,cases[n],j,8)
+    assert set(seen)==grid
+    for n in grid:
+        c=cases[n]
+        assert set(seen[n])==set(range(8)) and reduced(seen[n].values())==c['ordered']
+        assert c['ordered'][0]==c['cover'][0] and c['ordered'][2]==c['cover'][2]
     print('All 49 v2 records match. Primary checks at 137, 189, 354 and both splits of the second check at 354.')
     print('The 168 additional receipts for 21 counts agree with the original roots, visits and maximum depths.')
+    print('The 288 receipts of the 36 grid counts with the fixed segment order agree with the ordered counts.')
     print('AUDIT OK. All 40 selected endpoints, exact budgets, source hashes and stored counts agree.')
     print('15 equalities, 23 non-strict inequalities, 2 strict inequalities. Second traversals recorded for 17 counts.')
     if compare:print('Reference comparison OK. All 36 grid budgets agree. Both area inputs match byte for byte.')
@@ -444,6 +459,8 @@ def replay(dest,cases,manifest,a):
                     say('SMOKE ONLY',n,'part 0 of',PARTS,'(roots, visits, depth)',row)
                 elif len(rows)==(1 if n in (38,43) else PARTS):
                     expected=cases[n][label]
+                    if label=='cover' and not a.original and 'ordered' in cases[n]:
+                        expected=cases[n]['ordered']
                     actual=reduced(rows.values())
                     assert actual==[v or 0 for v in expected],(n,actual,expected)
                     completed+=1
