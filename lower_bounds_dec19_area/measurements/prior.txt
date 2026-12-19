@@ -1,0 +1,38 @@
+AUDIT PASS 32 area certificates
+Progress 274/2688 angular roots checked
+PASS s(327) > 1825173/100000, 84 intervals, 2864345 leaves, adjusted margin 0.000741625891
+Progress 1158/2688 angular roots checked
+PASS s(336) > 9249/500, 84 intervals, 5613573 leaves, adjusted margin 2.52635734e-09
+PASS s(341) > 4659/250, 84 intervals, 2628550 leaves, adjusted margin 2.5732628e-09
+PASS s(374) > 9749/500, 84 intervals, 2473613 leaves, adjusted margin 0.00134640105
+PASS s(332) > 18389/1000, 84 intervals, 1720383 leaves, adjusted margin 0.0013280008
+PASS s(338) > 18551/1000, 84 intervals, 1689155 leaves, adjusted margin 0.00135200088
+PASS s(337) > 4631/250, 84 intervals, 1555334 leaves, adjusted margin 0.00134800091
+PASS s(330) > 2292/125, 84 intervals, 1646975 leaves, adjusted margin 2.29236634e-09
+PASS s(335) > 1847/100, 84 intervals, 3893191 leaves, adjusted margin 0.000560997798
+PASS s(328) > 457/25, 84 intervals, 2648769 leaves, adjusted margin 0.000951200764
+PASS s(339) > 9289/500, 84 intervals, 1536631 leaves, adjusted margin 0.00121634681
+PASS s(340) > 9303/500, 84 intervals, 3353954 leaves, adjusted margin 2.58084604e-09
+PASS s(326) > 56951/3125, 84 intervals, 3641445 leaves, adjusted margin 0.000417598304
+PASS s(350) > 188713/10000, 84 intervals, 3419062 leaves, adjusted margin 0.0010500008
+Progress 2195/2688 angular roots checked
+PASS s(334) > 18443/1000, 84 intervals, 1905077 leaves, adjusted margin 0.001336001
+PASS s(325) > 909843/50000, 84 intervals, 3080307 leaves, adjusted margin 0.000501465584
+PASS s(371) > 9711/500, 84 intervals, 3995070 leaves, adjusted margin 2.78486437e-09
+PASS s(343) > 3737/200, 84 intervals, 3050807 leaves, adjusted margin 0.0013046861
+PASS s(331) > 18361/1000, 84 intervals, 1753476 leaves, adjusted margin 0.00106006462
+PASS s(348) > 18819/1000, 84 intervals, 2311121 leaves, adjusted margin 0.00137460098
+PASS s(344) > 2339/125, 84 intervals, 2288698 leaves, adjusted margin 0.00133391243
+PASS s(373) > 19473/1000, 84 intervals, 2436607 leaves, adjusted margin 0.00126774288
+PASS s(455) > 859/40, 84 intervals, 5316092 leaves, adjusted margin 0.00120780456
+PASS s(349) > 3769/200, 84 intervals, 2233519 leaves, adjusted margin 0.00139600087
+PASS s(329) > 18307/1000, 84 intervals, 1989905 leaves, adjusted margin 0.00126268815
+PASS s(333) > 9209/500, 84 intervals, 5209666 leaves, adjusted margin 2.41182701e-09
+PASS s(347) > 2349/125, 84 intervals, 3904098 leaves, adjusted margin 0.00134774773
+PASS s(346) > 3753/200, 84 intervals, 4321732 leaves, adjusted margin 0.00136670086
+PASS s(407) > 20327/1000, 84 intervals, 5035906 leaves, adjusted margin 0.00073568489
+PASS s(345) > 18739/1000, 84 intervals, 2560252 leaves, adjusted margin 0.00126799983
+PASS s(414) > 10251/500, 84 intervals, 3158008 leaves, adjusted margin 0.00119101832
+PASS s(342) > 18659/1000, 84 intervals, 1719037 leaves, adjusted margin 0.000741640778
+COMPLETE 32 area proofs and 0 supporting line proofs.
+93.51 wall seconds, 707.57 CPU seconds (0.19655 CPU hours)

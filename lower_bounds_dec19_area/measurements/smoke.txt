@@ -1,0 +1,7 @@
+PASS rejected unaffordable, incomplete, duplicate, negative and asymmetric schedules.
+PASS UBSan and matching record at n=388, root 3
+PASS UBSan and matching record at n=362, root 11
+PASS UBSan and matching record at n=426, root 35
+PASS UBSan and matching record at n=628, root 7
+PASS UBSan and matching record at n=731, root 75
+PASS rejected a one-cell input with zero mass credit and no allowance.

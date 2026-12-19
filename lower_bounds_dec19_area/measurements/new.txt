@@ -1,0 +1,69 @@
+AUDIT PASS 57 area certificates
+Progress 163/4788 angular roots checked
+Progress 736/4788 angular roots checked
+Progress 1646/4788 angular roots checked
+PASS s(378) > 196023/10000, 84 intervals, 1844775 leaves, adjusted margin 0.001644301
+PASS s(386) > 99011/5000, 84 intervals, 1228096 leaves, adjusted margin 0.00160190101
+PASS s(389) > 99389/5000, 84 intervals, 1780292 leaves, adjusted margin 0.00126484317
+PASS s(411) > 25533/1250, 84 intervals, 2173936 leaves, adjusted margin 0.00112213517
+PASS s(431) > 52269/2500, 84 intervals, 2850737 leaves, adjusted margin 0.00106168346
+PASS s(416) > 51371/2500, 84 intervals, 1853501 leaves, adjusted margin 0.00137280115
+PASS s(387) > 7931/400, 84 intervals, 1131790 leaves, adjusted margin 0.00160605105
+Progress 2484/4788 angular roots checked
+PASS s(388) > 198527/10000, 84 intervals, 1071493 leaves, adjusted margin 0.001610201
+PASS s(413) > 204753/10000, 84 intervals, 1719402 leaves, adjusted margin 0.00136290108
+PASS s(409) > 101887/5000, 84 intervals, 2489741 leaves, adjusted margin 0.000838451064
+PASS s(408) > 25441/1250, 84 intervals, 2354517 leaves, adjusted margin 0.000836401123
+PASS s(417) > 205727/10000, 84 intervals, 1670791 leaves, adjusted margin 0.00137610116
+PASS s(372) > 97243/5000, 84 intervals, 1633013 leaves, adjusted margin 0.0016182008
+PASS s(412) > 51127/2500, 84 intervals, 1817070 leaves, adjusted margin 0.00106448861
+PASS s(415) > 205241/10000, 84 intervals, 1651365 leaves, adjusted margin 0.0013695012
+PASS s(420) > 41291/2000, 84 intervals, 1067433 leaves, adjusted margin 0.00138600097
+PASS s(385) > 19777/1000, 84 intervals, 1068493 leaves, adjusted margin 0.00159775096
+PASS s(377) > 24471/1250, 84 intervals, 1554264 leaves, adjusted margin 0.00163995109
+PASS s(368) > 38691/2000, 84 intervals, 3551206 leaves, adjusted margin 0.000521885459
+PASS s(370) > 48493/2500, 84 intervals, 2151992 leaves, adjusted margin 0.00114374505
+PASS s(382) > 197041/10000, 84 intervals, 2181223 leaves, adjusted margin 0.00158374317
+PASS s(381) > 196787/10000, 84 intervals, 1631173 leaves, adjusted margin 0.0015811511
+PASS s(404) > 50629/2500, 84 intervals, 4051497 leaves, adjusted margin 0.000757668211
+PASS s(384) > 197547/10000, 84 intervals, 3607398 leaves, adjusted margin 0.00146965528
+PASS s(369) > 96857/5000, 84 intervals, 3726410 leaves, adjusted margin 0.000819492967
+PASS s(403) > 202269/10000, 84 intervals, 4089975 leaves, adjusted margin 0.000647310493
+PASS s(379) > 98139/5000, 84 intervals, 1496133 leaves, adjusted margin 0.00164865103
+Progress 3672/4788 angular roots checked
+PASS s(375) > 24407/1250, 84 intervals, 1498531 leaves, adjusted margin 0.00163125099
+PASS s(380) > 49133/2500, 84 intervals, 1740382 leaves, adjusted margin 0.00139906647
+PASS s(430) > 208837/10000, 84 intervals, 1974369 leaves, adjusted margin 0.000930482449
+PASS s(423) > 10359/500, 84 intervals, 1607655 leaves, adjusted margin 0.00139590117
+PASS s(418) > 20597/1000, 84 intervals, 2018672 leaves, adjusted margin 0.00137940111
+PASS s(390) > 19903/1000, 84 intervals, 2017812 leaves, adjusted margin 0.00161850073
+PASS s(428) > 13024/625, 84 intervals, 2529216 leaves, adjusted margin 0.00151940118
+PASS s(383) > 98647/5000, 84 intervals, 2988784 leaves, adjusted margin 0.00158945114
+PASS s(419) > 206213/10000, 84 intervals, 1632347 leaves, adjusted margin 0.00132894668
+PASS s(365) > 192647/10000, 84 intervals, 4069123 leaves, adjusted margin 0.000397859398
+PASS s(367) > 193197/10000, 84 intervals, 5090579 leaves, adjusted margin 0.000669480079
+PASS s(424) > 103711/5000, 84 intervals, 2134612 leaves, adjusted margin 0.00135669538
+PASS s(406) > 203009/10000, 84 intervals, 2861722 leaves, adjusted margin 0.000771401026
+PASS s(410) > 204019/10000, 84 intervals, 3476875 leaves, adjusted margin 0.00077933816
+PASS s(363) > 192127/10000, 84 intervals, 2847911 leaves, adjusted margin 0.000677667723
+PASS s(402) > 101011/5000, 84 intervals, 3958767 leaves, adjusted margin 0.00063119262
+PASS s(405) > 202763/10000, 84 intervals, 3772466 leaves, adjusted margin 0.000537178417
+Progress 4382/4788 angular roots checked
+PASS s(422) > 206939/10000, 84 intervals, 1329488 leaves, adjusted margin 0.00139260098
+PASS s(366) > 96453/5000, 84 intervals, 4994939 leaves, adjusted margin 0.000451113508
+PASS s(362) > 191867/10000, 84 intervals, 3746067 leaves, adjusted margin 6.86308401e-05
+PASS s(401) > 100887/5000, 84 intervals, 4664359 leaves, adjusted margin 0.000318490517
+PASS s(628) > 12587/500, 84 intervals, 7573001 leaves, adjusted margin 0.000156875341
+PASS s(364) > 192387/10000, 84 intervals, 2686553 leaves, adjusted margin 0.000730501526
+PASS s(427) > 208143/10000, 84 intervals, 2868423 leaves, adjusted margin 0.00121938139
+PASS s(429) > 208597/10000, 84 intervals, 5344968 leaves, adjusted margin 0.000897430982
+PASS s(421) > 206697/10000, 84 intervals, 1219975 leaves, adjusted margin 0.00128990969
+PASS s(731) > 5429/200, 84 intervals, 16479778 leaves, adjusted margin 0.000584598045
+PASS s(376) > 24439/1250, 84 intervals, 1727605 leaves, adjusted margin 0.00135924512
+PASS s(425) > 103831/5000, 84 intervals, 2703714 leaves, adjusted margin 0.00087281957
+PASS s(426) > 207903/10000, 84 intervals, 3537438 leaves, adjusted margin 0.000924031813
+PASS s(629) >= s(628) > 12587/500 by deletion.
+PASS s(732) >= s(731) > 5429/200 by deletion.
+PASS s(733) >= s(731) > 5429/200 by deletion.
+COMPLETE 57 area proofs and 0 supporting line proofs.
+188.88 wall seconds, 1439.09 CPU seconds (0.39975 CPU hours)

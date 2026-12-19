@@ -1,0 +1,12 @@
+628 120563480 -> 24671988 visits. Fast margin 0.0031375067763496794
+731 199287978 -> 49754451 visits. Fast margin 0.011691960871559557
+554 original timed probes across 89 boards
+bounds visits 932188947 -> 551404036
+bounds lowest fast margin 0.00137261677918311 at n = 362
+prior visits 396621579 -> 326569769
+prior lowest fast margin 4.5836308125212195e-08 at n = 330
+new estimated original geometry 4877.03 CPU seconds, 22.3 minutes on eight workers under original scheduling
+all area estimated original geometry 6784.0 CPU seconds, 26.24 minutes on eight workers under original scheduling
+628 estimated original 579.23 CPU seconds
+731 estimated original 931.22 CPU seconds
+PASS all archived fast area receipts. Geometry has not been rerun by this script.

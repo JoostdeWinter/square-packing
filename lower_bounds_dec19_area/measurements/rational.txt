@@ -1,0 +1,4 @@
+PASS 55295 rational clips including 10370 near zero and 47412 positive bounds.
+normalized slope   15490 clips   14547 positive estimates
+one side   11715 clips   10255 positive estimates
+two sides   28090 clips   22610 positive estimates

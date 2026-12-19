@@ -1,0 +1,12 @@
+AUDIT PASS 1 area certificates
+Progress 1/84 angular roots checked
+Progress 3/84 angular roots checked
+Progress 11/84 angular roots checked
+Progress 20/84 angular roots checked
+Progress 30/84 angular roots checked
+Progress 42/84 angular roots checked
+Progress 55/84 angular roots checked
+Progress 71/84 angular roots checked
+PASS s(731) > 5429/200, 84 intervals, 27420071 leaves, 5 bins charged, margin 0.0116919609
+COMPLETE 1 area proofs and 0 supporting line proofs.
+291.34 wall seconds, 257.89 CPU seconds (0.07164 CPU hours)

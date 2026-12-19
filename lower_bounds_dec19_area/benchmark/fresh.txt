@@ -1,0 +1,64 @@
+AUDIT PASS 57 area certificates
+PASS s(378) > 196023/10000, 84 intervals, 2633006 leaves, 0 bins charged, margin 0.03288602
+PASS s(416) > 51371/2500, 84 intervals, 2607834 leaves, 0 bins charged, margin 0.027456023
+PASS s(428) > 13024/625, 84 intervals, 4232414 leaves, 0 bins charged, margin 0.0303880235
+PASS s(389) > 99389/5000, 84 intervals, 2559780 leaves, 2 bins charged, margin 0.0252968633
+PASS s(380) > 49133/2500, 84 intervals, 2736119 leaves, 1 bins charged, margin 0.0279813293
+PASS s(386) > 99011/5000, 84 intervals, 1712106 leaves, 0 bins charged, margin 0.0320380203
+PASS s(415) > 205241/10000, 84 intervals, 2325041 leaves, 0 bins charged, margin 0.027390024
+PASS s(372) > 97243/5000, 84 intervals, 2316576 leaves, 0 bins charged, margin 0.0323640159
+PASS s(422) > 206939/10000, 84 intervals, 1824500 leaves, 0 bins charged, margin 0.0278520196
+PASS s(419) > 206213/10000, 84 intervals, 2647369 leaves, 1 bins charged, margin 0.0265789335
+PASS s(387) > 7931/400, 84 intervals, 1597677 leaves, 0 bins charged, margin 0.0321210211
+PASS s(417) > 205727/10000, 84 intervals, 2337274 leaves, 0 bins charged, margin 0.0275220231
+PASS s(731) > 5429/200, 84 intervals, 27420071 leaves, 5 bins charged, margin 0.0116919609
+PASS s(370) > 48493/2500, 84 intervals, 2953025 leaves, 0 bins charged, margin 0.0228749009
+PASS s(376) > 24439/1250, 84 intervals, 6347128 leaves, 1 bins charged, margin 0.0271849024
+PASS s(431) > 52269/2500, 84 intervals, 4263411 leaves, 0 bins charged, margin 0.0212336693
+PASS s(421) > 206697/10000, 84 intervals, 2380560 leaves, 1 bins charged, margin 0.0257981939
+PASS s(381) > 196787/10000, 84 intervals, 2335211 leaves, 0 bins charged, margin 0.0316230219
+PASS s(412) > 51127/2500, 84 intervals, 3578197 leaves, 4 bins charged, margin 0.0212897722
+PASS s(375) > 24407/1250, 84 intervals, 2155449 leaves, 0 bins charged, margin 0.0326250199
+PASS s(418) > 20597/1000, 84 intervals, 2767530 leaves, 0 bins charged, margin 0.0275880223
+PASS s(377) > 24471/1250, 84 intervals, 2261631 leaves, 0 bins charged, margin 0.0327990218
+PASS s(379) > 98139/5000, 84 intervals, 2237251 leaves, 0 bins charged, margin 0.0329730205
+PASS s(385) > 19777/1000, 84 intervals, 1479681 leaves, 0 bins charged, margin 0.0319550192
+PASS s(423) > 10359/500, 84 intervals, 2194158 leaves, 0 bins charged, margin 0.0279180234
+PASS s(429) > 208597/10000, 84 intervals, 9136295 leaves, 1 bins charged, margin 0.0179486196
+PASS s(382) > 197041/10000, 84 intervals, 3278162 leaves, 1 bins charged, margin 0.0316748633
+PASS s(383) > 98647/5000, 84 intervals, 4525594 leaves, 0 bins charged, margin 0.0317890227
+PASS s(365) > 192647/10000, 84 intervals, 8481798 leaves, 6 bins charged, margin 0.00795718793
+PASS s(404) > 50629/2500, 84 intervals, 6943043 leaves, 3 bins charged, margin 0.0151533642
+PASS s(409) > 101887/5000, 84 intervals, 3409035 leaves, 0 bins charged, margin 0.0167690213
+PASS s(427) > 208143/10000, 84 intervals, 5925777 leaves, 1 bins charged, margin 0.0243876278
+PASS s(411) > 25533/1250, 84 intervals, 3992717 leaves, 2 bins charged, margin 0.0224427035
+PASS s(388) > 198527/10000, 84 intervals, 1628309 leaves, 0 bins charged, margin 0.0322040201
+PASS s(390) > 19903/1000, 84 intervals, 2776164 leaves, 0 bins charged, margin 0.0323700146
+PASS s(420) > 41291/2000, 84 intervals, 1502669 leaves, 0 bins charged, margin 0.0277200194
+PASS s(369) > 96857/5000, 84 intervals, 5504525 leaves, 3 bins charged, margin 0.0163898593
+PASS s(413) > 204753/10000, 84 intervals, 2507967 leaves, 0 bins charged, margin 0.0272580217
+PASS s(430) > 208837/10000, 84 intervals, 2818534 leaves, 1 bins charged, margin 0.018609649
+PASS s(424) > 103711/5000, 84 intervals, 2991117 leaves, 1 bins charged, margin 0.0271339075
+PASS s(364) > 192387/10000, 84 intervals, 6645687 leaves, 3 bins charged, margin 0.0146100305
+PASS s(368) > 38691/2000, 84 intervals, 6178132 leaves, 4 bins charged, margin 0.0104377092
+PASS s(363) > 192127/10000, 84 intervals, 5424728 leaves, 2 bins charged, margin 0.0135533545
+PASS s(408) > 25441/1250, 84 intervals, 3297848 leaves, 0 bins charged, margin 0.0167280225
+PASS s(403) > 202269/10000, 84 intervals, 7618240 leaves, 3 bins charged, margin 0.0129462098
+PASS s(362) > 191867/10000, 84 intervals, 7432443 leaves, 2 bins charged, margin 0.00137261678
+PASS s(366) > 96453/5000, 84 intervals, 8441576 leaves, 5 bins charged, margin 0.00902227014
+PASS s(406) > 203009/10000, 84 intervals, 4460438 leaves, 0 bins charged, margin 0.0154280205
+PASS s(426) > 207903/10000, 84 intervals, 15078038 leaves, 2 bins charged, margin 0.0184806363
+PASS s(425) > 103831/5000, 84 intervals, 9058591 leaves, 4 bins charged, margin 0.0174563914
+PASS s(402) > 101011/5000, 84 intervals, 7303998 leaves, 3 bins charged, margin 0.0126238524
+PASS s(367) > 193197/10000, 84 intervals, 7750107 leaves, 3 bins charged, margin 0.0133896016
+PASS s(410) > 204019/10000, 84 intervals, 6028335 leaves, 9 bins charged, margin 0.0155867632
+PASS s(628) > 12587/500, 84 intervals, 13145637 leaves, 13 bins charged, margin 0.00313750678
+PASS s(384) > 197547/10000, 84 intervals, 5992998 leaves, 3 bins charged, margin 0.0293931055
+PASS s(401) > 100887/5000, 84 intervals, 10008738 leaves, 8 bins charged, margin 0.00636981032
+PASS s(405) > 202763/10000, 84 intervals, 6623341 leaves, 5 bins charged, margin 0.0107435683
+410.38 wall seconds, 2874.20 CPU seconds (0.79839 CPU hours)
+PASS s(629) >= s(628) > 12587/500 by deletion.
+PASS s(732) >= s(731) > 5429/200 by deletion.
+PASS s(733) >= s(731) > 5429/200 by deletion.
+COMPLETE 57 area proofs and 0 supporting line proofs.
+410.38 wall seconds, 2874.20 CPU seconds (0.79839 CPU hours)

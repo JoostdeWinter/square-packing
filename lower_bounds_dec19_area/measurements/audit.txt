@@ -1,0 +1,6 @@
+426   visits 36606031 -> 6280749   paid ticks 8253407152676   margin 0.000924031813088
+628   visits 24671988 -> 13521271   paid ticks 3579561068712   margin 0.000156875340944
+731   visits 49754451 -> 29278647   paid ticks 3436228783019   margin 0.000584598044771
+bounds   57 schedules   551404036 -> 291606271 visits   minimum margin 6.86308401016e-05 at 362
+prior   32 schedules   326569769 -> 169919870 visits   minimum margin 2.29236633958e-09 at 330
+PASS 89 exact budgets and 7476 archived v2 roots. Geometry is checked separately by replay.py.

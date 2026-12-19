@@ -1,0 +1,6 @@
+AUDIT PASS 4 area certificates
+PASS s(389) > 99389/5000, 84 intervals, 3105316 leaves, 2 bins charged, margin 0.0254499068
+PASS s(431) > 52269/2500, 84 intervals, 5008815 leaves, 0 bins charged, margin 0.0212336693
+PASS s(367) > 193197/10000, 84 intervals, 11694064 leaves, 3 bins charged, margin 0.0133901567
+PASS s(401) > 100887/5000, 84 intervals, 15509024 leaves, 8 bins charged, margin 0.00637165061
+COMPLETE 4 area proofs and 0 supporting line proofs.
