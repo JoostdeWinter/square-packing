@@ -1,0 +1,81 @@
+Workers 2
+PASS 89 file digests
+PASS 14 endpoints, gains and empty areas
+PASS 10 <= k <= 31. Largest k(k-L) = 0.946 at k=22, using the cited premises.
+For k >= 32 run contraction.py and read Sections 2 through 8.
+PASS board. Sigma = 2197817169088645079/312500000000000000 H = 1175961869/1000000000 J(29) = 1213506207533991391/39062500000000000
+PASS 833 > 28.96767  e 3233/473596  margin 0.0001474932  endpoint waste 6.1259052289
+PASS 892 > 29.96988  e 502/88465  margin 0.0001243613  endpoint waste 6.1937072144
+PASS 953 > 30.97177  e 941/196176  margin 7.0846e-05  endpoint waste 6.2505369329
+PASS 891 > 29.93855  e 1229/113088  margin 0.0002926666  endpoint waste 5.3167761025
+PASS 952 > 30.94244  e 5756/611845  margin 0.0001775007  endpoint waste 5.4345931536
+PASS uniform coefficient k-14 from 32 forward differences 237403929730755176979405987/1953125000000000000000000 379184646127290682423143/3906250000000000000000 396150796565207/19531250000000
+PASS 8 deletions, s > k - (7/8)/k for k >= 32
+PASS 9 deletions, s > k - (7/4)/k for k >= 32
+PASS contraction arithmetic
+PASS literal 833 > 28.96767 unused budget 0.0001575845
+PASS literal 892 > 29.96988 unused budget 0.0001317721
+PASS literal 953 > 30.97177 unused budget 7.6448e-05
+PASS literal 891 > 29.93855 unused budget 0.0003090748
+PASS literal 952 > 30.94244 unused budget 0.0001898116
+PASS 316 budget. 264 exceptions, 469 cells, 183 groups.
+T 1000000800 exact mass 1579997153574/5 deduct 811092 margin 54966/5 ticks
+PASS 188 > 13.9523 all 84 roots, 3605389 leaves
+PASS 135 > 11.8965 all 84 roots, 3370246 leaves
+PASS 161 > 12.9434 all 84 roots, 3046150 leaves
+PASS 136 > 11.933 all 84 roots, 2871127 leaves
+PASS 160 > 12.9095 all 84 roots, 2845419 leaves
+PASS 112 > 10.8743 all 84 roots, 1815014 leaves
+PASS 113 > 10.915 all 84 roots, 1597412 leaves
+PASS 187 > 13.907 all 84 roots, 1223736 leaves
+PASS 316 > 17.975, 60543 regions, 10092381 fresh leaf checks
+PASS 14 endpoints using #1331 as cited. Time 95.26 s
+PASS second 316 geometry, 337242 roots, 22949404 fresh leaf checks
+Second geometry 85.66 s
+PASS: decoded all 53,130 horizontal + 53,130 transposed vertical segment rates and 529 pixels against R50Board, including the outer rails.
+PASS: directed chain is the frame, 152 flat fillers; 2746 strictly oriented triangles, all 1452 vertices in the phase square; 1152 independent geometric events per face keep one strict sign on its relative interior for every 0<t<=1/32. No sampling as a sign test.
+PASS: face 84, origin (45,65), all three vertex and three polarized edge inequalities over the full turn interval; 041d5c801501b6e5fdc68fa1b04348b3359d29fda05b0c2d185811c257f033a2
+nine direct seed integrals incl. top and right boundary panels; outside / unit 149052182830911354921/312500000000000000 walls / unit 44 core / unit 1 b37e4d478391ff14d541af61e7b5c3dd676e26b5d420131a6ca77a0d2e5ddcb6
+PASS rejection of negative control
+cap_inc_narrow 5d057744073d3d48770d04ed500104364dbf40e905cb064762223f0b8733714a 824 closed angular bands, 17464490 exact arrangement vertices; zero negative prices
+low 4a89420af6e68f82356ddd1eb1b7aadd5ae0a1e2d47e2e4b5a9e3d207c9f676c 192 closed angular bands, 1430830 exact arrangement vertices; zero negative prices
+high 2d25cb5cfde8e8f01396b6205c20a87c6b551b9c5392c60b4438c7247c63227e 181 closed angular bands, 2204210 exact arrangement vertices; zero negative prices
+PASS range 2421 3228 controls 807 fitted 9645947 exact restored 344812 sha256 ab412ead40b3c7ed7e43fda14ced911bf3028257504f03daf41d08d3e5653bff
+PASS range 4035 4842 controls 807 fitted 9676673 exact restored 352561 sha256 f93142894e219a54c0a23789427c5f936eeca80454c8ec1fe6faf0a263711b4e
+PASS range 3228 4035 controls 807 fitted 9672163 exact restored 372644 sha256 33d17908299723b7582515ecf536411e1590ce38a8701ffa9348935e55aaeb05
+PASS range 4842 5649 controls 807 fitted 9672383 exact restored 345426 sha256 d97bcc1ba40396cbce806ccd7ac4525691b316d6333c4838ee8a597054445fc2
+PASS range 1614 2421 controls 807 fitted 9587673 exact restored 150622 sha256 312b19c7ee00019448366ae588993f71e3de253cb9b78ea684662f942f45ce7e
+PASS range 807 1614 controls 807 fitted 9656702 exact restored 308434 sha256 c0ea9047ec4321a2ebc167c8da90f3fb0f806380710c2ff96459dbf5fad7d11f
+PASS range 0 807 controls 807 fitted 9628714 exact restored 278143 sha256 f00412fb59bf4945e7e5e413615800c38a8d871804e27ae58e05258b38076a1f
+wide_low checked stage 0 remaining origin-intervals 96192
+wide_low checked stage 1 remaining origin-intervals 46896
+wide_low checked stage 2 remaining origin-intervals 23416
+wide_low checked stage 3 remaining origin-intervals 13604
+wide_low checked stage 4 remaining origin-intervals 1204
+wide_low checked stage 5 remaining origin-intervals 0
+DIRECT VERIFIED wide_low 1/32 1/8 5733a423b3190f83772e4c36de079f1886c9a4ef2475f72009cc5c57a9d3d8ee {'cap': 2511, 'charts': 1072, 'origins': 471274, 'boxes': 41243783, 'failed': 90656} UBSAN rerun False
+Partition verified wide_low 380618 final origins. Repricing follows.
+direct_sharp checked stage 0 remaining origin-intervals 12190
+direct_sharp checked stage 1 remaining origin-intervals 4564
+Upright: 48,400 one-sided corner prices of 12,100 phase rectangles; min 5000000000000000000 over unit 5000000000000000000 ties 820
+PASS: all 5649 physical controls; 67540255 fitted addresses, 1688506375 Bernstein ranks; 2152642 exact recomputations; SHA256 0129c26f5e2b59ccdbf811d4c1d67a298122844e768e52525feed9eed3964f67
+direct_sharp checked stage 2 remaining origin-intervals 2096
+direct_sharp checked stage 3 remaining origin-intervals 88
+direct_sharp checked stage 4 remaining origin-intervals 0
+DIRECT VERIFIED direct_sharp 1/8 167/512 88eb953ad8f2839e1b59411ddc620b2ed5e73154f4a148d4d6195651b6dac165 {'cap': 6804, 'charts': 568, 'origins': 636750, 'boxes': 14559011, 'failed': 9469} UBSAN rerun False
+Partition verified direct_sharp 627281 final origins. Repricing follows.
+wide_high checked stage 0 remaining origin-intervals 580
+wide_high checked stage 1 remaining origin-intervals 172
+wide_high checked stage 2 remaining origin-intervals 236
+wide_high checked stage 3 remaining origin-intervals 280
+wide_high checked stage 4 remaining origin-intervals 136
+wide_high checked stage 5 remaining origin-intervals 272
+wide_high checked stage 6 remaining origin-intervals 168
+wide_high checked stage 7 remaining origin-intervals 0
+DIRECT VERIFIED wide_high 167/512 207106781187/500000000000 308cb25210078dc619d09bb1e82ac97bd352a9fc481b9001067b027e127a6ec3 {'cap': 31899, 'charts': 546, 'origins': 282431, 'boxes': 6063865, 'failed': 922} UBSAN rerun False
+Partition verified wide_high 281509 final origins. Repricing follows.
+PASS positive-angle geometry 1289408 final origins, 53955892 boxes, zero holes
+PASS side 23 covering and seed prices, 213.42 seconds.
+PASS reference included. Family transfer and new deductions are written proofs.
+COMPLETE 394.41 s
+EXIT 0 TIME 395 s

@@ -12,6 +12,19 @@ $$
 
 For eight deletions the empty area exceeds 6.1 for k at least 10, 49/8 for k at least 29 and 25/4 for k at least 31. With nine deletions it exceeds 11/2 for k at least 32. The proof of the five largest new endpoints and the infinite range depends on Poojan Vachharajani's side-23 calculation and its periodic extension. The other nine new endpoints stand independently of that calculation.
 
+## Fast replay of everything
+
+`verify.py` checks all 14 bounds with faster programs. Run it from this folder after `python3 -B get_base.py`. It needs g++ with C++17, and for `--all` also NumPy on Linux.
+
+```sh
+python3 -B verify.py
+python3 -B verify.py --all --cross
+```
+
+The first command checks the tables, the file digests, the contraction arithmetic and the continuous geometry for the nine direct bounds. It uses the side-23 result of #1331 as cited. The second command also runs the second geometry program for 316 and a fresh side-23 computation. Add `--n 188` or `--n 112 316 953` to check selected endpoints, `--reference` for the side-23 computation alone, `--jobs 2` to limit the workers, `--portable` to omit `-march=native` and `--sanitize` to add undefined-behavior checks. Only a final COMPLETE line means that the selected checks passed. FAST.md explains what the faster programs change and what they recompute. On a second Linux machine with two workers the second command took about 6 minutes, and every result line agreed with `receipts/fast.log`. Its output is `receipts/fast-second.log`.
+
+The sections below give the original commands.
+
 ## Quick arithmetic checks
 
 Run these commands from this folder with Python 3.10 or later. Keep assertions enabled. These commands use the standard library. The first downloads Poojan Vachharajani's reference files from his pinned commit into `base/` and checks their SHA-256. The others audit file integrity, the tables, integer grid construction, saved receipts, center groups and exact contraction arithmetic. They skip geometric coverage.
@@ -61,9 +74,9 @@ Read `base/REPLAY.md` for the expected final line. The proof uses the family tra
 
 The area proofs took about 63 seconds with six workers here. The line runs used about 136 and 1,697 CPU seconds. The reference replay used 17 minutes elapsed and about 89 CPU minutes. Hardware and compiler choices change timings. Detailed outputs are under `receipts/`. The second line run records each nonoverlapping part. Its compiled source, data and thresholds agree byte for byte with the inputs in the driver. Its different partitions test the implementation while retaining the same interpolation lemma.
 
-## Faster replays
+## Faster replays of the original programs
 
-The folder `rerun/` holds faster versions of the two longest commands. Run them from this folder after `get_base.py`.
+The folder `rerun/` holds faster versions of the two longest original commands. Run them from this folder after `get_base.py`.
 
 ```sh
 python3 -B rerun/cross_fast.py --jobs 2
