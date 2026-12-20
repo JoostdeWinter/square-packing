@@ -10,6 +10,10 @@ The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof tha
 
 The folder [s94_proof](s94_proof/) holds a candidate computer-assisted proof that s(94) = 10: ninety-four unit squares do not fit in any square of side less than ten. Removing six tiles from the 10 × 10 grid gives the matching packing. Start with the five-page note, [NOTE.pdf](s94_proof/NOTE.pdf). The checker `check.py` is plain Python with no other packages and takes about two minutes. `tests/run_tests.py` confirms that twelve weakened or damaged certificates are rejected. The line weights started from the side-14 data in Poojan Vachharajani's [square-packing-proofs](https://doi.org/10.5281/zenodo.25241146) and were reoptimized for n = 94. The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
+## A short check of s(31) = 6
+
+The equality s(31) = 6 is a result of wlo2 ([issue 1132](https://github.com/jlevy/squares/issues/1132) of the Squares Project, [wlo2/s31-exact-proof](https://github.com/wlo2/s31-exact-proof)). The folder [s31_chords_dec20](s31_chords_dec20/) holds a second computation for its lower bound. It starts from wlo2's marks and starting table and runs a different and much smaller search, which closes all 273 classes in a few minutes. Start with [README.md](s31_chords_dec20/README.md) and [PROOF.md](s31_chords_dec20/PROOF.md). The marks are Wolfram Bentz's, the set-up and the band rule are wlo2's, and the arc-pair rule comes from Mira Cult's 18-square proof. [SOURCES.md](s31_chords_dec20/SOURCES.md) gives the credit in detail. wlo2's input files are downloaded by `get_data.py` and are not stored here. The argument and its code have had no independent review yet. The check and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
 ## Packings
 
 Packings of n unit squares in a square, each with a smaller side than the value listed by [the Squares Project](https://squaremath.org/) on the date shown.

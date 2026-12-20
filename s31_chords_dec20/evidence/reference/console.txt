@@ -1,0 +1,286 @@
+PASS 528 vacancy pairs, 18 fixed, 273 classes. All masks agree.
+Intel(R) Xeon(R) Processor @ 2.30GHz g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 ['-std=c++17', '-O3', '-ffp-contract=off', '-march=native', '-mprefer-vector-width=512']
+PASS 273 classes, including 18 fixed by reflection
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+cover of t in [0, 5/12]: PASS {'pieces': 30, 'sweeps': 4, 'strips': 26, 'first': ['0', '1/256', 'sweep'], 'failed': []}
+Bernstein tests 4380 subdivisions 0
+CLOSED COVER AT SIDE 6 PROVED (marks 33, modified: drop [] shift [])
+PASS 2112 initial polygons. Implications, contradictions, nearest-mark splits 221738 9450 42716
+Initialization certificates took 0.980 CPU seconds
+  1/273  class  10  PASS    1578 terminals  5.223s search
+  2/273  class   7  PASS    1990 terminals  6.270s search
+  3/273  class  11  PASS    1344 terminals  4.580s search
+  4/273  class  62  PASS    1289 terminals  3.694s search
+  5/273  class  14  PASS    1413 terminals  3.254s search
+  6/273  class  51  PASS    1861 terminals  3.631s search
+  7/273  class   6  PASS    1738 terminals  3.318s search
+  8/273  class  72  PASS    1141 terminals  3.147s search
+  9/273  class 213  PASS    1573 terminals  2.899s search
+ 10/273  class 258  PASS     879 terminals  2.950s search
+ 11/273  class  65  PASS    1478 terminals  2.486s search
+ 12/273  class   8  PASS     909 terminals  2.810s search
+ 13/273  class 212  PASS    1415 terminals  2.666s search
+ 14/273  class   1  PASS     945 terminals  2.459s search
+ 15/273  class 162  PASS    1163 terminals  2.396s search
+ 16/273  class 222  PASS    1006 terminals  2.384s search
+ 17/273  class 252  PASS     785 terminals  2.249s search
+ 18/273  class 147  PASS     813 terminals  2.252s search
+ 19/273  class 150  PASS    1075 terminals  1.925s search
+ 20/273  class   9  PASS     787 terminals  2.210s search
+ 21/273  class 131  PASS    1172 terminals  2.045s search
+ 22/273  class 231  PASS     803 terminals  2.099s search
+ 23/273  class  54  PASS     866 terminals  1.980s search
+ 24/273  class 201  PASS     633 terminals  2.061s search
+ 25/273  class 262  PASS     701 terminals  2.020s search
+ 26/273  class  32  PASS     583 terminals  1.990s search
+ 27/273  class 259  PASS    1179 terminals  1.902s search
+ 28/273  class  55  PASS     886 terminals  2.031s search
+ 29/273  class   2  PASS     624 terminals  1.928s search
+ 30/273  class 132  PASS     641 terminals  1.832s search
+ 31/273  class 189  PASS    1171 terminals  1.850s search
+ 32/273  class  18  PASS     605 terminals  1.764s search
+ 33/273  class 261  PASS    1002 terminals  1.879s search
+ 34/273  class 135  PASS     615 terminals  1.827s search
+ 35/273  class 114  PASS     944 terminals  1.936s search
+ 36/273  class  52  PASS     864 terminals  1.813s search
+ 37/273  class 101  PASS     539 terminals  1.794s search
+ 38/273  class 216  PASS    1000 terminals  2.100s search
+ 39/273  class 207  PASS     942 terminals  1.711s search
+ 40/273  class 246  PASS     891 terminals  1.807s search
+ 41/273  class 217  PASS     573 terminals  1.768s search
+ 42/273  class 240  PASS     866 terminals  1.659s search
+ 43/273  class 156  PASS     615 terminals  1.683s search
+ 44/273  class 264  PASS     486 terminals  1.687s search
+ 45/273  class 165  PASS     557 terminals  1.716s search
+ 46/273  class 208  PASS     815 terminals  1.687s search
+ 47/273  class 126  PASS     649 terminals  1.685s search
+ 48/273  class   4  PASS     529 terminals  2.207s search
+ 49/273  class  15  PASS     764 terminals  1.786s search
+ 50/273  class 225  PASS     512 terminals  2.047s search
+ 51/273  class  75  PASS     655 terminals  1.700s search
+ 52/273  class   3  PASS     487 terminals  2.432s search
+ 53/273  class  56  PASS     754 terminals  1.933s search
+ 54/273  class 177  PASS     481 terminals  1.961s search
+ 55/273  class 159  PASS     509 terminals  1.975s search
+ 56/273  class 214  PASS     525 terminals  1.692s search
+ 57/273  class  39  PASS     523 terminals  1.804s search
+ 58/273  class  25  PASS     477 terminals  1.686s search
+ 59/273  class  36  PASS     345 terminals  1.780s search
+ 60/273  class 234  PASS     475 terminals  1.333s search
+ 61/273  class 136  PASS     493 terminals  1.449s search
+ 62/273  class 219  PASS     473 terminals  1.754s search
+ 63/273  class  47  PASS     481 terminals  1.383s search
+ 64/273  class 134  PASS     467 terminals  1.541s search
+ 65/273  class 193  PASS     467 terminals  1.467s search
+ 66/273  class  66  PASS     467 terminals  1.336s search
+ 67/273  class 117  PASS     385 terminals  1.447s search
+ 68/273  class  42  PASS     404 terminals  1.298s search
+ 69/273  class 171  PASS     637 terminals  1.278s search
+ 70/273  class 108  PASS     397 terminals  1.374s search
+ 71/273  class  19  PASS     389 terminals  1.421s search
+ 72/273  class  88  PASS     389 terminals  1.300s search
+ 73/273  class 104  PASS     389 terminals  1.341s search
+ 74/273  class  59  PASS     429 terminals  1.608s search
+ 75/273  class  46  PASS     463 terminals  1.277s search
+ 76/273  class  67  PASS     441 terminals  1.297s search
+ 77/273  class 125  PASS     475 terminals  1.244s search
+ 78/273  class  35  PASS     383 terminals  1.259s search
+ 79/273  class  91  PASS     358 terminals  1.220s search
+ 80/273  class 204  PASS     392 terminals  1.203s search
+ 81/273  class 133  PASS     399 terminals  1.487s search
+ 82/273  class 184  PASS     463 terminals  1.156s search
+ 83/273  class 271  PASS     362 terminals  1.333s search
+ 84/273  class 215  PASS     564 terminals  1.103s search
+ 85/273  class 220  PASS     389 terminals  1.192s search
+ 86/273  class  82  PASS     383 terminals  1.077s search
+ 87/273  class  53  PASS     401 terminals  1.123s search
+ 88/273  class  48  PASS     345 terminals  1.145s search
+ 89/273  class 172  PASS     389 terminals  1.109s search
+ 90/273  class  76  PASS     633 terminals  1.182s search
+ 91/273  class 128  PASS     688 terminals  1.036s search
+ 92/273  class 141  PASS     399 terminals  1.018s search
+ 93/273  class 190  PASS     683 terminals  1.074s search
+ 94/273  class  90  PASS     345 terminals  1.286s search
+ 95/273  class  29  PASS     398 terminals  1.110s search
+ 96/273  class 255  PASS     321 terminals  1.133s search
+ 97/273  class 153  PASS     587 terminals  1.035s search
+ 98/273  class 228  PASS     373 terminals  1.121s search
+ 99/273  class  16  PASS     357 terminals  1.139s search
+100/273  class  69  PASS     325 terminals  1.354s search
+101/273  class 105  PASS     295 terminals  1.133s search
+102/273  class 180  PASS     308 terminals  1.272s search
+103/273  class   0  PASS     343 terminals  1.119s search
+104/273  class 210  PASS     389 terminals  1.139s search
+105/273  class 218  PASS     605 terminals  1.051s search
+106/273  class 244  PASS     307 terminals  1.109s search
+107/273  class 138  PASS     345 terminals  0.935s search
+108/273  class 270  PASS     278 terminals  1.209s search
+109/273  class 249  PASS     297 terminals  1.041s search
+110/273  class 181  PASS     359 terminals  1.017s search
+111/273  class 243  PASS     335 terminals  1.099s search
+112/273  class 247  PASS     603 terminals  1.030s search
+113/273  class 151  PASS     277 terminals  0.990s search
+114/273  class  60  PASS     605 terminals  1.017s search
+115/273  class 226  PASS     365 terminals  1.064s search
+116/273  class  49  PASS     313 terminals  1.006s search
+117/273  class 144  PASS     297 terminals  0.952s search
+118/273  class  96  PASS     569 terminals  0.949s search
+119/273  class 194  PASS     301 terminals  1.107s search
+120/273  class  26  PASS     320 terminals  0.965s search
+121/273  class 127  PASS     387 terminals  0.961s search
+122/273  class 272  PASS     613 terminals  0.991s search
+123/273  class 250  PASS     545 terminals  0.976s search
+124/273  class 192  PASS     323 terminals  0.978s search
+125/273  class  92  PASS     303 terminals  1.027s search
+126/273  class  45  PASS     383 terminals  1.006s search
+127/273  class 183  PASS     275 terminals  0.980s search
+128/273  class  50  PASS     299 terminals  1.241s search
+129/273  class  63  PASS     329 terminals  1.406s search
+130/273  class  28  PASS     298 terminals  1.238s search
+131/273  class  27  PASS     315 terminals  1.097s search
+132/273  class 267  PASS     301 terminals  0.949s search
+133/273  class 145  PASS     619 terminals  0.937s search
+134/273  class  87  PASS     297 terminals  0.992s search
+135/273  class 154  PASS     521 terminals  0.897s search
+136/273  class  58  PASS     511 terminals  0.943s search
+137/273  class  24  PASS     499 terminals  0.960s search
+138/273  class  64  PASS     319 terminals  0.967s search
+139/273  class 248  PASS     153 terminals  1.068s search
+140/273  class 241  PASS     327 terminals  0.939s search
+141/273  class 122  PASS     523 terminals  0.872s search
+142/273  class  81  PASS     365 terminals  0.903s search
+143/273  class 124  PASS     519 terminals  1.102s search
+144/273  class 102  PASS     601 terminals  0.951s search
+145/273  class 185  PASS     503 terminals  0.896s search
+146/273  class 195  PASS     497 terminals  0.859s search
+147/273  class  70  PASS     527 terminals  0.888s search
+148/273  class 160  PASS     493 terminals  0.878s search
+149/273  class  37  PASS     547 terminals  0.899s search
+150/273  class 178  PASS     311 terminals  0.867s search
+151/273  class 191  PASS     539 terminals  0.895s search
+152/273  class 152  PASS     493 terminals  0.896s search
+153/273  class  97  PASS     291 terminals  0.923s search
+154/273  class 129  PASS     267 terminals  0.908s search
+155/273  class 157  PASS     493 terminals  0.872s search
+156/273  class 205  PASS     505 terminals  0.889s search
+157/273  class 118  PASS     257 terminals  0.937s search
+158/273  class  95  PASS     257 terminals  0.966s search
+159/273  class  13  PASS     279 terminals  0.902s search
+160/273  class  99  PASS     523 terminals  0.772s search
+161/273  class 235  PASS     463 terminals  1.178s search
+162/273  class 106  PASS     231 terminals  0.872s search
+163/273  class 256  PASS     481 terminals  0.920s search
+164/273  class  71  PASS     301 terminals  0.902s search
+165/273  class 166  PASS     137 terminals  0.998s search
+166/273  class 176  PASS     471 terminals  0.799s search
+167/273  class 179  PASS     473 terminals  0.956s search
+168/273  class 170  PASS     243 terminals  0.776s search
+169/273  class 229  PASS     255 terminals  0.902s search
+170/273  class 111  PASS     213 terminals  0.784s search
+171/273  class 227  PASS     265 terminals  0.824s search
+172/273  class 143  PASS     413 terminals  1.058s search
+173/273  class 251  PASS     233 terminals  0.822s search
+174/273  class 209  PASS     479 terminals  0.928s search
+175/273  class 268  PASS     451 terminals  0.810s search
+176/273  class 139  PASS     307 terminals  0.737s search
+177/273  class  20  PASS     389 terminals  0.845s search
+178/273  class 242  PASS     273 terminals  0.897s search
+179/273  class  73  PASS     387 terminals  0.803s search
+180/273  class  77  PASS     392 terminals  0.969s search
+181/273  class  89  PASS     407 terminals  0.786s search
+182/273  class 265  PASS     425 terminals  0.803s search
+183/273  class 130  PASS     401 terminals  0.685s search
+184/273  class  43  PASS     417 terminals  0.818s search
+185/273  class 187  PASS     395 terminals  0.749s search
+186/273  class 211  PASS     233 terminals  0.718s search
+187/273  class 115  PASS     438 terminals  1.148s search
+188/273  class 123  PASS     283 terminals  0.683s search
+189/273  class 148  PASS     375 terminals  1.089s search
+190/273  class 239  PASS     269 terminals  0.750s search
+191/273  class 260  PASS     265 terminals  0.752s search
+192/273  class  83  PASS     217 terminals  0.785s search
+193/273  class  33  PASS     217 terminals  0.722s search
+194/273  class 161  PASS     399 terminals  0.880s search
+195/273  class 223  PASS     413 terminals  0.808s search
+196/273  class  44  PASS     377 terminals  0.954s search
+197/273  class 202  PASS     393 terminals  0.830s search
+198/273  class 163  PASS     403 terminals  0.777s search
+199/273  class  57  PASS     255 terminals  0.755s search
+200/273  class 238  PASS     365 terminals  0.676s search
+201/273  class 167  PASS     353 terminals  0.762s search
+202/273  class  23  PASS     164 terminals  0.692s search
+203/273  class 155  PASS     337 terminals  0.694s search
+204/273  class 110  PASS     325 terminals  0.693s search
+205/273  class 109  PASS     215 terminals  0.675s search
+206/273  class 119  PASS     353 terminals  0.671s search
+207/273  class 253  PASS     213 terminals  0.702s search
+208/273  class  84  PASS     191 terminals  0.686s search
+209/273  class  98  PASS     359 terminals  0.648s search
+210/273  class 199  PASS     387 terminals  0.637s search
+211/273  class  40  PASS     391 terminals  0.673s search
+212/273  class 198  PASS     171 terminals  0.655s search
+213/273  class 224  PASS     351 terminals  0.679s search
+214/273  class 196  PASS     325 terminals  0.653s search
+215/273  class  74  PASS     327 terminals  0.730s search
+216/273  class 206  PASS     325 terminals  0.672s search
+217/273  class  85  PASS     368 terminals  0.619s search
+218/273  class 232  PASS     347 terminals  0.656s search
+219/273  class 142  PASS     311 terminals  0.607s search
+220/273  class 116  PASS     341 terminals  0.643s search
+221/273  class 230  PASS     329 terminals  0.678s search
+222/273  class 112  PASS     313 terminals  0.597s search
+223/273  class  86  PASS     351 terminals  0.600s search
+224/273  class 182  PASS     363 terminals  0.597s search
+225/273  class 186  PASS     349 terminals  0.617s search
+226/273  class 158  PASS     301 terminals  0.697s search
+227/273  class 263  PASS     317 terminals  0.621s search
+228/273  class 237  PASS     348 terminals  0.606s search
+229/273  class 113  PASS     299 terminals  0.609s search
+230/273  class  80  PASS     139 terminals  0.620s search
+231/273  class 175  PASS     273 terminals  0.591s search
+232/273  class  31  PASS     157 terminals  0.627s search
+233/273  class 169  PASS     153 terminals  0.585s search
+234/273  class  61  PASS     285 terminals  0.564s search
+235/273  class  41  PASS     309 terminals  0.605s search
+236/273  class 140  PASS     287 terminals  0.557s search
+237/273  class   5  PASS     289 terminals  0.551s search
+238/273  class 164  PASS     317 terminals  0.603s search
+239/273  class 146  PASS     283 terminals  0.548s search
+240/273  class 203  PASS     299 terminals  0.575s search
+241/273  class  34  PASS     275 terminals  0.564s search
+242/273  class 103  PASS     179 terminals  0.556s search
+243/273  class 168  PASS     155 terminals  0.572s search
+244/273  class 149  PASS     185 terminals  0.570s search
+245/273  class 221  PASS     289 terminals  0.545s search
+246/273  class 236  PASS     269 terminals  0.773s search
+247/273  class 200  PASS     267 terminals  0.542s search
+248/273  class  94  PASS     279 terminals  0.552s search
+249/273  class 233  PASS     251 terminals  0.571s search
+250/273  class  79  PASS     146 terminals  0.532s search
+251/273  class 269  PASS     261 terminals  0.586s search
+252/273  class 254  PASS     255 terminals  0.542s search
+253/273  class 257  PASS     249 terminals  0.513s search
+254/273  class  22  PASS     137 terminals  0.645s search
+255/273  class 188  PASS     245 terminals  0.484s search
+256/273  class 174  PASS     131 terminals  0.574s search
+257/273  class 100  PASS     261 terminals  0.465s search
+258/273  class 245  PASS     255 terminals  0.475s search
+259/273  class 173  PASS     241 terminals  0.484s search
+260/273  class 121  PASS     245 terminals  0.438s search
+261/273  class  12  PASS     261 terminals  0.457s search
+262/273  class 266  PASS     155 terminals  0.504s search
+263/273  class 120  PASS     209 terminals  0.396s search
+264/273  class 197  PASS     125 terminals  0.466s search
+265/273  class  21  PASS     228 terminals  0.407s search
+266/273  class 107  PASS     161 terminals  0.357s search
+267/273  class  78  PASS     171 terminals  0.343s search
+268/273  class  38  PASS     157 terminals  0.340s search
+269/273  class  30  PASS      83 terminals  0.287s search
+270/273  class  93  PASS      89 terminals  0.283s search
+271/273  class 137  PASS     115 terminals  0.238s search
+272/273  class  17  PASS     105 terminals  0.261s search
+273/273  class  68  PASS      29 terminals  0.241s search
+FULL PASS 273 classes {'nodes': 19820, 'line_nodes': 17067, 'bisections': 694, 'sides': 90342, 'terminals': 127123, 'central': 17067, 'empty_tile': 62718, 'sweep': 11524, 'empty_side': 35814, 'empty_central': 0, 'empty_bisection': 0, 'stalled': 0, 'failed': 0, 'sources': 1506230}
+Overall {'wall_s': 170.207906, 'cpu_s': 332.523954} Geometry {'wall_s': 164.036442, 'cpu_s': 326.405886} Largest Linux worker KiB 23292

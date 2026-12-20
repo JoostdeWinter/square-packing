@@ -1,0 +1,21 @@
+1. Random packings
+default build
+  seed 11: packings 500 500 500 500 (skipped 0), states 28000, tile checks 525210, contained 525210, cuts 162556
+  pairs with gap below 1e-5: 12722, below 1e-4: 12832. polygon updates 1310800, five-chord trims 627, cover misses 0
+  PASS 0 violations
+all planes (-DPLAIN)
+  seed 12: packings 250 250 250 250 (skipped 0), states 14000, tile checks 262836, contained 262836, cuts 81320
+  pairs with gap below 1e-5: 6444, below 1e-4: 6500. polygon updates 659672, five-chord trims 361, cover misses 0
+  PASS 0 violations
+2. Planted errors, 400 packings each (FAIL means the error was noticed)
+  pair distance too large by 0.05%: FAIL 15 violations
+  larger of the two endpoint supports: FAIL 22925 violations
+  wall margin too large by 0.0003: FAIL 10236 violations
+  last exit of an edge in place of the first: FAIL 23294 violations
+  chord depth too large by 0.0003: PASS 0 violations
+3. Chord depths
+  27065 angles in 64 bins: every chord at depth h[k] has length at least 1
+  h[k] + 2 already gives a shorter chord in 64 of 64 bins, and no wall margin exceeds the half-width
+Random packings: PASS
+Planted errors noticed: 4 of 5 | not noticed: ['chord depth too large by 0.0003']
+Chord depths: PASS

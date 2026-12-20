@@ -1,0 +1,75 @@
+{
+  "jobs": 2,
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-ffp-contract=off",
+    "-march=native",
+    "-mprefer-vector-width=512"
+  ],
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "source": {
+    "check.cc": "d13544ecfe5900533784a3a3a2e1cd680e9c5c1e854ad45c181afc120f5f524f",
+    "verify.py": "6f3587838544373aedc52827b9ac2e82729d701954fb2cddb20a5ebe55f37f20",
+    "start.py": "3d96c8c7c24c4cbd6d5d7da3a7a759a81339ed7cc1ae58da314bdb03540c29fd",
+    "controls.cc": "3b4c7ca49240c674847fe55da3eec7f8f20c1a7fae04880329141ec93338187e",
+    "schedule.csv": "24ed0b6239f2811ce2c639aa66df0b20cc7863bb54ad97c53f7656efd36cb4c3"
+  },
+  "input_sha256": {
+    "classes.csv": "ad47ca604ff56c9da7d566150ea797940f7ed854e7c84bdc8362c59ecbc74028",
+    "initial-64": "55f320de1f4df00e8f85deaaad067c9ef65cccc5b9d520ad743a3bac59a01526",
+    "cert-64": "7d0d3eed29947bcf3590333b8ecfffd2680e5455007fefa5556f3603c2d94176",
+    "cover6.py": "ce83884ff3a49c97eaaa1a8cad69cddbe841898ceb2527a340e9f051a4dcdd8c"
+  },
+  "build": {
+    "wall_s": 4.055194,
+    "cpu_s": 4.010015
+  },
+  "controls": "PASS 273 classes, including 18 fixed by reflection\nPASS 25 feasible centres retained through propagation and four line restrictions\nPASS strict chord bounds, tied endpoints and one-unit overlap\nPASS rational exit, boundary segment and empty polygon",
+  "control_time": {
+    "wall_s": 0.075915,
+    "cpu_s": 0.073358
+  },
+  "cover_log": "cover of t in [0, 5/12]: PASS {'pieces': 30, 'sweeps': 4, 'strips': 26, 'first': ['0', '1/256', 'sweep'], 'failed': []}\nBernstein tests 4380 subdivisions 0\nCLOSED COVER AT SIDE 6 PROVED (marks 33, modified: drop [] shift [])",
+  "cover": {
+    "wall_s": 1.019696,
+    "cpu_s": 1.018141
+  },
+  "initial_log": "PASS 2112 initial polygons. Implications, contradictions, nearest-mark splits 221738 9450 42716\nInitialization certificates took 0.980 CPU seconds",
+  "initial": {
+    "wall_s": 1.004151,
+    "cpu_s": 1.002906
+  },
+  "geometry": {
+    "wall_s": 164.036442,
+    "cpu_s": 326.405886
+  },
+  "classes": 273,
+  "scope": "FULL",
+  "totals": {
+    "nodes": 19820,
+    "line_nodes": 17067,
+    "bisections": 694,
+    "sides": 90342,
+    "terminals": 127123,
+    "central": 17067,
+    "empty_tile": 62718,
+    "sweep": 11524,
+    "empty_side": 35814,
+    "empty_central": 0,
+    "empty_bisection": 0,
+    "stalled": 0,
+    "failed": 0,
+    "sources": 1506230
+  },
+  "max_depth": 18,
+  "peak_single_worker_kib": 23292,
+  "search_seconds": 322.930013,
+  "overall": {
+    "wall_s": 170.207906,
+    "cpu_s": 332.523954
+  }
+}

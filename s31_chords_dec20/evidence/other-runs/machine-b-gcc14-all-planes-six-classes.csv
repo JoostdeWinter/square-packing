@@ -1,0 +1,7 @@
+status,class_id,mask,mirror,child_rounds,root_rounds,mode,penalty,nodes,central,sides,other_terminals,empty_tile,sweep,depth,stalled,failed,search_seconds,root_seconds,sources,threshold,line_nodes,bisections,empty_side,empty_central,empty_bisection,peak_kib,terminals
+PASS,68,1ffdffdff,16,6,13,7,110,4,4,24,25,18,3,2,0,0,0.91672,0.402801,1054,0,4,0,4,0,0,18148,29
+PASS,93,1fff7dfff,16,6,10,3719,65,14,14,69,75,47,9,3,0,0,1.336193,0.379179,1306,3000,14,0,19,0,0,18148,89
+PASS,121,1fffd7fff,16,4,10,3589,100,35,35,186,210,129,23,5,0,0,1.920015,0.292567,2138,8000,35,0,58,0,0,18148,245
+PASS,139,1fffedfff,-1,6,10,3719,65,42,42,216,265,144,31,5,0,0,3.220646,0.302143,3655,3000,42,0,90,0,0,18148,307
+PASS,228,1fffffcff,-1,5,11,3733,65,63,48,254,325,167,40,5,0,0,5.083775,0.354347,5320,6000,48,0,118,0,0,18148,373
+PASS,253,1ffffffaf,-1,6,10,3719,65,26,26,161,187,118,18,3,0,0,3.373711,0.304243,3090,3000,26,0,51,0,0,18148,213
