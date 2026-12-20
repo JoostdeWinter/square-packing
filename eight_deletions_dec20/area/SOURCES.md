@@ -1,0 +1,9 @@
+# Density grids and checker
+
+The eight seeds are from Joost de Winter's [December 18 witnesses](https://github.com/JoostdeWinter/square-packing/tree/3448143e457743a5b486c3044a58e2d1711e08dc/lower_bounds_dec18/witnesses), reported in [#1325](https://github.com/jlevy/squares/issues/1325). Each source filename appears in the final column of bounds.csv. The seed and derived files are named after the tile count in seed/ and data/. Use rebuild.py for the exact knot map, density rounding and symmetry copies.
+
+The area tests use the work of Joost de Winter, [Hakan Karakuş](https://github.com/Hakkush-07/square-packing) and [Hiroaki Hosono](https://github.com/wand125/square-packing). The C++ files and supporting proof notes follow the local SquareMath-32-Lower-Bounds calculation, which extended de Winter's December 16 and 18 verifiers. That version shares some clipping calculations across translations, generates the angle tree in the program, and includes optional rules for charging deficits. See also [#1344](https://github.com/jlevy/squares/issues/1344).
+
+The new certificates use rule 0 only. Every tile must receive unit mass. The construction increases the side, redistributes cell masses, and restores small amounts at the diagonal and sometimes near a wall. The two optional rules in the proof notes helped locate problem poses during the search. The final verifier rejects any deficit. Each receipt in logs/ concatenates the original angular records in order, with a single end marker. The fresh runs in ../receipts/ repeat the geometry from the integer inputs, first in a portable build and then with undefined-behavior checks.
+
+The original notices in ../credits/ include the de Winter MIT license, Karakuş Apache 2.0 and CC BY 4.0 texts, and the Hosono, Park and Squares Project notices. The historical provenance note and source comments refer to the layout of older releases.

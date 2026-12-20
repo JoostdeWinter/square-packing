@@ -1,0 +1,4 @@
+PASS 316 budget. 264 exceptions, 469 cells, 183 groups.
+T 1000000800 exact mass 1579997153574/5 deduct 811092 margin 54966/5 ticks
+PASS main roots 60543 nodes 19935078 max depth 50
+PASS s(316) > 17.975

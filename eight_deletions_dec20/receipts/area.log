@@ -1,0 +1,14 @@
+AUDIT PASS 8 area certificates
+PASS s(113) > 10.915, 84 intervals, 1597412 leaves, 0 bins charged, margin 0.000120001609
+PASS s(112) > 10.8743, 84 intervals, 1815014 leaves, 0 bins charged, margin 0.000440001534
+PASS s(187) > 13.907, 84 intervals, 1223736 leaves, 0 bins charged, margin 0.000680002182
+PASS s(161) > 12.9434, 84 intervals, 3046150 leaves, 0 bins charged, margin 0.000200001998
+PASS s(136) > 11.933, 84 intervals, 2871127 leaves, 0 bins charged, margin 7.20017914e-05
+PASS s(160) > 12.9095, 84 intervals, 2845419 leaves, 0 bins charged, margin 0.000280001911
+PASS s(135) > 11.8965, 84 intervals, 3370246 leaves, 0 bins charged, margin 0.000160001714
+PASS s(188) > 13.9523, 84 intervals, 3605389 leaves, 0 bins charged, margin 0.000400002192
+COMPLETE 8 area proofs.
+
+real	1m2.627s
+user	4m12.592s
+sys	0m0.860s

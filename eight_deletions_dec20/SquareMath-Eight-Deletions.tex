@@ -1,0 +1,372 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype,xcolor,tikz,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{143251}
+\definecolor{green}{HTML}{006957}
+\definecolor{warm}{HTML}{AC4216}
+\definecolor{ice}{HTML}{E8F4F1}
+\hypersetup{colorlinks=true,urlcolor=green,linkcolor=green,pdftitle={Fourteen strict lower bounds for packing unit squares},pdfauthor={Joost de Winter}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Square packing\quad / \quad Eight and nine deletions}
+\fancyhead[R]{\small\sffamily\color{green}Research draft\quad 20 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}Proposed results for independent review}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus .6pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\hd}[1]{\par{\color{green}\sffamily\bfseries #1}\enspace}
+\newcommand{\sect}[1]{\section{\texorpdfstring{\color{ink}\sffamily #1}{#1}}}
+\newcommand{\nextsect}[1]{\clearpage\sect{#1}}
+\newcommand{\iss}[1]{\href{https://github.com/jlevy/squares/issues/#1}{\##1}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\alertbox}[1]{\par\smallskip{\setlength{\fboxsep}{9pt}\colorbox{ice}{\parbox{\dimexpr\linewidth-18pt\relax}{#1}}}\par\smallskip}
+\newcommand{\dd}{\,d}
+\newcommand{\cost}{\mathcal C}
+\linespread{1.07}
+\begin{document}
+{\sffamily\bfseries\color{ink}\fontsize{24}{28}\selectfont
+Fourteen strict lower bounds\\for packing unit squares\par}
+{\small Joost de Winter. GPT-6.3 Astra did the work. The results await independent review.}
+
+Write $s(n)$ for the least side of a square containing $n$ unit squares with disjoint interiors. Rotations are unrestricted. A minimum exists by compactness. Put $n=k^2-d$. Every new entry $L$ below gives $s(n)>L$. The grid gives $s(n)\le k$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{rrr@{\quad}r@{\quad}r@{\quad}r}
+\toprule
+$n$ & $k$ & $d$ & \textbf{New $L$} & Public endpoint & $L^2-n$\\
+\midrule
+112&11&9&\textbf{10.8743}&10.87412341&6.25040049\\
+113&11&8&\textbf{10.915}&10.91448579&6.137225\\
+135&12&9&\textbf{11.8965}&11.89626796&6.52671225\\
+136&12&8&\textbf{11.933}&11.93252826&6.396489\\
+160&13&9&\textbf{12.9095}&12.90910901&6.65519025\\
+161&13&8&\textbf{12.9434}&12.94286418&6.53160356\\
+187&14&9&\textbf{13.907}&13.90579236&6.404649\\
+188&14&8&\textbf{13.9523}&13.95179532&6.66667529\\
+316&18&8&\textbf{17.975}&17.974&7.100625\\
+833&29&8&\textbf{28.96767}&28.9674&6.1259052289\\
+891&30&9&\textbf{29.93855}&29.934959854&5.3167761025\\
+892&30&8&\textbf{29.96988}&29.958600909&6.1937072144\\
+952&31&9&\textbf{30.94244}&30.93787802&5.4345931536\\
+953&31&8&\textbf{30.97177}&30.960449313&6.2505369329\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Public endpoints come from de Winter's \iss{1325} at $n\le188$, \iss{1330} at 316 and 833, and \iss{1290} elsewhere. The new bounds also improve on earlier local results of 17.974963 at 316, 29.96772 at 892, 30.93872 at 952 and 30.97000 at 953. All decimals are exact.}
+
+\alertbox{\textbf{How much can the side shrink after eight deletions?} Combining the new bounds with \iss{1325} and \iss{1330}, for every integer $k\ge10$,
+\[
+ 0\le k-s(k^2-8)<\frac{0.95}{k}.
+\]
+Thus more than $6.1$ units of area must be empty. This increases to $49/8$ for every $k\ge29$ and $25/4$ for every $k\ge31$. Whether the shrinkage is zero remains unresolved by these bounds.}
+
+\hd{Three methods.} Section 1 groups incompatible placements of 316 tiles. Sections 2--8 shorten the middle of Vachharajani's cover (\iss{1331}) and bound the lost mass by tracking chords. Section 9 repairs eight area densities near the corners. The last section combines the results over all grid sizes.
+
+\nextsect{A certificate for 316 squares}
+Let $G=10^9$, $L=17.975$ and $T=1{,}000{,}000{,}800$ ticks. The knots in each coordinate are $i+0.0975j$ for $0\le i\le17$ and $0\le j\le10$, in order. Entry $(i,j)$ of \code{line/lines.txt} assigns a density of ten times that entry in ticks per unit length to horizontal segment $j$ on row $i$. Add transposes. Exact integration gives
+\[
+ \cost=315{,}999{,}430{,}714.8\text{ ticks}.
+\]
+The two geometry programs also print a larger sum rounded up segment by segment. The exact integral is essential to the final comparison.
+
+\hd{Local test.} Reflect the center of a tilted tile to $[1/2,L/2]^2$. Transpose if needed to put the slope of a side in $(0,1]$. The array has both reflections and its transpose is included. Cut each axis of this smaller square at every knot shifted by $\pm1/2$ in its interior. This gives 93 intervals. Use seven slope bands separated at $1/128,1/32,1/16,1/8,1/4,1/2$. For each of the $60{,}543$ regions the first checker proves that a tile receives at least $T$ minus its entry in \code{line/fine}. Only 264 entries are nonzero. The second checker uses the largest debit for the center cell across all slopes. See \code{line/Lines.md} for the continuous inequalities and the two partitions.
+
+\hd{Which deficits can occur together?} Work separately in each of the four physical quadrants. For the two possible coordinate orders of a cell take the largest debit over both orders and all slopes. There are 469 cells of positive debit. The file \code{line/groups} lists 183 sets of cells. Each line starts with a weight followed by the indices $93i+j$ of cells in that set, using indices from zero. For each set, even two points in the same member cell are included in the following test. The greatest distance between any two points in its cells is strictly less than one. This follows by checking the two opposite coordinate differences in each dimension and adding their squared maxima.
+
+The open inscribed disks of two tiles force their centers at least one unit apart. Thus a set can pay for at most one tile. For each cell the sum of the weights of the sets containing it covers its debit. Ties in the choice of cell or quadrant can be settled arbitrarily. The total debit is at most $4(202{,}773)$ ticks. The resulting margin is
+\[
+ 316T-\cost-811{,}092=\mathbf{10{,}993.2}>0 .
+\]
+
+\hd{Contact and strictness.} Use Karakuş's perturbation from \iss{1333}. For an aligned tile with lower left coordinate $a$ on either axis, shift by $-\epsilon$ on that axis if $a-L$ is integral and by $+\epsilon$ otherwise. Turn it by $\epsilon$ about its new center. The nonintegral $L$ ensures all touched walls allow this, since the half-span grows by at most $\epsilon/2$. Turn each already tilted tile slightly to reduce both spans. The finite groups have a strict diameter gap to one, so the debit bound persists for small $\epsilon$ despite possible new overlaps.
+
+For each original pair fix a separating line. Repeatedly shared points as $\epsilon\downarrow0$ must lie on that line. An oblique line has zero charge. At an axis contact a tilted tile withdraws, and two aligned tiles move in the same normal direction since their coordinates differ by one. Thus one withdraws. Dominated convergence for the finite line measure shows the sum of duplicate charges tends to zero, contradicting the positive margin. Hence $s(316)>L$.
+
+\nextsect{The cover and the contraction}
+Use the following result of Poojan Vachharajani, \iss{1331}. For integer $k\ge22$ there is a nonnegative measure $\mu=p\,dx\,dy+\nu$ on $B=[0,k]^2$ such that every closed unit square in $B$ has mass at least one, and
+\[
+ \mu(B)=k^2-\sigma,\qquad
+ \sigma=\frac{2197817169088645079}{312500000000000000}.
+\]
+The second term $\nu$ is supported on horizontal and vertical lines. Both parts have square symmetry. The pinned source computation and the written periodic transfer are in Vachharajani's folder. The script \code{get\_base.py} downloads them into \code{base/}. From here on $k\ge29$.
+
+\hd{Area data.} The density $p$ is constant on unit cells. For $10<x<k-10$ it depends only on $y$, increases from the lower wall in ten steps to one, stays one in the core and decreases symmetrically at the top. Write $A=\int_B p$, let $V$ be the sum of absolute jumps across all internal unit edges and let $S$ be the integral down one such central column. With $r=k-31$ the exact values are
+\begin{align*}
+ A&=\frac{1819128491899484409}{6250000000000000}+34.287901684r+r^2,\\
+ V&=\frac{428685403287138747}{6250000000000000}+3.999999948r,\qquad
+ S=k-13.856049158 .
+\end{align*}
+Adding a unit to the side inserts four wall sections, enlarges a unit-density core and leaves the four corner patterns fixed. Thus $A$ is quadratic and $V$ is affine. Section 6 gives the line data.
+
+\hd{Shorten the middle.} Put $a_0=10.72$. Choose $w>0$ with $2a_0+2w\le k$. Define
+\[
+ h(x)=\max\{0,\min(1,(x-a_0)/w,(k-a_0-x)/w)\},
+ \qquad W=\int h=k-21.44-w.
+\]
+\begin{center}
+\begin{tikzpicture}[x=.416cm,y=1cm,font=\footnotesize\sffamily]
+\fill[ice] (10.72,0)--(14.67,1)--(16.33,1)--(20.28,0)--cycle;
+\draw[ink!40] (0,0)--(31,0);
+\draw[green,very thick] (0,0)--(10.72,0)--(14.67,1)--(16.33,1)--(20.28,0)--(31,0);
+\draw[ink,thin] (10,-.1)--(10,1.15) (21,-.1)--(21,1.15);
+\node at (5,.53){fixed wall pattern}; \node at (26,.53){fixed wall pattern};
+\node[below] at (0,0){$0$};\node[below] at (10.72,0){$10.72$};
+\node[below] at (20.28,0){$20.28$};\node[below] at (31,0){$31$};
+\node[above,green] at (15.5,1){$h=1$};
+\end{tikzpicture}
+
+{\footnotesize Extra contraction for $k=31$, $w=3.95$. The vertical marks are the edges of the central strip.}
+\end{center}
+Take $0<e\le0.015$ and $0<\beta\le0.014$ with
+\begin{equation}
+ \beta>0.0325/w+e(0.13+0.208\beta). \label{guard}
+\end{equation}
+Set $b=\beta e$, $F(x)=(1-b)x-e\int_0^x h$, $\Phi=(F,F)$ and $J(x,y)=F'(x)F'(y)$. Here $F$ is defined on the whole real line, with $h=0$ outside $[0,k]$. The image of $B$ has side $k-eM$, where $M=W+\beta k$. Given a packing on this side and a tile $U$, set $X=\Phi^{-1}(\operatorname{center} U)$ and $P=\Phi^{-1}(U)$. Each coordinate in $P$ lies within $0.708/(1-b-e)<0.72$ of $X$. The next step puts a unit square in $P$.
+
+\nextsect{Fitting a unit tile inside each inverse image}
+Set $H=\max(h(X_x),h(X_y))$. After reflections take the orientation of $U$ in $[0,\pi/4]$. We will use a square $Q$ centered at $X$ of orientation $\theta$ with
+\[
+ c=\cos\theta,\quad s=\sin\theta,\quad a=c-s,\quad B_1=c+s,\quad
+ z=e\,saH,\qquad \phi=\theta+\arctan z .
+\]
+Choose $\theta\in[0,\pi/4]$ so that $\phi$ is the orientation of $U$. This is possible by continuity and the endpoint values. We use $sa<0.208$ and $sa^2<0.13$. For the latter, $t(1-t)^2/(1+t^2)^{3/2}$ at $t=\tan\theta$ is maximized at $1-3t-2t^2=0$, between $0.28077$ and $0.28078$.
+
+\hd{Projections.} In coordinates relative to $X$, double all offsets $(x,y)$ in $Q$. An offset $v$ maps to $(1-b)v-eD_i(v)$, where $D_i(v)=2\int_0^{v/2}h(X_i+u)\dd u$. Test the projection on
+$(c-sz,s+cz)$, a normal scaled by $\sqrt{1+z^2}$. Each quarter turn just permutes or reflects the two profiles, preserving $H$ and the Lipschitz bound, so the argument checks the other three normals as well. We show the doubled projection is strictly less than one even before normalizing.
+
+Both coefficients are nonnegative. By coordinate monotonicity it suffices to check the edge
+\[
+ -a\le y\le B_1,\qquad x=(1-sy)/c .
+\]
+Indeed its endpoints are $(B_1,-a)$ and $(a,B_1)$, and all other points are dominated coordinatewise by an edge point. The uncontracted projection here is $1+z(y-s)/c$.
+
+\hd{Both offsets nonnegative.} Let $\Delta=a/(4w)$. In a coordinate attaining $H$, for $v\ge0$ the integral $D_i(v)$ is at least $\min(v,a)(H-\Delta)_+$. Integrate the first $\min(v,a)/2$ units using the Lipschitz bound $1/w$. If this is the $x$ coordinate, use $x\ge a$ and $c-sz\ge s$. The positive excess over $1-b$ is at most $z-eas(H-\Delta)_+\le eas\Delta<b$. If the $y$ coordinate attains $H$, use $(y-s)/c\le y/B_1$ and $\min(y,a)\ge ay/B_1$. This gives the same upper bound multiplied by $y/B_1$. The last strict inequality follows from (\ref{guard}).
+
+\hd{A negative offset.} For $y=-r$, $0<r\le a$, the uncontracted projection is at most $1-zr/a$. Also $|D_y(-r)|\le r\min(1,H+\Delta)$. Dropping the helpful contraction in $x$ leaves at most
+\[
+ 1-b+\frac r a\{bz+esa\Delta+eacz\}.
+\]
+The braces are at most $e[0.0325/w+e(0.208\beta+0.13)]<b$. If $a=0$ this case is absent. Thus $Q\subset\operatorname{int}P$. In particular the $Q$ are disjoint closed squares and each receives at least one unit of mass.
+
+\nextsect{The area part of the price}
+Let $R$ be $U$ translated to center $X$, without a turn. It lies in $B$ by contraction of distances to each wall. We compare $\int_Q p$ with $\int_P pJ$ through this intermediate tile.
+
+\hd{Step crossings.} For $u\in U$ compare $v=\Phi^{-1}(u)$ and $r=X+u-\Phi(X)$. A nonzero jump across an edge at coordinate $j$ requires $j$ within ten of a wall. If $v_i$ and $r_i$ straddle $j$, the coordinate $X_i$ is within $0.72$ of $j$, so $F$ has slope $1-b$ between $X_i$ and $j$. Thus
+\[
+ r_i-j=u_i-F(j)+b(X_i-j),\qquad |u_i-F(j)|\le\rho=0.708b .
+\]
+Indeed $u_i-F(j)$ has the sign of $v_i-j$. In a crossing $X_i$ and $r_i$ must be on opposite sides, so $|X_i-j|\le0.708$.
+
+Move first from $v$ to $(r_x,v_y)$ and then to $r$. A positive change requires $u_i$ in a strip of width $\rho$ on the lower-density side. The tangential coordinate for the first move is confined in $U$-coordinates to the image of the edge. For the second move allow $\rho$ extra on each end by the same crossing estimate. Along a central strip combine the equal jumps into a single edge, so every endpoint is within ten of a wall in the tangential coordinate. Since edge lengths are at least one and the original $U$ have disjoint interiors, summing gives
+\begin{equation}
+ \sum\left(\int_R p-\int_P pJ\right)\le\rho(1+2\rho)V . \label{step}
+\end{equation}
+
+\hd{Turning a tile.} A turn is needed only if $H>0$. If both coordinates are active, both $Q$ and $R$ lie in the unit-density core. Otherwise take $x$ active, so $p$ depends only on $y$ on the two tiles. The case with $y$ active follows by transposition and reflection.
+
+At angle $u\in(0,\pi/4]$ write $c_u=\cos u$, $s_u=\sin u$. A horizontal cut at vertical offset $v$ has chord length $\ell_u(v)$ and signed horizontal midpoint $m_u(v)$, with
+\[
+ s_uc_u\ell_u(v)=\min\{s_u,((c_u+s_u)/2-|v|)_+\},
+ \qquad |m_u(v)|\le(c_u-s_u)/2 .
+\]
+These follow by intersecting the four edges. The absolute angle derivative of the area above the cut is $\ell_u|m_u|$. Rotate the half-plane backwards in the stationary tile and integrate the normal speed over the chord. The formula integrates across changes of edge by continuity.
+
+For $\theta\le u\le\phi$ the numerator of the chord formula is nondecreasing. Hence $\ell_u(v)\le(1+e)\ell_\phi(v)$ by $\sin\phi\le(1+e)\sin\theta$ when $\theta>0$. There is no turn at zero. Since $\phi-\theta\le esaH$ and $sa^2<0.13$, the change at one level $j$ is bounded by
+\begin{equation}
+ 0.065\,e(1+e)h(X_x)\ell_\phi(j-X_y). \label{rotation}
+\end{equation}
+The chord of $U$ on $F(j)$ has at least this last length $\ell_\phi(j-X_y)$, since the offset from its center is smaller in absolute value.
+
+\nextsect{Adding up chord lengths}
+\hd{Midpoint estimate.} Let $f$ be a nonnegative trapezoid, possibly with curved ramps that are convex on each side, zero outside a bounded interval and of height one. Assume its only downward derivative jumps are at the plateau edges, each at most $q$. For disjoint intervals $I_i$ of lengths at most $\sqrt2$, let $x_i$ be within $r$ of their midpoints. Then
+\begin{equation}
+ \sum_i f(x_i)|I_i|\le \int f+2r+q/2 . \label{mid}
+\end{equation}
+Indeed, replace $f$ by $f_r(x)=\sup_{|d|\le r}f(x+d)$. This extends the plateau by $2r$ with unchanged ramps. On each interval the midpoint value times length is at most the integral for a convex function. An interior downward slope jump $q'$ at $z$ is removed by adding $q'(x-z)_+$. The integral of this hinge minus its midpoint estimate is at most $q'|I_i|^2/8$, by splitting at $z$. Each jump is interior to at most one interval. This proves (\ref{mid}), including a zero-length original plateau.
+
+For (\ref{rotation}) use $f=h\circ F^{-1}$ extended on the line. Its integral is at most $W$ by substitution. On a ramp its derivative is $h'/(1-b-eh)$ evaluated at $F^{-1}$, so the ramps are convex and $q\le1/[w(1-b-e)]$. The midpoint of a physical chord of $U$ is within $1/2$ of $F(X_x)$. At a fixed $F(j)$ the turned tiles are tilted, so their chords have disjoint interiors in length. The absolute jumps of $p$ in one central strip sum to at most two. Apply (\ref{mid}) and include the transposed direction to obtain
+\begin{equation}
+ \sum\left(\int_Qp-\int_Rp\right)
+ \le 0.26(1.015)e(W+1+0.51/w). \label{area}
+\end{equation}
+
+\hd{When can a line chord shorten?} We also need a bound of the opposite kind. At a fixed height with positive chord, for $t=\tan u$ the negative logarithmic derivative of its length satisfies
+\[
+ -\partial_u\log\ell_u(v)
+ \le \frac{(c_u-s_u)(c_u/2+s_u)}{s_uc_u}
+ =\frac{1}{2t}+\frac12-t .
+\]
+On the middle branch the derivative of length is nonnegative. On the sloping branch differentiate the chord formula and use $(c_u+s_u)/2-|v|\le s_u$. The right side decreases. Its value at $\theta$, multiplied by $sa$, is at most $1/2$ since $(1-t)^2(1/2+t)/(1+t^2)\le1/2$ on $[0,1]$. Integration and $1-\exp(-x)\le x$ yield
+\begin{equation}
+ (\ell_\theta(v)-\ell_\phi(v))_+\le \tfrac12 eH\ell_\theta(v). \label{short}
+\end{equation}
+The estimate is immediate when $\theta=0$ or the original chord has zero length. Shortening can only occur near an end of the tile. The resulting midpoint bound will save part of the line mass.
+
+\nextsect{Unused mass on the horizontal and vertical lines}
+\hd{Shortened chords.} When $\ell_\phi(v)<\ell_\theta(v)$, the midpoint at $\theta$ is within $1/4$ of the center in the horizontal coordinate. For a middle chord use $|v|\tan\theta\le as/(2c)\le1/4$. For an end chord the midpoint has absolute value $|a-(c^2-s^2)\ell_\theta|/2$. Its negative extreme inside the absolute value occurs at $\ell_\theta=1/c$, which reduces to the middle case. At the other extreme the later chord must still be on the sloping branch. Subtract the two chord formulas to get
+\[
+ \ell_\theta>\frac{(c_\phi+s_\phi-B_1)/2}{s_\phi c_\phi-sc}
+ =\frac{1}{B_1+c_\phi+s_\phi}.
+\]
+Since $0\le c_\phi+s_\phi-B_1\le\phi-\theta\le es$, this gives
+\[
+ \frac{a-(c^2-s^2)\ell_\theta}{2}
+ \le a(1/4+es/8)\le1/4
+\]
+using $a\le1-s$. This justifies $r=1/4$ in (\ref{mid}) for these chords.
+
+\hd{Line data.} Retain horizontal rows at tenths in $[0,10]\cup[k-10,k]$. Let $w_y(x)$ be the line density on such a row and let $g_y$ be its minimum over the middle strip $10<x<k-10$. The density there repeats with period one. On each tenth segment $j$ of the full row define $w_y^*$ as the minimum over segments with index within 15 of $j$, clipped at the board edges. Thus $w_y^*(x)\le w_y(x')$ whenever $|x-x'|\le1.44$, off a finite set of endpoints. On the central strip $w_y^*\le g_y$ since the window includes a full period. The table gives
+\[
+ G_0=\sum_y g_y=1.175961869,\qquad
+ \sum_y\int_0^k w_y^*(x)\dd x\ge J_0=31+(k-29)G_0 .
+\]
+At $k=29$ the second sum exceeds $31.06575$. Inserting a whole central period adds exactly $G_0$ since the two transition zones are separated and each interior window sees all phases. The transposed data agree.
+
+\hd{A single slice.} We may first consider a strictly separated packing on the target side. Write $P_y,Q_y$ for the horizontal slices at retained $y$. For a nonempty $P_y$, $h(X_y)=0$ and $H=h(X_x)$. The image slice of $U$ is at height $F(y)$, with length $u$ at least $\ell_\phi(y-X_y)$. With $\ell=|Q_y|$ put $l=(\ell-u)_+$. The fundamental theorem of calculus gives
+\[
+ |P_y|-\ell\ \ge\ b|P_y|+e\int_{P_y}h-l .
+\]
+We claim the weighted form
+\begin{equation}
+ \int_{P_y\setminus Q_y}w_y\ge
+ b\int_{P_y} w_y^*+g_y\left(e\int_{P_y}h-l\right).
+ \label{unused}
+\end{equation}
+If $h(X_x)>0$, then $P_y$ lies wholly in the central strip, so use $w_y\ge g_y\ge w_y^*$. The other case requires keeping track of which end of the chord is enlarged.
+
+\nextsect{The total cost and its consequences}
+\hd{Completing (\ref{unused}).} When $h(X_x)=0$ there is no turn and $l=0$. Since $|P_y|<1.44$, the smallest density on $P_y$ suffices to pay the first term out of length $b|P_y|$. If $P_y$ meets the active strip, take the case $X_x\le10.72$ by reflection. The right end $r$ of $P_y$ reaches into that strip. At least $e\int_{P_y}h$ of the unused length lies inside it. Indeed for nonempty $Q_y$ its right endpoint $q$ is at most
+\[
+ X_x+\frac{F(r)-F(X_x)}{1-b}
+ =r-\frac{e}{1-b}\int_{10.72}^r h .
+\]
+The expression on the left is the right endpoint after enlarging $Q$ concentrically by $1/(1-b)$, because $F(y)-F(X_y)=(1-b)(y-X_y)$. Also $r-10.72\ge e\int_{P_y}h$. The same length is available if $Q_y$ is empty. Reserve it first, paying the second term with density at least $g_y$. This proves (\ref{unused}).
+
+Sum (\ref{unused}) over tiles. Unused portions outside the $P_y$ pay both terms there since $b+e<1$ and $h$ is supported in the central strip. For the loss, apply (\ref{short}) and (\ref{mid}) to the disjoint $Q_y$ with $l>0$, with $f=h$, $q=1/w$ and $r=1/4$. Thus $\sum l\le e(W+1/2+1/(2w))/2$ on each row. Including vertical lines, the total unused line mass is at least
+\[
+ 2bJ_0+2eG_0\left[W-\tfrac12(W+1/2+1/(2w))\right].
+\]
+
+\hd{Combining the costs.} The disjoint inverse images give $\sum\int_P pJ\le\int_B pJ$. Here $\int_B p h(x)=WS$ and $\int_B p h(x)h(y)=W^2$. Expanding $J$, using (\ref{step}), (\ref{area}) and subtracting the unused line mass gives
+\begin{align*}
+ n&\le k^2-\sigma-2eC+e^2D,\\
+ C&=\beta(A+J_0)+WS-0.354\beta V-0.13(1.015)(W+1+0.51/w)\\
+ &\hspace{10mm}+G_0[W-\tfrac12(W+1/2+1/(2w))],\\
+ D&=\beta^2 A+2\beta WS+W^2+2(0.708\beta)^2V.
+\end{align*}
+Consequently $2eC-e^2D>d-\sigma$ implies $s(k^2-d)> k-eM$. To see strictness, decrease $e$ slightly so that all tests still hold on a slightly larger board. A packing at the stated endpoint could be made strictly separated there by multiplying center coordinates by the ratio of the sides. Every separating projection and wall distance increases, while tile sizes stay fixed.
+
+\hd{Uniform range.} At $k\ge32$ use $w=4$, $\beta=0.010$ and $e=(d-\sigma)/(2(k-14)M)$ for $8\le d\le7+\lfloor(k-14)/6\rfloor$. Then $eM\le1/12$, so (\ref{guard}) holds even at the largest allowed $e$, bounded by $1/(12M(32))$. The quadratic $24M(C-(k-14)M)-D$ has positive value and positive first and second forward differences at 32. Hence $2eC-e^2D>d-\sigma$ throughout. This gives
+\[
+ \boxed{\displaystyle s(k^2-d)>k-\frac{d-\sigma}{2(k-14)}} .
+\]
+
+\nextsect{Substitution, sources and verification}
+For the five contraction bounds take $e=(k-L)/M$. The last column is a downward bound on $10^6[2eC-e^2D-(d-\sigma)]$. All five rows satisfy (\ref{guard}).
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$ & $k$ & $d$ & $w$ & $\beta$ & $L$ & Margin $\times 10^6$\\
+\midrule
+833 & 29 & 8 & 3.15 & 0.01124 & 28.96767 & 147\\
+892 & 30 & 8 & 3.55 & 0.00993 & 29.96988 & 124\\
+953 & 31 & 8 & 3.95 & 0.00888 & 30.97177 & 70\\
+891 & 30 & 9 & 3.25 & 0.01148 & 29.93855 & 292\\
+952 & 31 & 9 & 3.75 & 0.00995 & 30.94244 & 177\\
+\bottomrule
+\end{tabular}
+\end{center}
+For $k\ge32$ the bound of Section 7 exceeds $k-7/(8k)$ for $d=8$ and $k-7/(4k)$ for $d=9$, by substitution at 32 and monotonicity of $k/(k-14)$. Square these positive sides and add the three finite eight-deletion rows to obtain the two stronger thresholds on page 1. In particular $30.97177^2-953=6.2505369329$.
+
+\hd{Reproduction.} Extract the accompanying archive. The following commands use Python 3.10 or later. The two line runs also need a C++17 compiler with signed 128-bit integers.
+\begin{quote}\ttfamily\small
+python3 -B check316.py --jobs 4\\
+python3 -B check316.py --cross --jobs 4\\
+python3 -B contraction.py
+\end{quote}
+The first two runs check the center groups and use different programs for the interpolation bounds. Both rely on the same reduction. The last checks the table entries and scalar arithmetic, including the three forward differences. It assumes the reference cover. For its full replay follow \code{base/REPLAY.md}. That computation checks one side. The transfer to all $k$ uses Section 3 of \code{base/PROOF.md}.
+
+\hd{Attribution.} The reference is \href{https://github.com/pj-mathematician/square-packing-proofs/tree/e544dcb0c1961ddb24a6e4e19b081b34cacaec2d/k2minus7-family}{Poojan Vachharajani's side-23 certificate} in \iss{1331}. The present proof develops a 19 December draft for J. de Winter on nonuniform contraction. The projection comparison in Section 3 reduces the uniform contraction needed near the walls. Sections 5--7 recover line mass using the motion of the chord endpoints. These steps yield the improved coefficients and finite substitutions.
+
+For 316 we reuse the line density of the separate 19 December compensation draft for J. de Winter, change the tile threshold and local tests, and replace the old budget by a weighted cover of the conflicts. The interpolation and implementations build on de Winter's \iss{1325} and \iss{1330}, Hakan Karakuş's \iss{1309} and \iss{1333}, and earlier line measures including \iss{1261}. Source and license details accompany the code.
+
+\hd{Review status.} The computations test finite inequalities. The projection, chord, line-mass and perturbation arguments are mathematical claims requiring independent review. The public comparison uses the cited submissions as of 20 December 2026. No historical priority or project acceptance is assumed.
+\nextsect{Eight area certificates for sides below 14}
+The counts $112,113,135,136,160,161,187,188$ admit a direct test. Put a nonnegative integrable density $f$ on $[0,L]^2$. The required inequalities are
+\[
+  A=\int_{[0,L]^2}f<n,\qquad
+  \int_U f\ge1\quad\text{for every fitting unit square } U.
+\]
+If $n$ tiles fit, their pairwise intersections have area zero. Summing the second inequality contradicts the first. This already excludes the exact endpoint, even for tiles sharing whole edges.
+
+\hd{From a previous grid to a new one.} The seeds are de Winter's integer grids in \iss{1325}. If the old side has fractional part $\delta$ and the new one has fractional part $\delta'$, move the knots within each unit period by the increasing map that is linear on $[0,\delta]$ and $[\delta,1]$ and sends $(0,\delta,1)$ to $(0,\delta',1)$. Round to the knot lattice. Multiply each old cell mass by $(n-R)/n$ and divide by the new area, rounding the density down. This leaves a reserve for a local correction.
+
+\hd{Where the correction goes.} The difficult placements have centers near $(1.3,1.5)$ or a symmetric image. Add mass $a$ to cell $(13,13)$ and its three reflections. At 136 and 161 also add $b$ to $(4,13)$ and its seven symmetric images. Indices start at zero. Round these density increments up. An initial test at 136 revealed deficits in three neighboring center cells. The diagonal patch partly covers all three. The second patch covers the remaining positions closer to a wall.
+
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+$n$ & $10^6 R$ & $10^6a$ & $10^6b$ & $10^6(n-A)$ exceeds & Leaves\\
+\midrule
+112&1600&290&0&440&1\,815\,014\\
+113&1000&220&0&120&1\,597\,412\\
+135&1000&210&0&160&3\,370\,246\\
+136&2000&410&36&72&2\,871\,127\\
+160&1000&180&0&280&2\,845\,419\\
+161&6200&500&500&200&3\,046\,150\\
+187&3000&580&0&680&1\,223\,736\\
+188&2000&400&0&400&3\,605\,389\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\hd{Checking a continuum.} The checker covers 84 intervals of the half-angle parameter $\tan(\theta/2)$. It clips a polygon common to the orientations against the density cells. Concavity of the square root of the overlap area gives a lower bound over triangles of centers from their vertices. Integer estimates are rounded down. The proof of the enclosures and subdivision is in \code{area/PROOF.md}. All eight use rule 0, which requires the full mass at every placement. There is no deficit allowance.
+
+Run \code{python3 -B area/rebuild.py} to reproduce the grids. The separate command \code{python3 -B area/replay.py --jobs 4} compiles the checker and recomputes geometric coverage. The inputs needed for the latter are the new densities and the subdivision parameters. The old proofs are unnecessary.
+
+\nextsect{The gap to the integer side}
+For eight deletions put $g(k)=k\big(k-s(k^2-8)\big)$. The grid shows $g(k)\ge0$. If $L$ is any lower endpoint, then $g(k)\le k(k-L)$. The entries below use \iss{1325} at $k=10$, \iss{1330} at $15\le k\le17$ and $19\le k\le28$, and the new results at the other eight sizes. The older inequalities are premises. The right column of each block gives an upper bound on $g(k)$.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{rrr@{\qquad}rrr}
+\toprule
+$k$ & $L$ & $k(k-L)$ & $k$ & $L$ & $k(k-L)$\\
+\midrule
+10&9.90734568&0.9265432&21&20.974&0.546\\
+\textcolor{green}{\textbf{11}}&10.915&0.935&22&21.957&0.946\\
+\textcolor{green}{\textbf{12}}&11.933&0.804&23&22.9589&0.9453\\
+\textcolor{green}{\textbf{13}}&12.9434&0.7358&24&23.9606&0.9456\\
+\textcolor{green}{\textbf{14}}&13.9523&0.6678&25&24.9622&0.945\\
+15&14.96&0.6&26&25.9637&0.9438\\
+16&15.9645&0.568&27&26.965&0.945\\
+17&16.97&0.51&28&27.9663&0.9436\\
+\textcolor{green}{\textbf{18}}&17.975&0.45&\textcolor{green}{\textbf{29}}&28.96767&0.93757\\
+19&18.971&0.551&\textcolor{green}{\textbf{30}}&29.96988&0.9036\\
+20&19.975&0.5&\textcolor{green}{\textbf{31}}&30.97177&0.87513\\
+\bottomrule
+\end{tabular}
+
+{\footnotesize\color{green}\sffamily Green numbers use a new certificate from this note.}
+\end{center}
+
+\hd{Closing the range.} The largest entry in the two blocks is $0.946$ at $k=22$. By Section 8, $g(k)<7/8$ for every $k\ge32$. Thus $g(k)<0.95$ for every $k\ge10$. This proves the assertion on page 1. In fact
+\[
+  s(k^2-8)^2-(k^2-8)=8-2g(k)+g(k)^2/k^2.
+\]
+For $k=29,30,31$ use the exact areas on page 1 to obtain the stronger thresholds there. For $k\ge32$ use $g(k)<7/8$. The arithmetic of the finite range is reproducible with \code{python3 -B tables.py}. The file \code{eight.csv} identifies each premise.
+
+\hd{Two small thresholds.} The new endpoint at 112 gives $10.8743^2-112=6.25040049>25/4$. The endpoint at 188 gives
+\[
+ 13.9523^2-188=6.66667529=\frac{20}{3}+\frac{2587}{300000000}.
+\]
+Both comparisons use exact decimals. With nine deletions, Section 8 also gives $s(k^2-9)^2-(k^2-9)>11/2$ for every $k\ge32$.
+
+\hd{What remains open.} An exact result $s(k^2-8)=k$ would require ruling out arbitrarily small positive shrinkage. Even the strongest finite endpoint in the table leaves a positive interval. These arguments control its length.
+\end{document}
