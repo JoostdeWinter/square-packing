@@ -1,2 +1,2 @@
-PASS 433 part 0 of 2 threshold 999885112 cost 432950253228 margin 268 roots 42350 nodes 10237813 depth 34 failures 0 CPU 80.4336
-PASS 433 part 1 of 2 threshold 999885112 cost 432950253228 margin 268 roots 42350 nodes 12764786 depth 50 failures 0 CPU 89.7765
+PASS 433 part 0 of 2 threshold 999885112 cost 432950253228 margin 268 roots 42350 nodes 10237843 depth 34 failures 0 CPU 25.713
+PASS 433 part 1 of 2 threshold 999885112 cost 432950253228 margin 268 roots 42350 nodes 12764772 depth 50 failures 0 CPU 28.9915

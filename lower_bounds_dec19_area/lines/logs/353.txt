@@ -1,2 +1,2 @@
-PASS 353 part 0 of 2 threshold 999845693 cost 352945529596 margin 33 roots 34304 nodes 8703474 depth 35 failures 0 CPU 61.9102
-PASS 353 part 1 of 2 threshold 999845693 cost 352945529596 margin 33 roots 34303 nodes 8680909 depth 37 failures 0 CPU 61.8939
+PASS 353 part 0 of 2 threshold 999845693 cost 352945529596 margin 33 roots 34304 nodes 8703490 depth 35 failures 0 CPU 20.111
+PASS 353 part 1 of 2 threshold 999845693 cost 352945529596 margin 33 roots 34303 nodes 8680881 depth 37 failures 0 CPU 20.164

@@ -13,6 +13,26 @@ The text below calls 57 area certificates new and 32 earlier. The 32 earlier one
 
 Let $s(n)$ denote the least side of a square containing $n$ unit squares. The tiles can rotate independently and touch along their boundaries. The 57 new certificates exclude their stated endpoints. Three further counts improve by monotonicity. The largest direct increase is **0.0509992 at 628** and the median among the direct results is 0.026772056. There are 18 increases of at least 0.03. These are computer-assisted proofs awaiting independent review.
 
+## Changes on 20 December 2026
+
+Two small changes follow the review of issue #1344 by the Squares Project. Every bound, margin, root count and maximum depth stays the same.
+
+**Segment order.** `lines/check.cpp` and `lines/original.cpp` now sort the segments of each row by left end and then by right end. No two segments of a row share both ends, so the order is the same on every C++ standard library. The earlier sort used the left end only. The seven files in `lines/logs` come from a rerun with the new order on Linux with g++ 13.3. The visit counts moved slightly:
+
+| n | Visits before | Visits now | Change |
+|---:|---:|---:|---:|
+| 351 | 8,762,855 | 8,762,875 | +20 |
+| 352 | 4,621,495 | 4,621,561 | +66 |
+| 353 | 17,384,383 | 17,384,371 | -12 |
+| 391 | 5,107,293 | 5,107,301 | +8 |
+| 392 | 21,481,414 | 21,481,422 | +8 |
+| 432 | 7,170,470 | 7,170,402 | -68 |
+| 433 | 23,002,599 | 23,002,615 | +16 |
+
+The transcripts in `measurements` and `benchmark` are kept as recorded before this change.
+
+**Removal results.** `replay.py` now also prints the line for 456, which follows from the certificate for 455. It reads the removal results from [Public-comparison.csv](Public-comparison.csv).
+
 ## Fast verification, version 2
 
 **All 60 improvements passed in 3 min 9 s on eight workers** using **0.400 CPU-hours**. The first fast verifier took 6 min 50 s and 0.798 CPU-hours on the same host. Both replayed all 4,788 angular intervals. The package contains 57 direct certificates and three implications by deletion.

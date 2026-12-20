@@ -147,6 +147,13 @@ def main():
             consequences[m]=k
         else:
             require(r['method']=='direct', 'invalid direct row')
+    # Removal results that rest on one of the 32 earlier area certificates (Public-comparison.csv).
+    with (ROOT/'Public-comparison.csv').open() as f: public=list(csv.DictReader(f))
+    for r in public:
+        if r['basis']!='removal of squares': continue
+        m,k=int(r['n']),int(r['certificate_n'])
+        require(k in lookup and m>k and m not in lookup and r['relation']=='>' and lookup[k]==Q(r['lower_bound']), 'invalid removal row')
+        require(consequences.setdefault(m,k)==k, 'conflicting removal row')
     select=set(fresh if o.new else o.n or ids+line_ids)
     select={consequences.get(n,n) for n in select}
     require(select<=set(ids+line_ids),'requested count missing')

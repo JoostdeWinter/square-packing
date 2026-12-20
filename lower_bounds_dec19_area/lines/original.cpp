@@ -306,7 +306,7 @@ static void prepare(){
     for(int i=0;i<=steps;i++){
        auto& seg=lines[i];
        add(i,0,steps,0);
-       sort(seg.begin(),seg.end(),[](auto a,auto b){return a.l<b.l;});
+       sort(seg.begin(),seg.end(),[](auto a,auto b){return a.l!=b.l ? a.l<b.l : a.r<b.r;});
        I recovered[720]={};
        for(auto e:seg)for(int j=0;j<steps;j++)if(X(j)>=e.l&&X(j)<e.r)recovered[j]+=e.w;
        for(int j=0;j<steps;j++)assert(recovered[j]==unit*base[i][j]);
