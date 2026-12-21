@@ -1,0 +1,161 @@
+5.98 replay, full 2751 classes, 2 workers. Output classes.csv
+g++ -std=c++17 -O3 -DNDEBUG -DBINS=56 -march=native -mprefer-vector-width=512 /tmp/.../driver.cc -o /tmp/.../s30_56
+g++ -std=c++17 -O3 -DNDEBUG -DBINS=64 -march=native -mprefer-vector-width=512 /tmp/.../driver.cc -o /tmp/.../s30_64
+PASS zero-budget negative control on mesh 56
+PASS zero-budget negative control on mesh 64
+Mesh 56 controls 
+PASS 2751 classes, including 45 extra reflection cuts
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+PASS signed excursions, common height and exchanged axes
+PASS 8 rigid motions of a strict 29-square packing retained in the coarse, fine, wall and slab tests plus both chains
+Mesh 56 audit 
+Angle and endpoint checks 4152, supports 930048, reach bounds 24912
+Direct vs optimized clipping 179256, changed 29187, emptied 2221
+Occupied rectangle and wall controls in four directions
+PASS additional checks on mesh 56
+PASS original vs optimized fine updates on 392 pairs, 156 positive scores
+Mesh 64 controls 
+PASS 2751 classes, including 45 extra reflection cuts
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+PASS signed excursions, common height and exchanged axes
+PASS 8 rigid motions of a strict 29-square packing retained in the coarse, fine, wall and slab tests plus both chains
+Mesh 64 audit 
+Angle and endpoint checks 4160, supports 1064960, reach bounds 24960
+Direct vs optimized clipping 204864, changed 33688, emptied 2537
+Occupied rectangle and wall controls in four directions
+PASS additional checks on mesh 64
+PASS original vs optimized fine updates on 392 pairs, 156 positive scores
+PASS 2112 initial polygons. Implications, contradictions, nearest-mark splits 221738 9450 42716
+Initialization certificates took 0.987 CPU seconds
+cover of t in [0, 5/12]: PASS {'pieces': 30, 'sweeps': 4, 'strips': 26, 'first': ['0', '1/256', 'sweep'], 'failed': []}
+Bernstein tests 4380 subdivisions 0
+CLOSED COVER AT SIDE 6 PROVED (marks 33, modified: drop [] shift [])
+Setup and controls passed in 6.6 s
+1/2751 classes complete in 19.4 s
+2/2751 classes complete in 35.8 s
+5/2751 classes complete in 56.4 s
+8/2751 classes complete in 68.7 s, roughly 17.6 min left by recorded work
+11/2751 classes complete in 85.3 s, roughly 17.9 min left by recorded work
+14/2751 classes complete in 100.7 s, roughly 18.2 min left by recorded work
+17/2751 classes complete in 114.6 s, roughly 18.2 min left by recorded work
+21/2751 classes complete in 129.8 s, roughly 17.8 min left by recorded work
+25/2751 classes complete in 144.2 s, roughly 17.6 min left by recorded work
+29/2751 classes complete in 156.8 s, roughly 17.3 min left by recorded work
+33/2751 classes complete in 170.0 s, roughly 17.1 min left by recorded work
+37/2751 classes complete in 184.7 s, roughly 17.2 min left by recorded work
+41/2751 classes complete in 197.1 s, roughly 17.1 min left by recorded work
+46/2751 classes complete in 211.3 s, roughly 16.9 min left by recorded work
+52/2751 classes complete in 223.8 s, roughly 16.4 min left by recorded work
+57/2751 classes complete in 236.9 s, roughly 16.4 min left by recorded work
+64/2751 classes complete in 250.0 s, roughly 16.0 min left by recorded work
+71/2751 classes complete in 263.6 s, roughly 15.8 min left by recorded work
+77/2751 classes complete in 276.6 s, roughly 15.7 min left by recorded work
+85/2751 classes complete in 289.5 s, roughly 15.3 min left by recorded work
+91/2751 classes complete in 302.5 s, roughly 15.3 min left by recorded work
+99/2751 classes complete in 315.5 s, roughly 15.0 min left by recorded work
+100/2751 classes complete in 317.3 s, roughly 15.0 min left by recorded work
+109/2751 classes complete in 330.3 s, roughly 14.7 min left by recorded work
+118/2751 classes complete in 344.4 s, roughly 14.5 min left by recorded work
+126/2751 classes complete in 357.7 s, roughly 14.3 min left by recorded work
+135/2751 classes complete in 370.0 s, roughly 14.1 min left by recorded work
+143/2751 classes complete in 382.0 s, roughly 13.9 min left by recorded work
+152/2751 classes complete in 395.5 s, roughly 13.7 min left by recorded work
+163/2751 classes complete in 408.7 s, roughly 13.4 min left by recorded work
+173/2751 classes complete in 421.0 s, roughly 13.2 min left by recorded work
+182/2751 classes complete in 433.5 s, roughly 13.1 min left by recorded work
+191/2751 classes complete in 446.2 s, roughly 12.9 min left by recorded work
+200/2751 classes complete in 457.5 s, roughly 12.8 min left by recorded work
+210/2751 classes complete in 469.9 s, roughly 12.6 min left by recorded work
+221/2751 classes complete in 483.3 s, roughly 12.4 min left by recorded work
+231/2751 classes complete in 495.6 s, roughly 12.3 min left by recorded work
+243/2751 classes complete in 508.1 s, roughly 12.1 min left by recorded work
+255/2751 classes complete in 521.3 s, roughly 11.9 min left by recorded work
+267/2751 classes complete in 535.4 s, roughly 11.8 min left by recorded work
+280/2751 classes complete in 548.2 s, roughly 11.6 min left by recorded work
+293/2751 classes complete in 561.0 s, roughly 11.4 min left by recorded work
+300/2751 classes complete in 567.2 s, roughly 11.3 min left by recorded work
+313/2751 classes complete in 579.6 s, roughly 11.1 min left by recorded work
+327/2751 classes complete in 592.0 s, roughly 10.9 min left by recorded work
+342/2751 classes complete in 604.1 s, roughly 10.7 min left by recorded work
+357/2751 classes complete in 616.2 s, roughly 10.5 min left by recorded work
+373/2751 classes complete in 628.7 s, roughly 10.3 min left by recorded work
+387/2751 classes complete in 641.8 s, roughly 10.1 min left by recorded work
+400/2751 classes complete in 653.1 s, roughly 10.0 min left by recorded work
+416/2751 classes complete in 665.1 s, roughly 9.8 min left by recorded work
+431/2751 classes complete in 677.5 s, roughly 9.7 min left by recorded work
+448/2751 classes complete in 690.0 s, roughly 9.5 min left by recorded work
+466/2751 classes complete in 702.9 s, roughly 9.3 min left by recorded work
+483/2751 classes complete in 715.3 s, roughly 9.1 min left by recorded work
+500/2751 classes complete in 728.3 s, roughly 8.9 min left by recorded work
+522/2751 classes complete in 740.6 s, roughly 8.7 min left by recorded work
+539/2751 classes complete in 752.8 s, roughly 8.5 min left by recorded work
+559/2751 classes complete in 765.8 s, roughly 8.4 min left by recorded work
+579/2751 classes complete in 777.8 s, roughly 8.2 min left by recorded work
+598/2751 classes complete in 790.3 s, roughly 8.0 min left by recorded work
+600/2751 classes complete in 791.8 s, roughly 8.0 min left by recorded work
+621/2751 classes complete in 804.5 s, roughly 7.8 min left by recorded work
+644/2751 classes complete in 816.8 s, roughly 7.6 min left by recorded work
+666/2751 classes complete in 829.5 s, roughly 7.4 min left by recorded work
+690/2751 classes complete in 841.9 s, roughly 7.2 min left by recorded work
+700/2751 classes complete in 847.3 s, roughly 7.2 min left by recorded work
+721/2751 classes complete in 859.6 s, roughly 7.0 min left by recorded work
+746/2751 classes complete in 871.8 s, roughly 6.8 min left by recorded work
+770/2751 classes complete in 884.1 s, roughly 6.6 min left by recorded work
+795/2751 classes complete in 896.6 s, roughly 6.5 min left by recorded work
+800/2751 classes complete in 899.5 s, roughly 6.4 min left by recorded work
+827/2751 classes complete in 912.4 s, roughly 6.3 min left by recorded work
+855/2751 classes complete in 925.1 s, roughly 6.1 min left by recorded work
+882/2751 classes complete in 937.1 s, roughly 5.9 min left by recorded work
+900/2751 classes complete in 945.0 s, roughly 5.8 min left by recorded work
+929/2751 classes complete in 957.1 s, roughly 5.6 min left by recorded work
+956/2751 classes complete in 969.3 s, roughly 5.4 min left by recorded work
+983/2751 classes complete in 981.7 s, roughly 5.3 min left by recorded work
+1000/2751 classes complete in 989.0 s, roughly 5.2 min left by recorded work
+1027/2751 classes complete in 1001.1 s, roughly 5.0 min left by recorded work
+1058/2751 classes complete in 1013.3 s, roughly 4.9 min left by recorded work
+1087/2751 classes complete in 1025.4 s, roughly 4.7 min left by recorded work
+1100/2751 classes complete in 1030.2 s, roughly 4.6 min left by recorded work
+1134/2751 classes complete in 1042.4 s, roughly 4.4 min left by recorded work
+1171/2751 classes complete in 1055.0 s, roughly 4.3 min left by recorded work
+1200/2751 classes complete in 1065.0 s, roughly 4.1 min left by recorded work
+1239/2751 classes complete in 1077.1 s, roughly 3.9 min left by recorded work
+1274/2751 classes complete in 1089.4 s, roughly 3.8 min left by recorded work
+1300/2751 classes complete in 1097.5 s, roughly 3.6 min left by recorded work
+1337/2751 classes complete in 1109.5 s, roughly 3.5 min left by recorded work
+1380/2751 classes complete in 1121.8 s, roughly 3.3 min left by recorded work
+1400/2751 classes complete in 1128.0 s, roughly 3.2 min left by recorded work
+1442/2751 classes complete in 1140.2 s, roughly 3.0 min left by recorded work
+1487/2751 classes complete in 1152.5 s, roughly 2.9 min left by recorded work
+1500/2751 classes complete in 1155.8 s, roughly 2.8 min left by recorded work
+1544/2751 classes complete in 1167.8 s, roughly 2.6 min left by recorded work
+1590/2751 classes complete in 1180.0 s, roughly 2.5 min left by recorded work
+1600/2751 classes complete in 1182.5 s, roughly 2.4 min left by recorded work
+1656/2751 classes complete in 1194.9 s, roughly 2.2 min left by recorded work
+1700/2751 classes complete in 1204.7 s, roughly 2.1 min left by recorded work
+1755/2751 classes complete in 1216.7 s, roughly 1.9 min left by recorded work
+1800/2751 classes complete in 1226.6 s, roughly 1.8 min left by recorded work
+1858/2751 classes complete in 1238.7 s, roughly 1.6 min left by recorded work
+1900/2751 classes complete in 1246.9 s, roughly 1.5 min left by recorded work
+1962/2751 classes complete in 1259.2 s, roughly 1.3 min left by recorded work
+2000/2751 classes complete in 1266.1 s, roughly 1.2 min left by recorded work
+2067/2751 classes complete in 1278.1 s, roughly 1.1 min left by recorded work
+2100/2751 classes complete in 1283.6 s, roughly 1.0 min left by recorded work
+2175/2751 classes complete in 1295.6 s, roughly 0.8 min left by recorded work
+2200/2751 classes complete in 1299.4 s, roughly 0.8 min left by recorded work
+2285/2751 classes complete in 1311.5 s, roughly 0.6 min left by recorded work
+2300/2751 classes complete in 1313.5 s, roughly 0.6 min left by recorded work
+2391/2751 classes complete in 1325.6 s, roughly 0.4 min left by recorded work
+2400/2751 classes complete in 1326.5 s, roughly 0.4 min left by recorded work
+2500/2751 classes complete in 1338.3 s, roughly 0.3 min left by recorded work
+2600/2751 classes complete in 1348.7 s, roughly 0.1 min left by recorded work
+2700/2751 classes complete in 1357.5 s, roughly 0.0 min left by recorded work
+2751/2751 classes complete in 1360.9 s
+MATCH 2751 classes. Times, memory and node budgets omitted.
+Nodes 314078 terminals 1902504 stalled 0 failed 0
+Class CPU 2675.555 s, class wall 1360.852 s, end-to-end 1367.493 s, largest search process 35236 KiB
+FULL PASS 2751 classes. s(30) >= 299/50 (5.98)
+Launcher elapsed 1368 s including setup and file copies. Exit 0.

@@ -1,0 +1,47 @@
+--- check.cc
++++ trial.cc
+@@ -881,6 +881,27 @@
+  // Require the sum of incoming and outgoing rate bounds at both
+  // ends of each possible excursion to absorb its transverse rise.
+ 
++
++ // Bound the loss at a crossing of zero in the list of separating slopes.
++ // The width bound uses a directional penalty only at such crossings.
++ bool signedRange(){
++  int low=U,high=0;
++  auto charge=[&](int i,int j,int sign){
++   if(j<0||j>5)return 0;
++   int u=seq[i],v=seq[j];
++   if(!(signs[u]&sign)||!(signs[v]&(3-sign)))return 0;
++   int a=E[u],b=E[v];
++   if(!a||!b)return 0;
++   return (500*a*b+a+b-1)/(a+b);
++  };
++  int pos=1<<ax,neg=2>>ax;
++  for(int m=0;m<6;m++){
++   int u=seq[m];
++   low=min(low,Y[u]-max(charge(m,m-1,pos),charge(m,m+1,neg)));
++   high=max(high,Z[u]+max(charge(m,m-1,neg),charge(m,m+1,pos)));
++  }
++  return high-low<=D;
++ }
+  bool twoarm(){
+   int low=U,high=0;
+   for(int m=0;m<6;m++){
+@@ -911,6 +932,7 @@
+    if(m)e=max(e,E[seq[m-1]]);
+    if(m<5)e=max(e,E[seq[m+1]]);
+    L[m]=lo(b[u],ax^1);R[m]=hi(b[u],ax^1);K[m]=rate[e];
++   if(searchMode&131072){int z=E[u];K[m]=int(ll(D)*2000*(1000-z)/(2000000+z*z));}
+   }
+   for(int i=0;i<5;i++){
+    int live=3;
+@@ -924,7 +946,7 @@
+  }
+  bool visit(int n,int sw){
+   if(n==6){
+-   if(!blocked()&&(!(searchMode&32768)||!twoarm()))return false;
++   if(!blocked()&&(!(searchMode&32768)||(!twoarm()&&(!(searchMode&131072)||!signedRange()))))return false;
+    if(sw<0){direct++;return true;}
+    int i=seq[sw-1],j=seq[sw];
+    if(ax&&((pending[i]&bit(j))||(pending[j]&bit(i)))){paired++;return true;}

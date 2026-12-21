@@ -1,0 +1,47 @@
+5.98 replay, bench 64 classes, 9 workers. Output final.csv
+g++ -std=c++17 -O3 -DNDEBUG -DBINS=56 -march=native -mprefer-vector-width=512 <source>/driver.cc -o <build>/s30_56
+g++ -std=c++17 -O3 -DNDEBUG -DBINS=64 -march=native -mprefer-vector-width=512 <source>/driver.cc -o <build>/s30_64
+PASS 2112 initial polygons. Implications, contradictions, nearest-mark splits 221738 9450 42716
+Initialization certificates took 8.968 CPU seconds
+cover of t in [0, 5/12]: PASS {'pieces': 30, 'sweeps': 4, 'strips': 26, 'first': ['0', '1/256', 'sweep'], 'failed': []}
+Bernstein tests 4380 subdivisions 0
+CLOSED COVER AT SIDE 6 PROVED (marks 33, modified: drop [] shift [])
+PASS zero-budget negative control on mesh 64
+Mesh 64 controls 
+PASS 2751 classes, including 45 extra reflection cuts
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+PASS signed excursions, common height and exchanged axes
+PASS 8 rigid motions of a strict 29-square packing retained in the coarse, fine, wall and slab tests plus both chains
+Mesh 64 audit 
+Angle and endpoint checks 4160, supports 1064960, reach bounds 24960
+Direct vs optimized clipping 204864, changed 33688, emptied 2537
+Occupied rectangle and wall controls in four directions
+PASS additional checks on mesh 64
+PASS original vs optimized fine updates on 392 pairs, 156 positive scores
+PASS zero-budget negative control on mesh 56
+Mesh 56 controls 
+PASS 2751 classes, including 45 extra reflection cuts
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+PASS signed excursions, common height and exchanged axes
+PASS 8 rigid motions of a strict 29-square packing retained in the coarse, fine, wall and slab tests plus both chains
+Mesh 56 audit 
+Angle and endpoint checks 4152, supports 930048, reach bounds 24912
+Direct vs optimized clipping 179256, changed 29187, emptied 2221
+Occupied rectangle and wall controls in four directions
+PASS additional checks on mesh 56
+PASS original vs optimized fine updates on 392 pairs, 156 positive scores
+Setup and controls passed in 75.0 s
+1/64 classes complete in 25.8 s
+6/64 classes complete in 47.0 s
+13/64 classes complete in 71.7 s
+33/64 classes complete in 95.3 s
+64/64 classes complete in 110.2 s
+MATCH 64 classes. Times, memory and node budgets omitted.
+Nodes 6393 terminals 39988 stalled 0 failed 0
+Class CPU 474.550 s, class wall 110.174 s, end-to-end 185.357 s, largest search process 22812 KiB
+Estimated full time at this throughput including setup 82.8 minutes. This is a sample estimate.
+SUBSET PASS 64 classes. No global bound inferred.

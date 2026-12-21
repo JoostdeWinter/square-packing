@@ -1,0 +1,11 @@
+PASS 2751 classes, including 45 extra reflection cuts
+PASS 25 feasible centres retained through propagation and four line restrictions
+PASS strict chord bounds, tied endpoints and one-unit overlap
+PASS rational exit, boundary segment and empty polygon
+PASS signed excursions, common height and exchanged axes
+PASS 8 rigid motions of a strict 29-square packing retained in the coarse, fine, wall and slab tests plus both chains
+Angle and endpoint checks 4152, supports 930048, reach bounds 24912
+Direct vs optimized clipping 179256, changed 29187, emptied 2221
+Occupied rectangle and wall controls in four directions
+PASS additional checks on mesh 56
+PASS original vs optimized fine updates on 392 pairs, 156 positive scores

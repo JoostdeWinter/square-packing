@@ -14,6 +14,10 @@ The folder [s94_proof](s94_proof/) holds a candidate computer-assisted proof tha
 
 The equality s(31) = 6 is a result of wlo2 ([issue 1132](https://github.com/jlevy/squares/issues/1132) of the Squares Project, [wlo2/s31-exact-proof](https://github.com/wlo2/s31-exact-proof)). The folder [s31_chords_dec20](s31_chords_dec20/) holds a second computation for its lower bound. It starts from wlo2's marks and starting table and runs a different and much smaller search, which closes all 273 classes in a few minutes. Start with [README.md](s31_chords_dec20/README.md) and [PROOF.md](s31_chords_dec20/PROOF.md). The marks are Wolfram Bentz's, the set-up and the band rule are wlo2's, and the arc-pair rule comes from Mira Cult's 18-square proof. [SOURCES.md](s31_chords_dec20/SOURCES.md) gives the credit in detail. wlo2's input files are downloaded by `get_data.py` and are not stored here. The argument and its code have had no independent review yet. The check and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
 
+## A lower bound for s(30)
+
+The folder [s30_598_dec21](s30_598_dec21/) holds a computer-assisted proof that s(30) ≥ 299/50 = 5.98, up from 21011063/3564000 ≈ 5.89536 on the Squares Project on 21 December 2026. The six by six grid gives s(30) ≤ 6. The search uses the marks of Wolfram Bentz and the cover check and starting table of wlo2, and it adapts the chord search of the s(31) check. A complete replay of all 2,751 classes takes about 20 minutes on two cores. Start with [README.md](s30_598_dec21/README.md). GPT-6.3 Astra did the work.
+
 ## Packings
 
 Packings of n unit squares in a square, each with a smaller side than the value listed by [the Squares Project](https://squaremath.org/) on the date shown.

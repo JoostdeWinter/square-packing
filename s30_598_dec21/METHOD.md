@@ -1,0 +1,21 @@
+# Changes to the checker
+
+The accelerated source in `fast.cc` is based on `original/check.cc`. It keeps the 5.98 schedule, the search order inside each class, the 56- and 64-bin angular partitions, the branch limits and the proof rules. All verdicts are computed in fresh processes. The launcher checks file integrity before starting. The search reads each class's settings and the initial polygons. The reference counters enter the comparison after the run.
+
+## Why the changes preserve the geometric test
+
+The notation follows sections 3 and 4 of `original/PROOF.md`. A forbidden set is the open intersection of linear inequalities of the form n·x < c. For a bounding box, the extrema of each linear form occur at opposite corners. They are found from the signs of the two coordinates of n.
+
+1. For a single polygon, if its least possible dot product is at least c for one plane, the polygon survives that entire update. If its largest possible dot product is strictly below c, this plane can be omitted from this polygon's test. If every plane is omitted, the entire polygon is forbidden. A point on the boundary survives.
+2. The eight target endpoint planes have special offsets. They are checked separately in every target bin. For any remaining active plane d, the offset is T[d] + λ(k,d). Compute the minimum and maximum of λ(k,d) over all target bins k in advance. With a box enclosing the entire target tile, a maximum projection below T[d] plus this minimum eliminates that plane for all non-endpoint tests. A minimum projection at least T[d] plus this maximum proves the whole tile survives when d is a common retained plane. At a target endpoint the actual offset can only be smaller. The common-plane check uses only directions kept in every bin. The test can be skipped entirely on a small tile.
+3. For columns of opposite normals, one list of projections gives both minima by negating the maximum. In the finer angular mesh the dot product and determinant give the projections on two perpendicular axes. Taking the two minima and two negated maxima gives all four quarter turns. Rotation through a quarter turn preserves a square's support. These steps use integer products, including signed 32-by-32 to 64-bit multiplication on supported x86 CPUs. A scalar path is included.
+4. A tile receives a fresh version number on every refresh. A cached source table is used only for the same version. A remembered no-change result applies only to the same ordered pair of tile versions. Neither cache spans two classes. The output field `sources` counts visits to a source in the propagation schedule, including cache hits. The version and no-change scheme is adapted from the later S30-Progress code.
+5. The convex hull sort packs board coordinates into two 32-bit halves, preserving lexicographic order because both coordinates are nonnegative. For crossing interpolation, the small-product path applies when the numerator factor is less than 2^40 and the coordinate difference is at most 6,000,000. Their product is below 2^63. Quotient and remainder determine both outward endpoints. The other cases keep 128-bit arithmetic. These two changes also come from S30-Progress.
+
+Ordering of planes can differ. The intersection test is invariant under reordering, and crossing distances use exact comparisons. Tied first exits have the same location. The line-selection heuristic still uses floating-point scores. A compiler choosing different ties could give a different tree. This launcher requires the archived integer records to match and will stop on a discrepancy.
+
+## Checks and limitations
+
+`driver.cc` builds controls and checker functions together. The test processes exercise the same compiled geometry as the proof run. They check all mask representatives, the zero-node failure, the strict boundary cases, the feasible 25- and 29-square configurations, wall and slab tests, and direct comparisons of the two angular grids. The extra fine-grid comparison uses the original evaluator on the same inputs. Its score, survival flag and individual polygons must agree. These tests share code, including the final clipping primitive.
+
+The sample tests support the optimization. Independent mathematical review and a complete rerun remain separate requirements for relying on the result. No step in this package establishes equality at 6.
