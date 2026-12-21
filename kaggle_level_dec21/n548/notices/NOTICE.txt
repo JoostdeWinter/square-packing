@@ -1,0 +1,19 @@
+Sources and licences for this folder
+====================================
+
+Starting coordinates: goodpjw2008, Squares in Squares Union and Register Packings,
+Kaggle dataset version 234 (author release v248), 20 December 2026,
+https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings/versions/234
+submission.csv lines 149880–150427, per_n.csv line 549.
+Licence: Creative Commons Attribution 4.0 International,
+https://creativecommons.org/licenses/by/4.0/
+Changes: the squares were moved by a local numerical search and the coordinates
+were converted to exact rational form.
+
+Apache-2.0.txt: the Apache License 2.0, under which Kaggle releases public notebooks,
+including the notebooks named in the register's credit for this count.
+
+Evan-Daniel-LICENSE.txt: the MIT licence of the code by Evan Daniel that the search adapts.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.

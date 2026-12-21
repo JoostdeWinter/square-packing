@@ -1,0 +1,37 @@
+Squares Project verifier, jlevy/squares commit 08087d53 (20 December 2026), Python 3.14.6, gmpy2 2.3.1
+$ packing-witness verify --json --rational-backend gmp n548-basis.yaml
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field_certificate": {
+    "field": "Q",
+    "preconditions": "degree-one rational field"
+  },
+  "id": "W-n548-refinement-20261221",
+  "limitations": "Verifies witness feasibility and its upper bound, not global optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "10618210036087749864376094895681792926038238457902383267341896634767/25050105512468436892055498996856578233807221811503374553489235811290000000000000000000",
+  "minimum_containment_clearance": "0",
+  "n": 548,
+  "operation": "verify",
+  "pairs_tested": 149878,
+  "side": "238707932433280947091/10000000000000000000",
+  "verification_passed": true
+}
+
+Replay after the result was recorded in the witness
+$ packing-witness verify --rational-backend gmp n548-basis.yaml
+VERIFIED
+  id: W-n548-refinement-20261221
+  n: 548
+  side: 238707932433280947091/10000000000000000000
+  method: exact-algebraic
+  pairs tested: 149878
+  limits: Verifies witness feasibility and its upper bound, not global optimality.
+
+$ python3 -I -S -B verify.py
+PASS  n=548   s(548) <= 23.870793243329   149,878 pairs
+PASS  1 packings, 149,878 pairs
+
+$ python3 -B check_witnesses.py
+PASS  n548-basis.yaml  548 squares  149,878 pairs
