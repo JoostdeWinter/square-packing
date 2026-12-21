@@ -1,0 +1,98 @@
+Fast verification of s(29) > 5849/1000
+21 December 2026
+Linux x86_64, AMD EPYC 7763, 9 logical CPUs available
+Python 3.12.16 and GCC 14.2.0
+
+Original package with 5 workers             248.20 s
+Fast package with 5 workers                 27.87 s
+Fast package with 2 workers                 65.73 s
+Fast package with 2 workers, all rays       88.82 s
+
+These full wall times include compilation and controls. The original and
+fast packages were run on the same host with the same worker count and
+each package's own build options. The five-worker ratio was 8.9x.
+The host was shared and its load varied. The earlier 812.6 s measurement
+of the original package was made under different load and is excluded
+from that ratio. Each time is one observation.
+
+Shell time, five workers                 user        system
+Original package                        1152.359 s    2.297 s
+Fast package                             119.123 s    1.255 s
+Combined CPU time fell from 1154.656 to 120.378 seconds (89.6% less).
+These are the sums over all processes, including the compiler.
+
+All 1,255 triples and verdicts matched the original run. The search
+trees changed. The new two-worker and five-worker runs, plus the full
+run without redundant-ray elimination, produced identical ledgers.
+
+Original S29-5849.zip
+python3 -IB verify.py --jobs 5 --compare --out fresh-old.txt
+Marker inequalities passed. 19 wall intervals. 1255 representatives.
+Controls passed. Exact feasible 28-tile example preserved. Budget and coverage tests passed.
+251 cases excluded
+502 cases excluded
+753 cases excluded
+1004 cases excluded
+1255 cases excluded
+Fresh ledger SHA-256 f9037f983dce985262f53cd748b4ccc832eb357440509a6f7dba632371518062
+Exact ledger match.
+PASS. 1255 EMPTY representatives covering 4960 triples. 8337 nodes. Maximum depth 11
+s(29) > 5849/1000. Elapsed seconds 248.2
+
+Fast S29-5849-Fast.zip
+python3 -IB verify.py --jobs 5 --out fresh.txt
+Marker inequalities passed. 19 wall intervals. 1255 representatives.
+Controls passed. Exact feasible 28-tile example preserved. Budget and coverage tests passed.
+251 cases excluded
+502 cases excluded
+753 cases excluded
+1004 cases excluded
+1255 cases excluded
+Fresh ledger SHA-256 bbb842defcdf9396e2440e4c8d5e654ea8e92a72d1e079781f4cd300efda9e4e
+Setup and compilation 3.04 s. Controls 0.27 s. Full replay and coverage 24.57 s. Workers 5.
+PASS. 1255 EMPTY representatives covering 4960 triples. 5691 nodes. Maximum depth 11
+s(29) > 5849/1000. Elapsed seconds 27.87
+
+python3 -IB verify.py --jobs 2 --compare
+Marker inequalities passed. 19 wall intervals. 1255 representatives.
+Controls passed. Exact feasible 28-tile example preserved. Budget and coverage tests passed.
+628 cases excluded
+1255 cases excluded
+Fresh ledger SHA-256 bbb842defcdf9396e2440e4c8d5e654ea8e92a72d1e079781f4cd300efda9e4e
+Exact ledger match.
+Setup and compilation 3.22 s. Controls 0.27 s. Full replay and coverage 62.24 s. Workers 2.
+PASS. 1255 EMPTY representatives covering 4960 triples. 5691 nodes. Maximum depth 11
+s(29) > 5849/1000. Elapsed seconds 65.73
+
+python3 -IB verify.py --jobs 2 --all-rays --out allrays.txt
+Marker inequalities passed. 19 wall intervals. 1255 representatives.
+Full ray lists enabled.
+Controls passed. Exact feasible 28-tile example preserved. Budget and coverage tests passed.
+627 cases excluded
+1255 cases excluded
+Fresh ledger SHA-256 bbb842defcdf9396e2440e4c8d5e654ea8e92a72d1e079781f4cd300efda9e4e
+Setup and compilation 3.09 s. Controls 0.43 s. Full replay and coverage 85.30 s. Workers 2.
+PASS. 1255 EMPTY representatives covering 4960 triples. 5691 nodes. Maximum depth 11
+s(29) > 5849/1000. Elapsed seconds 88.82
+
+cmp fresh.txt allrays.txt
+Identical bytes.
+
+python3 -IB audit.py
+0 1 2 EMPTY 1 0
+0 11 15 EMPTY 17 4
+11 13 20 EMPTY 93 11
+Three diagnostic cases passed. Use verify.py for the full check.
+
+python3 -IB crosscheck/partition.py
+Partition verified. All 18 wall inequalities passed exact root counting.
+
+python3 -IB cover.py
+Maximum squared edge 999997222913 < 1000000000000
+Diagonal test 1999995580944 < 2000000000000
+Wall 1 leaves 8 largest denominator 128 least integer coefficient 193845
+Wall 2 leaves 8 largest denominator 128 least integer coefficient 223293
+Wall 3 leaves 1 largest denominator 1 least integer coefficient 2
+Wall 4 leaves 1 largest denominator 1 least integer coefficient 8
+Wall 5 leaves 1 largest denominator 1 least integer coefficient 2
+PASS 32 marks, 1255 representatives, 4960 triples

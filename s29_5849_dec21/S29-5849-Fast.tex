@@ -1,0 +1,288 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,tikz,fancyhdr}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,headheight=14pt,headsep=9mm,footskip=11mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={A lower bound of 5.849 for 29 unit squares}]{hyperref}
+\definecolor{ink}{HTML}{183041}
+\definecolor{sea}{HTML}{006C69}
+\definecolor{quiet}{HTML}{495F6C}
+\definecolor{rust}{HTML}{B54524}
+\definecolor{pale}{HTML}{E5F3F0}
+\definecolor{sand}{HTML}{FBE5D7}
+\definecolor{gridline}{HTML}{8BA7AC}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}\bfseries 29 UNIT SQUARES}
+\fancyhead[R]{\small\sffamily\color{quiet}Fast verifier \quad / \quad 21 December 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{quiet}Computer-assisted proof \quad $\cdot$ \quad Research note}
+\fancyfoot[R]{\small\color{sea}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{14pt}
+\newcommand{\sect}[2]{\par\medskip{\sffamily\bfseries\Large\color{ink}\textcolor{sea}{#1}\quad #2}\par\smallskip}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\captiontext}[1]{{\footnotesize\color{quiet}\sffamily #1\par}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\raggedbottom
+\begin{document}
+\color{ink}
+{\fontsize{22.5}{27}\selectfont\bfseries A lower bound of 5.849 for 29 unit squares\par}
+\vspace{2mm}
+Let \(s(n)\) be the least side of a square containing \(n\) closed unit squares with disjoint interiors. The tiles may be rotated and translated independently. Boundary contact is allowed.
+
+\begin{center}
+\setlength{\fboxsep}{10pt}
+\colorbox{pale}{\parbox{\dimexpr\linewidth-20pt\relax}{\textbf{\color{sea}Theorem.}\quad
+The minimum side satisfies \(\displaystyle s(29)>\frac{5849}{1000}=5.849\).}}
+\end{center}
+
+We use two arrangements of 32 marks. Each can miss a tile. If one arrangement misses a tile, every tile in the packing must contain a mark from the other arrangement. This allows a larger board while retaining just three unused labels. An integer calculation then excludes every choice of the 29 assigned marks. The bound improves on the previously registered \(5.82124430693\) [2] by \(0.02775569307\).
+
+\sect{1}{Two arrangements of marks}
+Set \(L=5.849\), \(H=L/2\), and use the board \([-H,H]^2\). For each pair \((x,h)\) in the table, take all distinct points \((\pm x,\pm(H-h))\) with independent signs. This gives the set \(M\). Let \(M^\top\) be its reflection across the line \(y=x\).
+
+\begin{center}
+\begin{minipage}[c]{.535\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.38,line join=round]
+\fill[white] (-2.9245,-2.9245) rectangle (2.9245,2.9245);
+\foreach \s in {-1,1}{
+\begin{scope}[yscale=\s]
+\coordinate (a0) at (-1.924502,-2.013068);
+\coordinate (a1) at (-.941624,-1.991249);
+\coordinate (a2) at (0,-1.971761);
+\coordinate (a3) at (.941624,-1.991249);
+\coordinate (a4) at (1.924502,-2.013068);
+\coordinate (b0) at (-2.392013,-1.1291);
+\coordinate (b1) at (-1.45239,-1.131531);
+\coordinate (b2) at (-.499999,-1.105738);
+\coordinate (b3) at (.499999,-1.105738);
+\coordinate (b4) at (1.45239,-1.131531);
+\coordinate (b5) at (2.392013,-1.1291);
+\coordinate (c0) at (-1.924502,-.249994);
+\coordinate (c1) at (-.999998,-.239714);
+\coordinate (c2) at (0,-.239714);
+\coordinate (c3) at (.999998,-.239714);
+\coordinate (c4) at (1.924502,-.249994);
+\foreach \r in {a,c}{
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,4}{
+\draw[fill=pale,draw=gridline,thin] (b\i)--(\r\i)--(b\j)--cycle;}
+\foreach \i [evaluate=\i as \j using int(\i+1)] in {0,...,3}{
+\draw[gridline,thin] (\r\i)--(\r\j);}
+}
+\foreach \i in {0,...,4}{
+\fill[sea] (a\i) circle(1.7pt);
+\fill[sea] (c\i) circle(1.7pt);}
+\foreach \i in {0,...,5}{\fill[sea] (b\i) circle(1.7pt);}
+\end{scope}}
+\foreach \s in {-1,1}{
+\draw[thin,gridline] (\s*1.924502,-.249994)--(\s*1.924502,.249994);
+\draw[very thin,gridline,dashed] (\s*.999998,-.239714)--(\s*1.924502,.249994);
+}
+\node[sea] at (-2.47,-2.015) {\small \(A\)};
+\node[sea] at (-2.69,-1.13) {\small \(B\)};
+\node[sea] at (-2.47,-.25) {\small \(C\)};
+\fill[rust] (.43,-.1) rectangle (.57,.1);
+\fill[rust] (-.57,-.1) rectangle (-.43,.1);
+\draw[ink,semithick] (-2.9245,-2.9245) rectangle (2.9245,2.9245);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.43\linewidth}
+\small\centering
+\textbf{Coordinates in millionths}\\[2mm]
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}crr@{}}
+\toprule
+Row & \(10^6 x\) & \(10^6 h\)\\
+\midrule
+\(A\) & 0 & 952739\\
+&941624 & 933251\\
+&1924502 & 911432\\
+\midrule
+\(B\)&499999 &1818762\\
+&1452390&1792969\\
+&2392013&1795400\\
+\midrule
+\(C\)&0&2684786\\
+&999998&2684786\\
+&1924502&2674506\\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+\captiontext{\textbf{Figure 1.} The 32 marks in \(M\). The triangles cover the staggered rows. The dashed lines indicate possible diagonals in the outer trapezoids. The orange boxes enclose all centers of missed tiles.}
+
+\lead{Why the second arrangement matters.} A tile at \(45^\circ\) centered at \((0.499999,0)\) misses every mark of \(M\). Its interior consists of points at Manhattan distance less than \(1/\sqrt 2\) from its center. The closest marks have distance \(0.739713\). The transposed set hits it.
+
+\newpage
+\sect{2}{Coverage away from the central rectangles}
+Fix a tile orientation. Measure distances in the maximum norm of its two axes. A mark lies strictly inside a tile precisely when its distance from the center is less than \(1/2\).
+
+\lead{Triangle lemma.} If the three sides of a triangle have length less than one in this norm, a tile centered anywhere in the closed triangle contains a vertex strictly inside.
+
+\emph{Proof.} About each vertex place an open square of radius \(1/2\) in the chosen norm. Their coordinate intervals have a common point in each coordinate, so the three squares share a point \(z\). Each edge is covered by its endpoint squares, by splitting at the midpoint. For a point of the triangle different from \(z\), extend the ray from \(z\) through the point to the far boundary of the triangle. A vertex square covering the boundary point also contains \(z\), so convexity gives the assertion. \(\square\)
+
+\lead{Staggered rows.} In the lower half, write the rows from bottom to top as \(A,B,C\), in increasing order of \(x\) starting at index zero. For \(D=A,C\), take
+\[
+  (B_i,D_i,B_{i+1})\quad(0\le i<5),\qquad
+  (D_i,D_{i+1},B_{i+1})\quad(0\le i<4).
+\]
+The two rows interlace horizontally. The 18 triangles fill the two strips shown in Figure~1. Their largest squared Euclidean edge length is \(999997222913/10^{12}<1\), so the lemma applies at every orientation. Reflection covers the upper strips.
+
+\lead{Walls.} Join successive outer marks \(P=(0,h)\), \(Q=(d,k)\) in coordinates parallel and perpendicular to the wall, with the wall at height zero. Here \(0<d,h,k<1\) and \(|P-Q|_2<1\). Choose signed tile axes \((c,s),(-s,c)\) with \(c,s\ge0\). A wall point \(W=(v,0)\), \(0\le v\le d\), has distance less than one from both marks in the tile norm if
+\[
+ sv+ch<1,\qquad c(d-v)+sk<1.
+\]
+The other two projections are differences of nonnegative terms strictly below one. Such a \(v\) exists if
+\begin{equation}
+ c+s-hc^2-ks^2-dcs>0. \tag{1}
+\end{equation}
+Indeed, for \(cs>0\) the two positive allowances for \(v\) and \(d-v\) then sum to more than \(d\). If \(cs=0\) both inequalities hold directly.
+
+\begin{minipage}[c]{.33\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.04]
+\fill[pale] (0,0)--(0,1.58)--(3.55,1.32)--(3.55,0)--cycle;
+\draw[gridline] (0,0)--(0,1.58)--(3.55,1.32)--(3.55,0);
+\draw[sea,semithick] (0,1.58)--(1.64,0)--(3.55,1.32);
+\draw[ink,thick] (-.23,0)--(3.79,0);
+\fill[sea] (0,1.58) circle(1.8pt) node[above] {\small \(P\)};
+\fill[sea] (3.55,1.32) circle(1.8pt) node[above] {\small \(Q\)};
+\fill[rust] (1.64,0) circle(1.8pt) node[below] {\small \(W\)};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.63\linewidth}
+The triangle \(PWQ\) and the two triangles formed with the perpendicular feet of \(P,Q\) fill the wall strip. Each satisfies the lemma. A point on a board wall cannot be strictly interior to a contained tile, so a genuine mark must be interior.
+\end{minipage}
+
+The horizontal walls use adjacent marks of row \(A\) or its reflection. The vertical walls use successive row ends. This gives five wall segments up to symmetry. The exact polynomial check of (1) is given in Section 5. In a remaining corner rectangle the corner mark has both wall distances below one. Each coordinate of a feasible center is at least \(m=(c+s)/2\) from its wall. Its distance from the mark in the tile norm is therefore below \(2m(1-m)\le1/2\).
+
+\newpage
+\sect{3}{Why one arrangement covers the whole packing}
+\lead{The outer trapezoids.} Between the two copies of row \(C\), each outer trapezoid has horizontal span \(d=0.924504\). Its diagonals have vertical span \(e=0.489708\). All four sides have Euclidean length below one. By reflecting vertically if needed, take the tile angle in \([0,\pi/4]\), with \(c=\cos\theta\), \(s=\sin\theta\). The diagonal vector \((d,-e)\) satisfies
+\[
+ |dc-es|\le d<1,\qquad ds+ec\le (d+e)/\sqrt2<1.
+\]
+The second expression increases up to \(\pi/4\) because \(d>e\), and \(d+e=1.414212\). Dividing along this diagonal gives two triangles covered by the lemma.
+
+\lead{Localization of a miss.} Only the rectangles with \(|x|\le a=0.999998\) and \(|y|\le b=0.239714\) remain, divided by \(x=0\). Suppose a tile centered there misses \(M\), meaning that no mark is strictly interior. By symmetry take \(0\le x\le a\). Consider the nearer horizontal row, with its marks at abscissas \(0,a\). Their common vertical distance from the center is \(v=b-|y|<0.25\).
+
+The open disk of radius \(1/2\) about the center lies inside the tile. Hence both \(x\) and \(a-x\) exceed \(0.43\), since \(0.43^2+0.25^2<1/4\). In particular \(x<0.57\).
+
+If \(|y|\ge0.10\), then \(v<0.15\). Since \(0.47^2+0.15^2<1/4\), both horizontal distances exceed \(0.47\) and are below \(0.53\). Choose the tile axis closest to horizontal and direct it rightward. Its inclination has absolute value at most \(\pi/4\). On the perpendicular axis the projections of both displacements have absolute value at most
+\[
+ \max_{0\le t\le\pi/4}(0.53\sin t+0.15\cos t)
+ =0.68/\sqrt2<1/2.
+\]
+To miss both marks, the projections on the first axis must therefore both have absolute value at least \(1/2\). Their signs must differ since the horizontal displacements straddle zero and the common vertical contribution is below \(0.15\) in magnitude. This requires projected separation at least one, impossible for marks \(a<1\) apart.
+
+\begin{minipage}[c]{.34\linewidth}
+\centering
+\begin{tikzpicture}[scale=3.12]
+\draw[thin,gridline] (-.71,0)--(.71,0) (0,-.71)--(0,.71);
+\foreach \s in {-1,1}{
+\filldraw[fill=sand,draw=rust,thick] (\s*.43,-.1) rectangle (\s*.57,.1);
+\filldraw[fill=pale,draw=sea,thick] (-.1,\s*.43) rectangle (.1,\s*.57);}
+\draw[ink,dashed] (-.57,.1)--(.1,-.57);
+\node[rust,above] at (.5,.1){\small \(M\)};
+\node[sea,right] at (.1,.5){\small \(M^\top\)};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.62\linewidth}
+\lead{The two arrangements.} A tile missing \(M\) has
+\[
+  0.43<|x|<0.57,\qquad |y|<0.10.
+\]
+A tile missing \(M^\top\) satisfies the transposed bounds. These boxes are disjoint, so the two tiles would be distinct. Their centers would be less than \(0.67\sqrt2<1\) apart. Their open inscribed disks would intersect. Thus one arrangement hits every tile. \(\square\)
+\end{minipage}
+
+Reflect the whole packing if necessary so that \(M\) works. Assign to each tile a closest mark in its own norm, breaking ties arbitrarily. All assigned marks are strictly interior, hence distinct. Of the 32 marks, exactly three remain unassigned. A tile may contain a mark that it was not assigned.
+
+
+\newpage
+\sect{4}{Excluding assignments by integer inequalities}
+The horizontal and vertical reflections preserve \(M\). The \(\binom{32}{3}=4960\) possible triples of unassigned marks give 1255 orbits. Indeed, the reflection in \(x=0\) fixes four marks and exchanges fourteen pairs. It fixes \(\binom43+4\cdot14=60\) triples. The other reflection and the half-turn fix none. Thus the orbit count is \((4960+60)/4\).
+
+For each representative the following calculation starts with 29 independent positions and orientations. It uses the support argument of FFMeat [1, Section 3]. For each assigned mark \(m_i\), and each closed angular interval \(a\), an integer polygon \(P_{ia}\) encloses all possible centers of tile \(i\) at angles in \(a\). It may be empty, a point, or a segment. We give the inequalities in physical units. Throughout, the test for an interval is allowed to keep extra centers. It may discard a center only when no packing consistent with the current branch can use that center and interval.
+
+\lead{Rays.} Angles modulo \(\pi/2\) lie in \([0,\pi/2]\). Subdivide using the 49 increasing integers in \code{GRID} from \(0\) to \(Q=1024\). The parameter \(k\) gives the angle \(2\arctan(k/Q)\), the ray \(g=(Q^2-k^2,2Qk)\) and length \(|g|=Q^2+k^2\). Use all four quarter turns. At \(k=Q\) the direction is the first ray rotated by a quarter turn. Its positive scale is immaterial. A direction is \emph{incident} to \(a\) if it is an endpoint direction modulo a quarter turn.
+
+For adjacent parameters \(k,l\) set \(\gamma_a=1-(l-k)^2/(2Q^2)\). A ray \(n\) between the two corresponding rays \(g,g'\) has \(n=\lambda g+\mu g'\) with \(\lambda,\mu\ge0\), and
+\begin{equation}
+ \gamma_a(\lambda|g|+\mu|g'|)\le |n|\le\lambda|g|+\mu|g'|. \tag{2}
+\end{equation}
+Project onto the bisector for the lower bound. The derivative of \(2\arctan t\) is at most two, so the half-angle is at most \((l-k)/Q\). Use \(\cos u\ge1-u^2/2\). The upper bound is the triangle inequality.
+
+\lead{Initial polygons.} The center \(x\) of tile \(i\) is within \(0.71\) of \(m_i\) in each board coordinate since \(\sqrt2/2<0.71\). Intersect this box with the wall constraints using the lesser endpoint value of \((\cos\theta+\sin\theta)/2\) as offset. Concavity makes this a lower bound. Next impose the following necessary conditions, with \(J\) a quarter turn.
+
+\smallskip
+\lead{(i) Its own mark.} For each signed normal \(n\), \(n\cdot(m_i-x)\le |n|/2\). Require this at one or both endpoint rays of its interval. Strict failure at both contradicts (2).
+
+\lead{(ii) Other assigned marks.} Such a mark \(p\) cannot be strictly interior. Some signed normal satisfies \(n\cdot(x-p)\ge |n|/2\). Thus at least one signed endpoint \(g\) satisfies \(g\cdot(x-p)\ge\gamma_a |g|/2\), by (2).
+
+\lead{(iii) Unassigned marks.} For any signed normal \(n\), the nearest-mark rule supplies \(j\in\{0,1,2,3\}\) with \(n\cdot(m_i-x)\le J^j n\cdot(p-x)\). This is linear in \(n\) for fixed \(j\), so some endpoint works. Its test is \((g-J^jg)\cdot x\ge g\cdot m_i-(J^jg)\cdot p\). If \(g\cdot(m_i-p)>0\) at both endpoints, \(j=0\) is impossible throughout. Test the six alternatives for \(j=1,2,3\) in this case. Otherwise skip the restriction. Omitting tests for distant marks is also safe.
+
+\newpage
+{\sffamily\bfseries\Large\color{ink}Pairwise separation and branching}\par\smallskip
+\lead{Support.} A square with unit axis \(e\) has half-width
+\[
+ S_e(n)=\tfrac12\bigl(|n\cdot e|+|n\cdot Je|\bigr).
+\]
+For disjoint interiors, there is a signed normal \(n\) of one of the two tiles with \(n\cdot(x_i-x_j)\ge S_{e_i}(n)+S_{e_j}(n)\). This is the separating-axis criterion. The difference of the two centered tiles is a convex polygon whose edge normals come from their edges. If the center difference were in the polygon interior, dilate that vector slightly while keeping it in the polygon. Represent the dilated vector as a difference of two tile points. Scaling both back gives interior points with the required difference, forcing interior overlap. Thus some supporting inequality separates the tiles, with equality allowed.
+
+For any signed grid ray \(g\), let \(W(a,g)\) be \(\gamma_a|g|/2\) if incident, and otherwise the lesser half-width at the two endpoint orientations of \(a\). In the latter case the signs of both scalar products are fixed in the interval interior. Their absolute sum is a nonnegative sinusoid and is concave. Both formulas give lower bounds.
+
+\lead{Pair lemma.} If the tiles have angles in \(a,b\), some signed grid ray \(g\) incident to \(a\) or \(b\) satisfies
+\begin{equation}
+ g\cdot(x_i-x_j)\ \ge\ W(a,g)+W(b,g). \tag{3}
+\end{equation}
+\emph{Proof.} Suppose the separating axis comes from interval \(a\). Its owner's support is \(|n|/2\). If \(a=b\), the other support is at least \(|n|/2\) too, so use (2) twice. If \(a\ne b\), the other tile's actual support is linear in \(n\) across this cone, as neither component can change sign in its interior. Interpolate it between the two endpoints and apply (2) to the owner. In either case strict failure of (3) at both ends contradicts separation. The argument for \(b\) is identical. \(\square\)
+
+\lead{Propagation.} Fix a source \(j\) and a target interval \(a\) for \(i\ne j\). For each \(g\), compute
+\[
+ T(g)=\min_{b}\left(\min_{y\in P_{jb}}g\cdot y+W(b,g)\right)
+\]
+over nonempty source polygons. When \(g\) is not incident to \(a\), restrict to source intervals incident to \(g\). An empty minimum supplies no alternative. By (3), a true center in \(P_{ia}\) must obey at least one of the half-plane inequalities
+\[
+                    g\cdot x_i\ge T(g)+W(a,g).
+\]
+A linear function on a bounded closed polygon takes its minimum at a vertex. The calculation uses the convex hull of an outer enclosure of the surviving pieces, as described below. Each source minimum includes the polygon containing the actual source center, for the ray furnished by (3). Thus this update preserves every packing compatible with the branch.
+
+\lead{Search.} A branch splits one coordinate of one tile at an integer midpoint, retaining equality in both children. Each cut preserves all compatible packings, and the two children cover the parent. A branch closes only if a label has lost every polygon or both children close. A depth or node limit returns \code{OPEN}. Skipping a pair or stopping propagation early cannot establish a contradiction by itself.
+
+\newpage
+\sect{5}{Exact checks and conclusion}
+\small
+\setlength{\parskip}{3.6pt}
+\lead{Wall polynomials.} In (1), put \(t=\tan(\theta/2)\in[0,1]\). With \(U=10^6\) and \(d,h,k\) now in millionths, multiplication by \(U(1+t^2)^2\) gives
+\[
+ p(t)=(U-h)+2(U-d)t+(2h-4k)t^2+2(U+d)t^3-(U+h)t^4.
+\]
+For \(t\in[r/b,(r+1)/b]\), substitute \(t=(r+(r+1)u)/(b(1+u))\) and multiply by \(b^4(1+u)^4\). Five strictly positive integer coefficients certify the closed interval, including its right endpoint by the leading coefficient. Otherwise bisect. In \code{cover.py} the five tests use \(8,8,1,1,1\) intervals respectively. For the first two, the subdivision points in units of \(1/128\) are \(0,32,48,49,50,52,56,64,128\) and \(0,32,48,50,51,52,56,64,128\).
+
+\lead{Integer polygons.} One tile side is \(4\,000\,000\) integer units and the half-board is \(11\,698\,000\). Round half-width lower bounds down. To intersect a polygon with a union of closed half-planes, retain vertices satisfying any test. An edge with two rejected endpoints cannot meet any half-plane. With two accepted endpoints, their convex hull contains the edge. For a mixed edge keep the furthest crossing from the accepted end, enclosing it by the corners of its smallest integer rectangle. Cross multiplication orders the crossings. Taking the convex hull contains the intersection with each half-plane separately, and hence with their union. If all vertices fail, linearity rules out the entire polygon.
+
+\lead{Redundant rays.} For rays \(u<v<w\) in one quadrant write \(v=\lambda u+\mu w\) with both coefficients positive. Let \(E\) denote the source minimum restricted to incident bins and \(W_a\) the rounded target width. The code drops \(v\) only outside target bins \([u,w)\) and only if \(E_v-1\ge\lambda E_u+\mu E_w\). For all such indices it first checks \(W_a(v)+1\ge\lambda W_a(u)+\mu W_a(w)\). Adding shows that strict failure of both outer tests implies failure at \(v\). At an outer target endpoint the unrestricted minimum only lowers that threshold. Successive removals preserve the union.
+
+\lead{Replay.} The checker uses integer coordinates below \(2^{24}\) in magnitude, normal components below \(2^{21}\), gaps below \(2^{49}\) and signed 128-bit cross products. It may leave small cuts unapplied. Every applied cut uses unshifted inequalities. The largest tree took 93 of the 301 allowed nodes. The second program is adapted from [1].
+
+\lead{Result.} Both calculations exclude all 1255 representatives and hence all 4960 triples. They share the marker argument and pair lemma. Neither assumes optimality for 28 tiles.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Calculation & Angle intervals & Excluded & Nodes & Max.\ depth\\
+\midrule
+Fast verifier & 48 & 1255 & 5691 & 11\\
+Adapted engine [1] & 48 & 1255 & 7137 & 11\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+It follows that no packing exists on the stated board. Every smaller board embeds in it. The infimum is attained by compactness of bounded center and angle domains, since containment and disjoint interiors are closed conditions. Thus \(s(29)>5.849\). \(\square\)
+
+\small
+\textbf{Sources and replay.}\par\noindent [1] FFMeat, \href{https://github.com/FFMeat/packing-28-unit-squares/tree/d0f86062a086592834b87d587424d96d3a505299}{\emph{Packing 28 unit squares}}, commit \code{d0f86062a086}, and \href{https://github.com/jlevy/squares/issues/1357}{\mbox{issue \#1357}}.\par\noindent [2] The Squares Project, \href{https://squaremath.org/cases/29.html}{case 29}, T-440, de Winter after Hosono, Karakus and Park.\par\noindent The feasibility control uses David Ellsworth's 28-tile design. GPT-6.3 Astra developed the two-arrangement argument and the accompanying verification. \par\noindent\textbf{Offline replay}\qquad \code{python3 -IB verify.py -{}-compare}
+\end{document}

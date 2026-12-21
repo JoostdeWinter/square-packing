@@ -18,6 +18,14 @@ The equality s(31) = 6 is a result of wlo2 ([issue 1132](https://github.com/jlev
 
 The folder [s30_598_dec21](s30_598_dec21/) holds a computer-assisted proof that s(30) ≥ 299/50 = 5.98, up from 21011063/3564000 ≈ 5.89536 on the Squares Project on 21 December 2026. The six by six grid gives s(30) ≤ 6. The search uses the marks of Wolfram Bentz and the cover check and starting table of wlo2, and it adapts the chord search of the s(31) check. A complete replay of all 2,751 classes takes about 20 minutes on two cores. Start with [README.md](s30_598_dec21/README.md). GPT-6.3 Astra did the work.
 
+## Small rotations for s(30)
+
+The folder [s30_small_rotations_dec21](s30_small_rotations_dec21/) holds two results on 30 unit squares that stay close to the board axes. If every square has a side of absolute slope at most T ≤ 1/12, the board side is at least 6 − T²/4. There is also an ε > 0 such that slopes of at most ε force a side of at least 6. The finite checks run in seconds with the Python standard library. Start with [README.md](s30_small_rotations_dec21/README.md). GPT-6.3 Astra did the work.
+
+## A lower bound for s(29)
+
+The folder [s29_5849_dec21](s29_5849_dec21/) holds a computer-assisted proof that s(29) > 5849/1000 = 5.849, up from 5.82124430693 on the Squares Project on 21 December 2026. The method builds on FFMeat's marks and polygon exclusions for 28 squares, and David Ellsworth's 28-square packing serves as a control. The full proof runs in about a minute. Start with [README.md](s29_5849_dec21/README.md). GPT-6.3 Astra did the work.
+
 ## Packings
 
 Packings of n unit squares in a square, each with a smaller side than the value listed by [the Squares Project](https://squaremath.org/) on the date shown.
