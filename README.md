@@ -104,6 +104,8 @@ The folder [n464_n509_n817](n464_n509_n817/) holds exactly certified packings of
 
 The folder [n861](n861/) holds an exactly certified packing of 861 squares with side 29.795414630711, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from cosmorin's public packing. The search and the certificate were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
 
+The folder [n862](n862/) holds an exactly certified packing of 862 squares with side 29.812086455883, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from alessandrodaldossi's public packing. The search and the certificate were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
+
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
@@ -164,6 +166,7 @@ Above 324 squares:
 <a href="n464_n509_n817/figures/n817.png"><img src="n464_n509_n817/figures/n817.png" alt="Packing of 817 squares" width="120"></a>
 <a href="kaggle_level_dec17/n847/n847.png"><img src="kaggle_level_dec17/n847/n847.png" alt="Packing of 847 squares" width="120"></a>
 <a href="n861/n861.png"><img src="n861/n861.png" alt="Packing of 861 squares" width="120"></a>
+<a href="n862/n862.png"><img src="n862/n862.png" alt="Packing of 862 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n876.png"><img src="pinwheels_dec16/figures/n876.png" alt="Packing of 876 squares" width="120"></a>
 <a href="kaggle_level_dec17/n902/n902.png"><img src="kaggle_level_dec17/n902/n902.png" alt="Packing of 902 squares" width="120"></a>
 <a href="kaggle_level_dec17/n907/n907.png"><img src="kaggle_level_dec17/n907/n907.png" alt="Packing of 907 squares" width="120"></a>
