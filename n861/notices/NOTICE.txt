@@ -1,0 +1,14 @@
+Sources and licences for this folder
+====================================
+
+Starting layout: cosmorin's public packing of 861 squares (upstream origin: jazivxt),
+read from Cosm0rder, Squares in Squares Database, 21 December 2026,
+https://github.com/Cosm0rder/squares-in-squares-database
+Listed source: https://www.kaggle.com/code/goodpjw2008/squares-in-squares-hopper-records-lb-22-07253
+Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Changes: squares were moved by a numerical search, and the coordinates were converted to exact
+rational form.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.
