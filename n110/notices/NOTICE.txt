@@ -1,0 +1,16 @@
+Sources and licences for this folder
+====================================
+
+Starting layout: the public packing of 156 squares found by Doğa Özden and improved by
+Mishapolk, as credited by the Squares Project, https://squaremath.org/cases/156.html
+It was read from Cosm0rder, Squares in Squares Database, 21 December 2026,
+https://github.com/Cosm0rder/squares-in-squares-database
+which takes it from prvsiyan's notebook A Square Deal,
+https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings
+Licence: Apache License 2.0, see Apache-2.0.txt.
+
+Changes: layers of squares were removed, the remaining squares were exchanged and moved by a
+numerical search, and the coordinates were converted to exact rational form.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.

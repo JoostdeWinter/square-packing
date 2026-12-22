@@ -39,6 +39,7 @@ Packings of n unit squares in a square, each with a smaller side than the value 
 | n | Side, rounded up | Squares Project value | Date |
 | ---: | ---: | ---: | :--- |
 | [90](n90/) | 9.994038766610 | 9.998277166926 | 15 November 2026 |
+| [110](n110/) | 10.994566127503 | 10.9967833966315916 | 22 December 2026 |
 | [127](n127/) | 11.800793726615 | 11.8017538904864874 | 17 November 2026 |
 | [132](n132/) | 11.976048383604 | 11.9856801988458088 | 11 November 2026 |
 | [157](n157/) | 12.993302611344 | 13 | 11 November 2026 |
@@ -65,6 +66,8 @@ The folders for n = 227, 229 and 260 hold the coordinates, an exact rational cer
 For n = 227, 229 and 260, the numerical search, rational certificate construction, checking and visualization were performed with OpenAI Codex agents under the direction of Joost de Winter. For n = 172 and 199, this work was performed with Claude (Anthropic) under the direction of Joost de Winter. For n = 132, 157 and 297, this work was performed with Claude Fable 5.2 (Anthropic) under the direction of Joost de Winter.
 
 For n = 90, the local search was run with GPT-6.1 Sol Max (OpenAI), and the local optimization, rational certificate, checking and figures were produced with Claude Fable 5.2 (Anthropic), under the direction of Joost de Winter.
+
+For n = 110, the search and the certificate were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter. The packing starts from the public packing of 156 squares by Doğa Özden and Mishapolk. Its side is level with the best Kaggle per-puzzle score.
 
 For n = 127, 268, 270 and 299, the search, optimization and rational certificate were produced with GPT-6.2 Sol (OpenAI), and the repository files, checks and figure with Claude (Anthropic), under the direction of Joost de Winter. The folders name the public compilations the arrangements come from.
 
@@ -119,6 +122,7 @@ Tilted squares are orange and upright squares are blue. Click a figure to enlarg
 Below 325 squares:
 
 <a href="n90/n90_record.png"><img src="n90/n90_record.png" alt="Packing of 90 squares" width="120"></a>
+<a href="n110/n110.png"><img src="n110/n110.png" alt="Packing of 110 squares" width="120"></a>
 <a href="n127/n127_record.png"><img src="n127/n127_record.png" alt="Packing of 127 squares" width="120"></a>
 <a href="n132/n132_record.png"><img src="n132/n132_record.png" alt="Packing of 132 squares" width="120"></a>
 <a href="n157/n157_record.png"><img src="n157/n157_record.png" alt="Packing of 157 squares" width="120"></a>
