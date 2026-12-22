@@ -106,6 +106,8 @@ The folder [n861](n861/) holds an exactly certified packing of 861 squares with 
 
 The folder [n862](n862/) holds an exactly certified packing of 862 squares with side 29.812086455883, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from alessandrodaldossi's public packing. The search and the certificate were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
 
+The folder [n932](n932/) holds an exactly certified packing of 932 squares with side 30.932447667953, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from akibshaikh07's public packing. The search and the certificate were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
+
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
@@ -173,6 +175,7 @@ Above 324 squares:
 <a href="n735_n912_n978/figures/n912.png"><img src="n735_n912_n978/figures/n912.png" alt="Packing of 912 squares" width="120"></a>
 <a href="kaggle_level_dec22/figures/n924.png"><img src="kaggle_level_dec22/figures/n924.png" alt="Packing of 924 squares" width="120"></a>
 <a href="kaggle_level_dec22/figures/n925.png"><img src="kaggle_level_dec22/figures/n925.png" alt="Packing of 925 squares" width="120"></a>
+<a href="n932/n932.png"><img src="n932/n932.png" alt="Packing of 932 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n937.png"><img src="pinwheels_dec16/figures/n937.png" alt="Packing of 937 squares" width="120"></a>
 <a href="n735_n912_n978/figures/n978.png"><img src="n735_n912_n978/figures/n978.png" alt="Packing of 978 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n999.png"><img src="pinwheels_dec16/figures/n999.png" alt="Packing of 999 squares" width="120"></a>
