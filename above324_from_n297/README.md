@@ -38,7 +38,7 @@ The value recorded for 332 before this packing was T-174 plus the same 35 square
 
 **Not done.** The certificates have not been checked with the tools of the Squares Project.
 
-**Lineage and credit.** The packing of 297 squares in this repository, which builds on T-174. The added squares at 332 are those of the row it supersedes. The corner arrangement at 409 is my own.
+**Lineage and credit.** The packing of 297 squares in this repository, which builds on T-174. The added squares at 332 are those of the row it supersedes. The corner arrangement at 409 is new.
 
 **AI assistance.** The construction and the checks were produced with Claude Fable 5.2 (Anthropic) under my direction.
 

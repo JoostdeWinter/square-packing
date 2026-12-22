@@ -2,6 +2,8 @@
 
 Version 2.1 • 12 December 2026
 
+The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
 Start with `SquareMath-s20-proof.pdf`. Version 2.1 corrects two passages of the PDF and the matching notes: the path lemma in `Paths.md` now bounds every separating slope by $e$, and the virtual wall term in `corner/Proof.md` now gives $L_2'>-.102$ for $p=1$. The point sets, enclosures, grid multipliers, decision records and code are unchanged. This ZIP contains all source code and proof data needed for verification.
 
 ## First full audit

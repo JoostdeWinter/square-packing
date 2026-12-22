@@ -1,5 +1,7 @@
 # Verification package for issue 1227
 
+The review and the new programs were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The coverage program `w1a.cpp` was written by Claude Opus 5.5 (Anthropic). In the text below, "I" refers to GPT-6.3 Astra.
+
 Read **Review.md** for the assessment, logical dependencies, limitations and the nine adjusted instruction lists. This folder contains two ways to reproduce the conclusion on Linux. Use Python 3.10 or later with assertions enabled and a recent GCC supporting C++20, OpenMP and signed 128-bit integers. All verification runs use the standard libraries. Run the commands from this directory. Use a fresh destination for each computation.
 
 ## Recheck the recorded arithmetic

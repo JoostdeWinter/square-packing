@@ -2,6 +2,8 @@
 
 Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5 and s(94) = 10, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
+The searches, proofs and programs were produced with AI models, which Joost de Winter prompted and steered. The text below and the folders name the models. This also holds for earlier work that the files cite under his name, such as "de Winter's verifier" or "de Winter's method". Work of other people is credited in the folders.
+
 ## Candidate proof of s(20) = 5
 
 The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with the paper, [SquareMath-s20-proof.pdf](s20_proof/SquareMath-s20-proof.pdf). `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
@@ -195,4 +197,4 @@ The folder [attachments](attachments/) holds the ZIP files that support issues a
 
 ## Licence
 
-All files are released under the MIT licence (see `LICENSE`).
+Files are released under the MIT licence (see `LICENSE`), except where a folder names another licence. For example, files by Hakan Karakuş are under Apache 2.0 and CC BY 4.0.

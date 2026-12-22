@@ -1,5 +1,7 @@
 # Does the argument for twenty squares hold?
 
+This review and its programs were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. In the text below, "I" and "my" refer to the model.
+
 **Assessment on 14 December 2026.** My assessment is that the computer-assisted argument establishes $s(20)=5$. I found no fatal mathematical or computational error. The strongest evidence is a second route through the finite part of the proof. A different enumeration bounds the required work by 403 assignments. Fresh elimination code excludes each one, starting with the assigned points. The conclusion depends on the soundness of the mathematical rules and their implementations. This review combines source inspection with exact computation. It provides no formal proof-assistant certificate or independent human referee report.
 
 The public [submission and replies](https://github.com/jlevy/squares/issues/1227) identify two inputs.

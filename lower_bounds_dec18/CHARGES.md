@@ -1,6 +1,6 @@
 # Line measures for unit-square packing
 
-Write $s(n)$ for the least side length of a square containing $n$ unit squares. Each tile may rotate independently. Their interiors must be disjoint and contact at the boundary is allowed. The data for each theorem are the corresponding row of `charges.csv` and the three short integer files in `charges/n`. The proofs use Joost de Winter's charge method and chord estimates. The second implementation is adapted from Hakan Karakuş's check for nine by nine boards. See [sources](SOURCES.md).
+Write $s(n)$ for the least side length of a square containing $n$ unit squares. Each tile may rotate independently. Their interiors must be disjoint and contact at the boundary is allowed. The data for each theorem are the corresponding row of `charges.csv` and the three short integer files in `charges/n`. The proofs use the charge method and chord estimates of the [16 December package](../lower_bounds_dec16/), produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The second implementation is adapted from Hakan Karakuş's check for nine by nine boards. See [sources](SOURCES.md).
 
 ## 1. Why the test works
 

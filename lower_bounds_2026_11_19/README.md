@@ -18,7 +18,7 @@ Run `python3 verify.py` for the exact comparisons, measure construction, digests
 
 ## Credit and benchmarks
 
-Joost de Winter after Hiroaki Hosono. Hosono developed the source measure constructions. De Winter's earlier search packages developed and reweighted the rectangle measures and integer verifier. This continuation used Codex for numerical search, mathematical derivation and certificate construction. The per-case manifest identifies the input measure and its SHA-256. Original license notices are in `notices/`.
+Joost de Winter after Hiroaki Hosono. Hosono developed the source measure constructions. Earlier search packages, made with OpenAI Codex under the direction of Joost de Winter, developed and reweighted the rectangle measures and integer verifier. This continuation used Codex for numerical search, mathematical derivation and certificate construction. The per-case manifest identifies the input measure and its SHA-256. Original license notices are in `notices/`.
 
 SquareMath revision 1015fc175fa4e2c01f912d915d784100e36d3bab. Local proof packets have not been submitted by this search.
 

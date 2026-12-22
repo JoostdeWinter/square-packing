@@ -1,6 +1,8 @@
 # Issue attachments
 
-ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists the checksum of every file. All files are released under the MIT licence of this repository (see `../LICENSE`).
+ZIP files supporting issues and comments on jlevy/squares. `SHA256SUMS` lists the checksum of every file. Files are released under the MIT licence of this repository (see `../LICENSE`), except where a ZIP names another licence.
+
+The files were produced with AI models under the direction of Joost de Winter. This also holds where a ZIP says that he developed a method or a packing, as in `lower-161-188.zip` and `exact-157-degree-734.zip`. The packing of 157 squares was produced with Claude Fable 5.2 (Anthropic), see [n157](../n157/).
 
 | File | Issue |
 |---|---|

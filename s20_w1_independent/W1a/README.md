@@ -63,7 +63,9 @@ prepared after earlier author-side experiments. The archive documents the
 process through a condensed history. Its hashes establish byte identity.
 They cannot independently establish prior exposure or event chronology.
 
-OpenAI Codex prepared this comparison on the author's side. This stage had
+The frozen verifier was written by a separate session of Claude Opus 5.5
+(Anthropic). GPT-6.3 Astra (OpenAI) prepared this comparison on the
+author's side. Both worked under the direction of Joost de Winter. This stage had
 access to L, both verifiers and their outputs. The replay used the incoming
 source unmodified under GCC 14.2.0 with eight OpenMP threads. All ten
 survivor and count files matched byte for byte. See replay.log and

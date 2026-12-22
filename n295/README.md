@@ -20,6 +20,10 @@ The packings for n = 262 and n = 295 share the band. The packing for n = 295 is 
 
 The certificate proves the upper bound s(295) <= side. It makes no statement on optimality. No local optimality test was run, and the figure shows small gaps, so a further small reduction of the side is likely possible.
 
+## Credit
+
+The construction, the search and the rational certificate were produced with Gemini Carbon (Google). The conversion to the witness format and the checks were run with Claude (Anthropic). Both worked under the direction of Joost de Winter.
+
 ## Files
 
 - `n295_exact.json`: exact rational coordinates (centre and unit edge direction of each square) and the side.
