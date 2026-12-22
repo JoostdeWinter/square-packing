@@ -1,0 +1,26 @@
+Sources and licences for this folder
+====================================
+
+All starting layouts and exchanged pieces were read from Cosm0rder, Squares in Squares
+Database, version 41, 21 December 2026, https://github.com/Cosm0rder/squares-in-squares-database
+Its file per_size.csv names the source, author and licence of each count.
+
+593: prvsiyan, A Square Deal: Research to Verified Packings,
+https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings (Apache 2.0),
+with a piece of the public 335-square packing by JoeGun (jonathan1506) (CC BY 4.0).
+
+735: folder n735_n912_n978 of this repository, whose README gives the earlier credits,
+with the end pattern of the public 534-square packing by JoeGun (jonathan1506) (CC BY 4.0).
+
+924: goodpjw2008, Squares in Squares Union and Register Packings (CC BY 4.0),
+https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings
+
+925: cosmorin, through the same dataset (CC BY 4.0).
+
+Changes: squares were exchanged and moved by a numerical search, and the coordinates were
+converted to exact rational form.
+
+Apache-2.0.txt: the Apache License 2.0, for the 593-square source.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.
