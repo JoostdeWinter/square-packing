@@ -1,0 +1,17 @@
+Sources and licences for this folder
+====================================
+
+817: starts from the public packing in prvsiyan, A Square Deal: Research to Verified Packings,
+https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings (Apache 2.0).
+Its credit line names JoeGun (jonathan1506), avazaku and Ross Wade's hopper.
+
+464 and 509: pinwheels in the style of Evan Daniel's packings,
+https://github.com/evand/square-packing (MIT).
+
+Changes: squares were moved by a numerical search, and the coordinates were converted to exact
+rational form.
+
+Apache-2.0.txt: the Apache License 2.0, for the 817-square source.
+Evan-Daniel-LICENSE.txt: the MIT licence of Evan Daniel's square-packing code and atlas.
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.
