@@ -1,0 +1,354 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[margin=26mm,top=25.5mm,bottom=25.5mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{float,amsmath,amssymb,graphicx,fancyhdr,xcolor,enumitem,fontspec,unicode-math,booktabs,tikz,caption}
+\usepackage[unicode,bookmarksnumbered,hidelinks]{hyperref}
+\hypersetup{pdfauthor={Joost de Winter},pdftitle={Packing thirty unit squares in a square of side six},pdfsubject={A computer-assisted argument for s(30) = 6. Review manuscript, 22 December 2026.}}
+\setmainfont{LiberationSerif}[Path=/usr/share/fonts/truetype/liberation/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic,Ligatures=TeX]
+
+\setmathfont{DejaVuMathTeXGyre.ttf}[Path=/usr/share/fonts/truetype/dejavu/,Scale=0.885]
+\setmonofont{DejaVuSansMono.ttf}[Path=/usr/share/fonts/truetype/dejavu/,Scale=0.792]
+\definecolor{blue}{HTML}{143953}
+\definecolor{rulegray}{HTML}{475969}
+\definecolor{markink}{HTML}{00615F}
+\definecolor{accent}{HTML}{943E21}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Packing thirty unit squares in a square of side six}
+\fancyhead[R]{\small\color{rulegray}Review manuscript}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=6pt,justification=raggedright,singlelinecheck=false}
+\setlength{\parindent}{1.35em}
+\setlength{\parskip}{1.5pt}
+\setlength{\intextsep}{11pt plus 2pt minus 1pt}
+\setlength{\textfloatsep}{12pt}
+\setlength{\floatsep}{12pt}
+\setlength{\emergencystretch}{1.3em}
+\linespread{1.055}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2.65ex plus -.5ex minus -.25ex}{.85ex plus .1ex}{\normalfont\fontsize{17}{20}\selectfont\bfseries\color{blue}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-2.05ex plus -.3ex minus -.15ex}{.6ex plus .1ex}{\normalfont\fontsize{13.4}{16}\selectfont\bfseries}}
+\makeatother
+\newcommand{\lead}[1]{\par\noindent\textbf{#1.}\enspace}
+\newcommand{\fn}[1]{\texttt{#1}}
+\newcommand{\msize}{2.25pt}
+\newcommand{\cv}[1]{\begin{scope}[rotate around={#1:(3,3)}]
+\foreach \j in {0,2,4}{
+  \foreach \x in {1,...,5}{\fill[markink](\x,.875+.85*\j)circle[radius=\msize];}
+  \foreach \x in {0,...,5}{\fill[markink](.5+\x,1.725+.85*\j)circle[radius=\msize];}}
+\end{scope}}
+\newcommand{\board}{\draw[line width=.9pt,blue](0,0)rectangle(6,6);}
+\newcommand{\done}{\unskip\nobreak\hfill\(\square\)}
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{23}{27}\selectfont\bfseries Packing thirty unit squares\\in a square of side six\par}
+\vspace{6pt}
+{\large A computer-assisted argument for \(s(30)=6\)\par}
+\vspace{6pt}
+{Joost de Winter\par}
+\vspace{4pt}
+{\small\itshape Review manuscript \enspace\(\cdot\)\enspace 22 December 2026}
+\end{center}
+\phantomsection\pdfbookmark[1]{Abstract}{abstract}
+\begin{list}{}{\setlength{\leftmargin}{4mm}\setlength{\rightmargin}{4mm}\setlength{\topsep}{3pt}}\item[]
+\small\noindent\textbf{Abstract.}
+Thirty unit squares fit in a square of side six. Can independent rotations reduce that side length? We give a computer-assisted argument that the answer is no. A packing on a smaller board would give thirty disjoint closed squares strictly inside a board of side six. Assigning each tile one of 33 fixed marks gives 2,751 cases up to reflection. Direct searches exclude 2,587 cases. For the other 164, we compare four assignments of the same packing and consider the last of their classes in a fixed order. The recorded searches close all 5,470,722 terminal branches without assuming a fixed positive clearance. A complete rerun on a second computer reproduced every count. The conclusion depends on the geometric exclusion rules and their implementation. We provide the source files and inputs for independent review.
+\end{list}
+\section{Introduction}
+Let \(s(n)\) denote the least side length of a square board that can contain \(n\) closed unit squares with pairwise disjoint interiors. We allow a different orientation for each tile. A tile may touch another tile or the boundary of the board. Filling any thirty cells of a six-by-six grid gives \(s(30)\leq 6\). The problem is to rule out every board of smaller side length.
+
+\lead{Proposed theorem}For thirty independently oriented unit squares, \(s(30)=6\).
+
+\subsection{Reduction to a strict packing}\label{strict}
+Suppose a packing exists at side length \(L<6\). Enlarge the board and all its tiles by the factor \(6/L\). Inside each enlarged tile place a concentric unit square with the same orientation. The replacement lies in the interior of its predecessor. Thus the new closed tiles are pairwise disjoint and lie strictly inside \((0,6)^2\). We call this a \emph{strict packing}.
+
+It suffices to exclude a strict packing. Its gaps could be arbitrarily small, so every search sets the prescribed wall margin to zero. A contradiction may still use the fact that a gap is strictly positive. This distinction allows the original grid construction, in which adjacent tiles touch.
+
+\subsection{The four assignments}
+Imagine keeping the tiles fixed while turning a pattern of marks through four successive orientations. Each orientation gives a way to label those same tiles. A difficult label pattern may be impossible once we know which patterns can occur in the other three orientations. A single ordering of the cases makes that information available without any symmetry assumption on the packing.
+
+\clearpage
+\section{Methods}
+\subsection{A set of marks that meets every tile}\label{cover}
+We use the 33 marks of Bentz (Figure~\ref{marks}). The six rows have heights
+\[
+ y_j=\frac78+\frac{17}{20}j,\qquad j=0,1,\ldots,5.
+\]
+Even rows contain marks at \(x=1,\ldots,5\). Odd rows contain marks at \(x=1/2,3/2,\ldots,11/2\).
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=.90,font=\small]
+\foreach \j in {0,...,5}{\draw[blue!23,densely dashed](0,.875+.85*\j)--(6,.875+.85*\j);}
+\fill[markink!14] (2,2.575)--(3,2.575)--(2.5,3.425)--cycle;
+\draw[markink,thick] (2,2.575)--(3,2.575)--(2.5,3.425)--cycle;
+\foreach \j in {0,...,5}{\foreach \w in {0,6}{\draw[accent,thick,fill=white] (\w,.875+.85*\j)circle[radius=1.9pt];}}
+\draw[blue,line width=.9pt](0,0)--(6,0)--(6,6)--(0,6)--cycle;
+\cv{0}
+\foreach \k in {0,1,...,6}{\draw[blue](\k,0)--++(0,-.08)node[below,inner sep=2pt]{\k};}
+\node[anchor=east] at (-.14,.875){\(7/8\)};
+\node[anchor=east] at (-.14,5.125){\(41/8\)};
+\begin{scope}[xshift=8.45cm]
+\board\cv{90}
+\foreach \k in {0,1,...,6}{\draw[blue](\k,0)--++(0,-.08)node[below,inner sep=2pt]{\k};}
+\end{scope}
+\node at (3,-.88){(a) Original marks};
+\node at (11.45,-.88){(b) After a quarter turn};
+\end{tikzpicture}
+\caption{The 33 marks in two orientations. The hollow circles on the walls in (a) are auxiliary points. The shaded triangle has diameter one. Only the solid dots can be assigned to tiles.}\label{marks}
+\end{figure}
+
+\lead{Lemma 1}Every closed unit square strictly inside the board contains a mark.
+
+\smallskip\noindent\emph{Proof.} First suppose the center lies between the lowest and highest rows. Add a point on each vertical wall at each row height. Triangulate each strip between consecutive rows using horizontal edges, staggered diagonals and wall edges. Each triangle has diameter at most one, since the squared length of a diagonal is
+\[
+ (1/2)^2+(17/20)^2=389/400<1.
+\]
+Use the tile's own axes and put its center at the origin. If all three vertices of a triangle containing the center missed the tile, each would violate one of the bounds \(\pm x\leq 1/2\) or \(\pm y\leq 1/2\). Opposite violations would give two vertices more than one unit apart. A single type of violation would place the whole triangle on one side of the origin.
+
+With two types, reflect the axes so the violations are \(x>1/2\) and \(y>1/2\). The diameter bound then gives \(x>-1/2\) and \(y>-1/2\) at every vertex. Each vertex thus satisfies \(x+y>0\), again excluding the origin. The tile contains a vertex, which cannot lie on a wall.
+
+For a center outside the rows, let \(c,s\geq 0\) be the absolute direction cosines of a tile side and let \(r=(c+s)/2\) be the half-width parallel to either board axis. A horizontal or vertical line at distance \(d\leq r\) from the center cuts a chord of length
+\begin{equation}\label{chord}
+ \ell(d)=\min\left\{\frac{1}{\max(c,s)},\frac{r-d}{cs}\right\}\qquad(cs>0).
+\end{equation}
+Indeed, for a horizontal line the two side strips give intervals of lengths \(1/c\) and \(1/s\) whose midpoints are \(d/(cs)\) apart. Their intersection gives~\eqref{chord}. When \(cs=0\) the chord has length one for \(d\leq 1/2\). In either case \(\ell(d)\geq1\) if \(d\leq r-cs\).
+
+The center is at least \(r\) from the nearer horizontal wall. Its distance to the nearest row is therefore at most \(7/8-r\). Writing \(w=c+s\in[1,\sqrt2]\) gives
+\[
+ 2r-cs=w-\frac{w^2-1}{2}\ \geq\ \sqrt2-\frac12\ >\ \frac78.
+\]
+The row thus cuts a chord of length at least one. It contains a mark because all gaps, including those to the walls, are at most one.\done
+
+\subsection{Enumerating the assignment classes}\label{enumeration}
+Assign each tile a mark minimizing the maximum absolute coordinate difference from its center in the tile's own frame. By Lemma~1 this minimum is at most \(1/2\). Resolve ties arbitrarily. Two disjoint closed tiles cannot choose the same mark, so exactly three marks are unassigned. An unassigned mark can still lie inside a tile that chose a different mark.
+
+There are \(\binom{33}{3}=5{,}456\) vacancy triples. Reflection in \(x=3\) fixes three marks and exchanges fifteen pairs. An invariant triple consists of all three fixed marks or of one fixed mark and one exchanged pair. Thus \(1+3\cdot15=46\) triples are fixed, and the number of classes is
+\begin{equation}\label{classes}
+ 46+\frac{5{,}456-46}{2}=2{,}751.
+\end{equation}
+The verifier orders the marks by increasing \(x\), then by increasing \(y\). It encodes the occupied marks in a 33-bit integer, starting at bit zero. The smaller of the two reflected integers represents the class. Sorting these representatives gives the zero-based indices used in the files. A separate permutation of these indices governs the four assignments.
+
+\subsection{A common order for the four views}\label{order}
+A \emph{direct} exclusion rules out a class in one view alone. A \emph{conditional} exclusion rules it out when the other three classes occur no later in one fixed order (Figure~\ref{views}).
+
+\begin{figure}[H]
+\centering
+\renewcommand{\msize}{3.35pt}
+\begin{tikzpicture}[scale=.544]
+\foreach \h/\angle in {0/0,7.40/90,14.80/180,22.20/270}{
+\begin{scope}[xshift=\h cm]
+\board\cv{\angle}
+\node[below,font=\small] at (3,-.04) {\(\angle^\circ\)};
+\end{scope}}
+\end{tikzpicture}
+\caption{A tile can choose a different mark in each view. Its center and orientation must agree across all four views when expressed in one frame.}\label{views}
+\end{figure}
+\lead{Lemma 2}Direct or conditional exclusions for all classes suffice to rule out a strict packing.
+
+\smallskip\noindent\emph{Proof.} Given a strict packing, make all four assignments independently. Choose a view whose class comes last among the four. Rotate to that view and, if necessary, reflect it to its chosen representative. Reflection reverses the order of quarter turns, so it only permutes and reflects the other views. Their reflection classes still occur at or before the chosen class.
+
+A direct exclusion rules out the chosen view. Otherwise the three other classes meet the conditional hypothesis. Including the endpoint allows ties.\done
+
+
+\lead{Example}Suppose the four views have positions 9, 41, 12 and 41 in the common order. Choose either view at position 41. Its conditional search must allow positions 1 through 41 for each other view. It can ignore all later positions. This works even if the two views at position 41 assign different marks to the same physical tile.
+
+\smallskip\lead{Matching the tiles}A mark in the chosen view and one in another view can belong to a common tile only if their distance in a common frame is at most \(\sqrt2\). For some common angle interval the two possible center regions must also intersect when expressed in one frame. Their projections on \(x,y,x+y,x-y\) must therefore overlap.
+
+For each alternative assignment, these tests give a bipartite graph with thirty assigned marks on each side. Each physical tile joins one mark on the left to one on the right, and the thirty joins form a perfect matching. If no such matching exists, the alternative is impossible. Even when several matchings remain, deleting impossible edges can tighten the outer bounds on the centers.
+
+\subsection{Continuous positions and angles}\label{domains}
+For each assigned mark \(a\), the search tracks the possible center \(p_i\) of its tile \(i\) as a function of its angle. By quarter-turn symmetry of a tile, \(0\leq\theta\leq\pi/2\) suffices. Set
+\[
+ t=\tan(\theta/2),\qquad u(t)=\frac{(1-t^2,\,2t)}{1+t^2}.
+\]
+This direction is rational at rational endpoints. Each interval of \(t\) covers a continuum of angles. Within it a convex polygon encloses the admissible centers. A unit is measured in one million ticks. The bounds include positions between ticks.
+
+Both components of \(p_i-a\) in the tile frame must have absolute value at most \(1/2\), and \(a\) must be a nearest mark. A separate integer calculation verifies all \(33\cdot64=2{,}112\) initial polygons. For a search using 56 or 64 intervals, take the convex hull of all old polygons whose open parameter intervals meet the interior of the new interval. Their closures cover the endpoints. Intersections with wall inequalities retain all feasible centers.
+
+
+\smallskip\lead{Separation}Let \(u_i,v_i\) be the orthonormal side directions of tile \(i\). Its support relative to its center in direction \(n\) is
+\[
+ h_i(n)=\tfrac12\bigl(|n\cdot u_i|+|n\cdot v_i|\bigr).
+\]
+Two disjoint closed tiles admit a signed side normal \(n\) of one of them for which
+\begin{equation}\label{axis}
+ n\cdot(p_j-p_i)>h_i(n)+h_j(n).
+\end{equation}
+This follows because the difference polygon of the centered tiles has only edge directions inherited from the two squares. Endpoint directions bound the region in which separation is impossible for all remaining choices of the other tile. The implementation retains boundary points conservatively.
+
+Each tile has one family of angle and center regions shared across all neighbors. Different pair tests may leave choices that cannot hold simultaneously. Such a surviving region requires more work. Only a contradiction closes a branch.
+
+\subsection{Line tests and branching}
+Six disjoint chords of length at least one cannot fit with positive clearances on a segment of length six. Equation~\eqref{chord} gives a central interval of tile positions that guarantee a long chord on a selected line. Among six candidate tiles at least one must leave its interval. The search branches on the first tile to leave and on which side it leaves. The continuation in which all six stay inside is impossible.
+
+The extended search also uses integer points. A vertical chord of length at least one inside the board contains a point of height \(1,2,3,4\) or \(5\). Each point can belong to at most one tile. Even a shorter chord can be forced through an integer level by the range of its center. The same reasoning applies to horizontal lines.
+
+Another split distinguishes \(|n_x|\geq|n_y|\) from \(|n_y|\geq|n_x|\) in~\eqref{axis}. These alternatives exhaust all directions and overlap at equality. Each child retains the corresponding bounds on separation. Along a path of tiles the checker combines lower bounds for projected widths. Other branches bisect a coordinate, keeping the midpoint in both children. Floating-point scores may choose a split. The geometric exclusions use integer inequalities.
+
+\subsection{A width constraint for groups of five}\label{rank}
+Sorting the thirty centers by \(x\) gives six consecutive groups of five. Sorting by \(y\) gives six more. The width of each group is the difference of its extreme coordinates on the sorting axis.
+
+
+\smallskip\lead{Auxiliary result}In a strict packing, at least one of the twelve groups has width greater than \(K=\sqrt2-1\).
+
+\smallskip\noindent\emph{Reduction.} Suppose every width were at most \(K\). Label each tile by its two group numbers. Equal labels would give center distance at most \(\sqrt2 K<1\), forcing overlap of the inscribed open disks. Thus thirty distinct labels occupy a six-by-six table with exactly five entries in each row and column. The six vacancies form a permutation.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=.63,font=\small]
+\foreach \x/\y in {0/1,1/4,2/2,3/5,4/0,5/3}{
+ \fill[blue!10] (\x,\y)rectangle ++(1,1);
+ \draw[blue,thick] (\x+.27,\y+.27)--(\x+.73,\y+.73) (\x+.27,\y+.73)--(\x+.73,\y+.27);
+}
+\draw[blue!60,step=1] (0,0)grid(6,6);
+\foreach \k in {1,...,6}{\node at (\k-.5,-.4){\k};\node at (-.4,\k-.5){\k};}
+\draw[->,accent,line width=1.3pt] (.16,2.5)--(1.89,2.5);
+\draw[->,accent,line width=1.3pt] (5.84,2.5)--(3.11,2.5);
+\node at (3,-1.15){Group in \(x\)};
+\node[rotate=90] at (-1.24,3){Group in \(y\)};
+\node[anchor=west,text width=8.5cm,inner sep=0pt] at (7.5,3) {In row 3 the vacancy is in column 3. Starting at the left wall, the first run visits columns 1 and 2. Starting at the right wall, the second run visits columns 6, 5 and 4. The proof follows each run towards the vacancy.};
+\end{tikzpicture}
+\caption{An example of the table of group labels under the narrow-width assumption. A cross denotes an unused pair of labels. These six vacancies are distinct from the three marks left unassigned in Section~\ref{enumeration}. No label prescribes a unit cell for the center.}\label{tableofranks}
+\end{figure}
+For each run in Figure~\ref{tableofranks}, the auxiliary proof adds the wall inequality and the separation inequalities between successive tiles. The transverse span bounds how much a change in separating slope can save. This forces the signed displacements from nominal half-integer coordinates towards the vacancy. Diagonal neighbors restrict which displacements can be largest.
+
+After these deductions, 1,666 assignments remain over 30 representative vacancy permutations. A separate calculation gives a contradiction if each tile’s side nearest horizontal has absolute slope at most \(1/9\). The remaining calculation considers each possible tile exceeding this threshold, using intervals for its slope and displacements. The full replay checks both auxiliary calculations. Appendix~\ref{replay} identifies their proofs and source files.
+
+\lead{Using the width constraint}For either coordinate, sort the lower and upper bounds separately to obtain \(L_j\) and \(U_j\), indexed from zero. Each true order statistic lies between its corresponding bounds, even with ties. Hence
+\[
+ \text{width of the group beginning at }j\ \leq\ U_{j+4}-L_j,
+ \qquad j=0,5,\ldots,25.
+\]
+The checker uses \(W=0.414213<K\). Fix one tile's coordinate at \(t\) and repeat the two sorts. The values of \(t\) for which all six upper bounds on width are at most \(W\) form an interval, possibly empty. To see this, remove that tile and write \(a,b\) for the other upper entries at \(j+3,j+4\), and \(c,d\) for the lower entries at \(j-1,j\). Use sentinels outside the board for missing entries. Reinsertion gives the bound
+\[
+ \min\{b,\max\{a,t\}\}-\min\{d,\max\{c,t\}\}.
+\]
+Since \(d\leq a\), it decreases weakly up to \(d\), is constant on \([d,a]\), then increases weakly. Intersect the six intervals on each axis. Their Cartesian product is a rectangle of impossible centers, since even equality at \(W\) would make all twelve groups too narrow. The implementation conservatively removes its interior.
+
+Only the 164 conditional cases use this constraint. The 2,587 direct exclusions hold without it.
+
+\section{Results}
+\subsection{Coverage and search counts}
+The three disjoint schedules cover all 2,751 reflection classes in~\eqref{classes}. In the recorded calculation every search tree closed. No job required a positive prescribed wall margin. Table~\ref{counts} reports the work of the successful searches.
+
+\begin{table}[H]
+\caption{Recorded search counts and processor time. A terminal branch includes a child excluded immediately at a split.}\label{counts}
+\centering
+\small\setlength{\tabcolsep}{6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Search & Classes & Nodes & Terminals & CPU seconds\\ \midrule
+Ordinary & 1,034 & 288,152 & 1,612,514 & 3,884.5\\
+Extra line and axis tests & 1,553 & 787,782 & 3,076,348 & 12,545.1\\
+Four views & 164 & 284,576 & 781,860 & 6,678.8\\
+\midrule
+\textbf{Total} & \textbf{2,751} & \textbf{1,360,510} & \textbf{5,470,722} & \textbf{23,108.4}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent The recorded time is about 6.42 CPU hours summed across successful search processes on a shared machine. It excludes compilation, controls, auxiliary proofs and unsuccessful exploratory runs. Elapsed time depends on the hardware and the number of workers.
+
+\subsection{From closed branches to the lower bound}
+At each node, every actual packing satisfying its branch conditions must still have a center in a surviving polygon for each tile at its actual angle. A filter may retain extra possibilities. It must justify each deletion by a necessary condition that fails. The children together cover all possibilities left in their parent. Induction from the terminal exclusions therefore rules out the root.
+
+For an internal node \(v\), let \(d_v\) count all its children, including those closed immediately. The verifier checks the terminal counts by reason and the identity
+\[
+ \#\text{leaves}=1+\sum_{v\ \mathrm{internal}}(d_v-1).
+\]
+These bookkeeping checks can detect a missing branch. The geometric replay supplies the exclusions themselves.
+
+The first two rows of Table~\ref{counts} give \(1{,}034+1{,}553=2{,}587\) direct exclusions. In a strict packing all four assignments would therefore be among the remaining 164 classes. These occupy exactly the first 164 positions of the common order. The last of the four classes meets its conditional hypothesis, and its tree also closed. Lemma~2 excludes the strict packing. By Section~\ref{strict}, this gives \(s(30)\geq6\). The grid construction gives the reverse inequality.\done
+
+\subsection{Complete rerun and second check}
+The complete calculation was run again on 22 December 2026 on a second computer with up to 16 workers. It took 36 minutes and reproduced every count in Table~\ref{counts}.
+
+The auxiliary result of Section~\ref{rank} was checked with separately written programs. They enumerate all 720 vacancy permutations without using symmetry. This gives 9,056 assignments, which reduce to the 1,666 above when symmetric ones are merged. All of them are excluded. The programs use the same written rules as the original calculation.
+
+The search programs were also tested on random strict packings of 22 to 29 squares. All eleven combinations of angle intervals and rules used in the proof kept the true center of every tile. The width constraint was switched off in this test because it needs thirty tiles. Such tests can reveal an error in a rule. They cannot prove the rule, and the main search has no second implementation yet. The programs for both checks are in \fn{second\_check/}.
+
+\section{Discussion}
+The four assignments reduce the work required of each conditional search. For example, a candidate assignment in a rotated view can be discarded if it has no perfect matching with the chosen view. If every allowed assignment for that rotation fails, the branch closes. The fixed order justifies restricting these alternatives even though each conditional search leaves the later classes untested.
+
+The sorted groups address a different difficulty. Close to a grid with five centers on each nominal row and column, repeated coordinate bisection can retain configurations with very small gaps. The width constraint eliminates a whole neighborhood of those configurations at once. Its usefulness depends on a separate argument about the sorted coordinates. The layout of the marks imposes no such grouping by itself.
+
+The numerical result requires three checks. The geometric estimates must be valid, the code must implement those estimates with conservative rounding, and a fresh execution must cover the full schedule. Stored counters allow a comparison between runs. Agreement alone cannot detect an error shared by both runs. The argument has not been formalized in a theorem prover.
+
+\section{Conclusion}
+The recorded calculation excludes all 2,751 classes under the stated geometric rules. Together with the reduction to strict containment and the six-by-six grid construction, it gives a computer-assisted argument for \(s(30)=6\) with independent tile orientations. The result concerns the minimum side length. It leaves the classification of packings at equality open. Independent mathematical review and reproduction remain important.
+
+\appendix
+\setlength{\intextsep}{8pt}\section{Reproducing the calculation}\label{replay}
+Download the folder \fn{s30\_proof} from the \href{https://github.com/JoostdeWinter/square-packing/tree/main/s30_proof}{\fn{square-packing} repository}. Open \fn{start.html} locally to explore the classes. The commands below run from that folder. The inventory needs only Python 3.10 or later. For a geometric replay use Linux and a GNU C++17 compiler supporting signed 128-bit integers. All inputs are supplied. No downloads or extra Python packages are needed.
+
+\begin{table}[H]
+\centering\small
+\caption{Three levels of verification in the review package. Only the last runs the entire calculation.}
+\begin{tabular*}{\linewidth}{@{}p{.444\linewidth}@{\extracolsep{\fill}}p{.53\linewidth}@{}}
+\toprule
+Command & Scope\\\midrule
+\fn{python3 run.py audit} & Check file hashes, masks, schedules and stored counts. No geometry is rerun.\\[4pt]
+\fn{python3 run.py sample} & Check the covering, the 2,112 initial polygons and three direct cases.\\[4pt]
+\fn{python3 run.py full --jobs 4} & Rebuild the checkers and rerun the prerequisites and all 2,751 cases.\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent \subsection{How to read the output}
+The inventory reports \fn{AUDIT PASS}. The sample replays classes 2700, 1 and 2597 and reports \fn{SAMPLE PASS}. Only a complete run can report \fn{FULL PASS}. Compare its counts with Table~\ref{counts}. Timings and peak memory can vary. To save the recomputed rows, add \fn{--out replay.csv} to the full command, using an unused filename.
+
+\subsection{How the faster replay works}
+Eleven batches of conditional searches share initial polygons. At certain coordinate splits the original solver tries several moves, then discards the trials. The file \fn{fast/routes.csv} supplies the chosen tile and axis at each such split and counts the discarded work.
+
+The checker verifies that the tile is present, computes the midpoint from the current interval and checks both children. No choice can discard a branch. Batching and skipping trials change the number of visits to source polygons, tracked separately from branch counts.
+
+\subsection{Original replay}
+In \fn{proof/} run
+\begin{quote}\ttfamily\small
+python3 -IB verify.py --jobs 4 --out reproduced.csv
+\end{quote}
+Use a new filename. The driver compiles in a temporary directory, tests the starting enclosures, reruns the searches on four workers and compares integer counters. All 2,751 classes must pass at zero wall margin. An exhausted budget, an unresolved node or a subset run cannot establish the result.
+
+The original driver also accepts \fn{--audit-only} for the inventory, \fn{--controls} for the initial domains, auxiliary lemmas and controls, and \fn{--smoke} for those controls plus a small selection of searches. For example, run \fn{python3 -IB verify.py --controls}.
+
+\lefthyphenmin=3\relax\righthyphenmin=3\relax
+\subsection{Guide to the proof files}
+Paths in this section are relative to \fn{proof/}. The verifier regenerates the canonical masks before accepting the three schedules in Table~\ref{schedule}. The file \fn{order} gives their common permutation.
+\begin{table}[H]
+\centering\small
+\caption{Search inputs and original C++ entry points.}\label{schedule}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Schedule & Entry point & Main rules\\ \midrule
+\fn{schedule.csv} & \fn{driver.cc} & Ordinary propagation\\
+\fn{extra.csv} & \fn{direct.cc} & Line and axis tests\\
+\fn{views-rank.csv} & \fn{sight-rank.cc} & Matching and sorted groups\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\lead{Initial geometry and pair tests}\fn{Cover.md} and \fn{Initial.md} describe the input checks. The pair exclusions, outward rounding, line tests and chain bounds are in \fn{background/PROOF.md}, \fn{Fast.md}, \fn{Chain.md} and \fn{Profiles.md}.
+
+\smallskip\lead{Additional exclusions}\fn{Bands.md} and \fn{Directions.md} cover integer points and axis choices. The matching rules are in \fn{FourViews.md} and \fn{Prefilter.md}. The interval formula and boundary convention for the width test appear in \fn{RankCut.md}.
+
+\smallskip\lead{Auxiliary results}The displacement argument and enumeration are in \fn{rays/Moving.md} and \fn{rays/count.py}. The remaining calculations are described in \fn{slope/ProofNinth.md} and \fn{rank/RankSpan.md}. The main \fn{README.md} gives the complete file map and additional replay options.
+
+\section*{Sources and acknowledgments}
+\phantomsection\addcontentsline{toc}{section}{Sources and acknowledgments}
+The computation builds on earlier lower-bound programs produced by GPT-6.3 Astra~[3] and on \mbox{wlo2}'s work on 31 squares, including the initial polygon table. The mark pattern comes from Wolfram Bentz. The pair exclusion follows work of Mira Cult through \mbox{wlo2}'s implementation. A 29-square control was adapted from Schadt's packing. 
+
+\lead{Use of AI}GPT-6.3 Astra (OpenAI) did the work. Under the direction of Joost de Winter, it produced the argument, the programs and the first version of this paper. Claude Opus 5.6 (Anthropic) checked it, also under his direction. It reviewed the argument, went through the proof of the width constraint line by line, wrote the programs in \fn{second\_check/} and edited this paper. It found no error in the argument.
+
+The file \fn{background/SOURCES.md} gives the source versions and licenses. The following references identify the material used in the calculation. The archive contains the required inputs, so these links are optional.
+
+\begin{enumerate}[label={[\arabic*]},leftmargin=2em,itemsep=3pt,topsep=5pt]
+\item Wolfram Bentz. The 33-point arrangement in Figure~3 of \href{https://arxiv.org/abs/1606.03746}{arXiv:1606.03746}.
+\item wlo2. \href{https://github.com/jlevy/squares/issues/1132}{\emph{Squares}, issue \#1132}, and the \href{https://github.com/wlo2/s31-exact-proof/tree/c9e65f422b1a5fa7a9d2adcb4fe675d34d3ca5d9}{\fn{s31-exact-proof} repository}, revision \fn{c9e65f4}. Covering method, initial enclosures and separation tests.
+\item Joost de Winter. \href{https://github.com/jlevy/squares/issues/1355}{\emph{Squares}, issue \#1355}, and the \href{https://github.com/JoostdeWinter/square-packing/tree/a51d037df0225d20bf66aacc366a699c66cc72d4/s31_chords_dec20}{\fn{square-packing} repository}, revision \fn{a51d037}. Earlier implementation of the chord tests and search.
+\item Mira Cult. \href{https://github.com/Mira-Cult/math}{Work on eighteen squares}. Source of the pair exclusion rule adapted in the earlier implementation.
+\item Schadt. \href{https://github.com/jlevy/squares/blob/main/packing/witnesses/schadt-n029-2025-decimal.yaml}{Packing of 29 squares} in the \fn{jlevy/squares} repository. The replay checks a rational adaptation of this packing as a control.
+\end{enumerate}
+\end{document}

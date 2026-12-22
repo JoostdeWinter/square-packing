@@ -1,0 +1,96 @@
+--- plus.cc	2026-12-21 15:58:38.420064850 +0100
++++ fast.cc	2026-12-21 16:09:26.673985382 +0100
+@@ -70,7 +70,39 @@
+  for(Pt v:p){l=min(l,v.x);r=max(r,v.x);b=min(b,v.y);t=max(t,v.y);}
+  return {l,r,b,t};
+ }
++void large_hull(Poly&p, Poly&q);
+ void hull(Poly&p,Poly&q){
++ #ifdef SCALAR
++ large_hull(p,q);
++ return;
++ #endif
++ if(q.size()>32){large_hull(p,q);return;}
++ // Construction in packed coordinates x first, then y. A local array holds
++ // the coordinates, so the same source can be read even if reallocation follows.
++ bits a[32];int m=0;
++ for(Pt v:q){
++  if(unsigned(v.x)>U||unsigned(v.y)>U)throw runtime_error("point outside board");
++  bits w=(bits(v.x)<<32)|unsigned(v.y);int j=m;
++  while(j>0&&w<a[j-1]){a[j]=a[j-1];--j;}
++  a[j]=w;m++;
++ }
++ // Consecutive duplicates in the sorted list are popped by the
++ // non-left-turn test. Handle the all-equal case after the return pass.
++ Pt s[65];int n=0;
++ auto push=[&](bits b,int at){
++  Pt v={int(b>>32),int(b&0xffffffff)};
++  while(n>at&&det(s[n-1]-s[n-2],v-s[n-1])<=0)--n;
++  s[n++]=v;
++ };
++ for(int j=0;j<m;j++)push(a[j],1);
++ int st=n;
++ for(int j=m-2;j>=0;j--)push(a[j],st);
++ if(n>=2)--n;
++ if(n==2&&s[0]==s[1])--n;
++ if(n>m)throw runtime_error("short hull");
++ p.assign(s,s+n);
++}
++void large_hull(Poly&p,Poly&q){
+  if(q.size()<2){p.assign(q.begin(),q.end());return;}
+  static vector<bits> xy;
+  xy.resize(q.size());
+@@ -219,12 +251,47 @@
+  }
+  static bool apply(const Poly&p,Poly &out,const HP*f,int n){
+   int cnt=p.size();if(cnt>2048)throw runtime_error("polygon limit");
+-  bool bad[2048];int ng=0;const HP *last=f;
+-  for(int i=0;i<cnt;i++){
+-   bool b=true;auto v=p[i];
+-   if(dot(last->a,v)>=last->c)b=false;
+-   else for(int j=0;j<n;j++)if(dot(f[j].a,v)>=f[j].c){last=f+j;b=false;break;}
+-   bad[i]=b;ng+=b;
++  bool bad[2048];int ng=0;
++  #if defined(__AVX2__) && !defined(SCALAR)
++  if(cnt>0&&cnt<=12&&n>=5){
++   // On AVX2 x86, little-endian pairs of two 32-bit coordinates are
++   // already packed as consecutive 64-bit lanes, x low and y high.
++   // Each dot product and subtraction is exact signed 64-bit arithmetic.
++   // A negative sign bit after bitwise AND means every open inequality
++   // holds. Mask away the padded lanes before counting the interior points.
++   static_assert(sizeof(Pt)==8&&sizeof(int)==4);
++   auto simd=[&](auto width){
++    constexpr int L=decltype(width)::value;
++    __m256i X[L],Y[L],mask[L]; 
++    for(int i=0;i<L;i++){
++     if(4*i+4<=cnt)X[i]=_mm256_loadu_si256((const __m256i*)(p.data()+4*i));
++     else X[i]=_mm256_maskload_epi64((const long long*)(p.data()+4*i),
++        _mm256_cmpgt_epi64(_mm256_set1_epi64x(cnt-4*i),_mm256_set_epi64x(3,2,1,0)));
++     Y[i]=_mm256_srli_epi64(X[i],32);mask[i]=_mm256_set1_epi64x(-1);
++    }
++    for(int j=0;j<n;j++){
++     __m256i ax=_mm256_set1_epi64x(f[j].a.x),ay=_mm256_set1_epi64x(f[j].a.y),c=_mm256_set1_epi64x(f[j].c);
++     for(int i=0;i<L;i++){
++      __m256i z=_mm256_add_epi64(_mm256_mul_epi32(X[i],ax),_mm256_mul_epi32(Y[i],ay));
++      mask[i]=_mm256_and_si256(mask[i],_mm256_sub_epi64(z,c));
++     }
++    }
++    int bits=0;for(int i=0;i<L;i++)bits|=_mm256_movemask_pd(_mm256_castsi256_pd(mask[i]))<<(4*i);
++    return bits;
++   };
++   int bb=cnt<=4?simd(integral_constant<int,1>{}):cnt<=8?simd(integral_constant<int,2>{}):simd(integral_constant<int,3>{});
++   ng=__builtin_popcount(bb&((1<<cnt)-1));
++   for(int i=0;i<cnt;i++)bad[i]=(bb>>i)&1;
++  }else
++  #endif
++  {
++   const HP *last=f;
++   for(int i=0;i<cnt;i++){
++    bool b=true;auto v=p[i];
++    if(dot(last->a,v)>=last->c)b=false;
++    else for(int j=0;j<n;j++)if(dot(f[j].a,v)>=f[j].c){last=f+j;b=false;break;}
++    bad[i]=b;ng+=b;
++   }
+   }
+   if(!ng)return false;
+   if(ng==cnt){out.clear();return true;}

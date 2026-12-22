@@ -1,12 +1,16 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5 and s(94) = 10, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6 and s(94) = 10, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 The searches, proofs and programs were produced with AI models, which Joost de Winter prompted and steered. The text below and the folders name the models. This also holds for earlier work that the files cite under his name, such as "de Winter's verifier" or "de Winter's method". Work of other people is credited in the folders.
 
 ## Candidate proof of s(20) = 5
 
 The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof that s(20) = 5: twenty unit squares do not fit in any square of side less than five. Start with the paper, [SquareMath-s20-proof.pdf](s20_proof/SquareMath-s20-proof.pdf). `README.md` in that folder explains how to replay the full computation (about 14 minutes on two cores). The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The fresh replay and the audit were done with Claude (Anthropic).
+
+## Candidate proof of s(30) = 6
+
+The folder [s30_proof](s30_proof/) holds a candidate computer-assisted proof that s(30) = 6: thirty unit squares do not fit in any square of side less than six. Start with the paper, [S30-Paper.pdf](s30_proof/S30-Paper.pdf). `README.md` in that folder explains how to replay the full computation (36 minutes with 16 workers). GPT-6.3 Astra (OpenAI) did the work. Claude Opus 5.6 (Anthropic) checked it and wrote the programs in [second_check](s30_proof/second_check/). Both worked under the direction of Joost de Winter.
 
 ## Candidate proof of s(94) = 10
 
@@ -18,7 +22,7 @@ The equality s(31) = 6 is a result of wlo2 ([issue 1132](https://github.com/jlev
 
 ## A lower bound for s(30)
 
-The folder [s30_598_dec21](s30_598_dec21/) holds a computer-assisted proof that s(30) ≥ 299/50 = 5.98, up from 21011063/3564000 ≈ 5.89536 on the Squares Project on 21 December 2026. The six by six grid gives s(30) ≤ 6. The search uses the marks of Wolfram Bentz and the cover check and starting table of wlo2, and it adapts the chord search of the s(31) check. A complete replay of all 2,751 classes takes about 20 minutes on two cores. Start with [README.md](s30_598_dec21/README.md). GPT-6.3 Astra did the work.
+The folder [s30_598_dec21](s30_598_dec21/) holds a computer-assisted proof that s(30) ≥ 299/50 = 5.98, up from 21011063/3564000 ≈ 5.89536 on the Squares Project on 21 December 2026. The six by six grid gives s(30) ≤ 6. The later candidate proof above closes the remaining gap. The search uses the marks of Wolfram Bentz and the cover check and starting table of wlo2, and it adapts the chord search of the s(31) check. A complete replay of all 2,751 classes takes about 20 minutes on two cores. Start with [README.md](s30_598_dec21/README.md). GPT-6.3 Astra did the work.
 
 ## Small rotations for s(30)
 

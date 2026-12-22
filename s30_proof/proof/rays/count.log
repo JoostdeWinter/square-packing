@@ -1,0 +1,32 @@
+Remaining 123504 13
+Remaining 124053 48
+Remaining 124503 20
+Remaining 125034 14
+Remaining 125043 19
+Remaining 125304 10
+Remaining 125403 15
+Remaining 130524 144
+Remaining 130542 60
+Remaining 132504 22
+Remaining 134052 64
+Remaining 134502 20
+Remaining 135024 58
+Remaining 135042 156
+Remaining 135204 27
+Remaining 135402 23
+Remaining 140253 54
+Remaining 140352 36
+Remaining 140523 84
+Remaining 140532 60
+Remaining 142503 68
+Remaining 143052 72
+Remaining 143502 28
+Remaining 145023 26
+Remaining 145032 35
+Remaining 145203 16
+Remaining 145302 20
+Remaining 152304 12
+Remaining 215043 25
+Remaining 240513 416
+Up to symmetry {'assignments': 6656, 'permutations': 115, 'after_propagation': 1666, 'after_branching': 1665, 'remaining_permutations': 30}
+All permutations {'assignments': 40384, 'permutations': 720, 'after_propagation': 9056, 'after_branching': 9052, 'remaining_permutations': 202}

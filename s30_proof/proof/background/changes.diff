@@ -1,0 +1,136 @@
+--- fast.cc
++++ plus.cc
+@@ -1008,8 +1008,8 @@
+ // The two-wall sum is integrated over levels of the interleaved
+ // tile slopes and separating normal slopes. See PROOF.md.
+ namespace signpath {
+-int slope[B],sg[B],rate[1001];
+-ll direct=0,paired=0;
++int lowSlope[B],slope[B],sg[B],rate[1001];
++ll direct=0,paired=0,excursion=0,attempt=0;
+ void init(){
+  for(int e=0;e<=1000;e++){
+   ll s=1000000+ll(e)*e;
+@@ -1024,21 +1024,56 @@
+   slope[k]=max(absSlope(l),absSlope(r));
+   sg[k]=(l.v.x>l.v.y?1:0)|(r.v.x<r.v.y?2:0);
+   if(sg[k]==3)slope[k]=1000;
++  auto absLo=[](Frame a){return 1000*min(a.v.x,a.v.y)/max(a.v.x,a.v.y);};
++  lowSlope[k]=min(absLo(l),absLo(r));
+  }
+ }
+ struct Check{
+  int E[N],signs[N],seq[6],ax,budget,Y[N],Z[N];
+- Box b[N];bits edge[N],forced[N],pending[N]{};
++ Box b[N];bits live[N],edge[N],forced[N],pending[N]{};
+  // Require the sum of incoming and outgoing rate bounds at both
+  // ends of each possible excursion to absorb its transverse rise.
+ 
++ // Credit the positive part of the integrated width on a mandatory
++ // initial interval of levels. The excess at n=0 can be negative.
++ bool mandatory(int m,int e){
++  int i=seq[m-1],j=seq[m];
++  int X=hi(b[j],ax)-lo(b[i],ax);
++  if(X>=D)return false;
++  int Y0=max(hi(b[j],1-ax)-lo(b[i],1-ax),hi(b[i],1-ax)-lo(b[j],1-ax));
++  int a=e+1;
++  each(k,live[i]|live[j]){
++   if(1000LL*X+ll(slope[k])*Y0<=1000LL*D)continue;
++   a=min(a,lowSlope[k]);
++  }
++  if(a>e)return true; // No separator can fit.
++  if(!Y0)return true;
++  a=max(a,int(1000LL*(D-X)/Y0));
++  if(!a)return false;
++  int A[5]={-D,-D,-D,-D,-D};
++  for(int p=0;p<m;p++)for(int q=m;q<6;q++){
++   int u=seq[p],v=seq[q],n=q-p-1;
++   A[n]=max(A[n],max(Z[v]-Y[u],Z[u]-Y[v])-D);
++  }
++  auto segment=[&](int start,int width,bool optional){
++   ll sum=0;
++   for(int k=0;k<=10;k++){
++    int loss=A[0];
++    for(int n=1;n<5;n++)loss=max(loss,A[n]-94*n*(10*start+width*k));
++    if(optional)loss=max(0,loss);
++    sum+=((k==0||k==10)?1:2)*loss;
++   }
++   return ll(width)*sum;
++  };
++  return segment(0,a,false)+segment(a,e-a,true)<=40000LL*gap;
++ }
+  bool twoarm(){
+   int low=U,high=0;
+   for(int m=0;m<6;m++){
+    int u=seq[m];if(E[u]>440)return false;
+    low=min(low,Y[u]);high=max(high,Z[u]);
+   }
+-  if(high-low>D)return false;
++  if(high-low>D&&(!(searchMode&131072)||(gap==0&&!(searchMode&524288))))return false;
+   auto good=[&](int a,int b0,int e){
+    int l=U,r=0;
+    for(int m=a;m<=b0;m++){
+@@ -1050,7 +1085,29 @@
+    return wide(2)*c*c*(r-l)<=wide(D)*1000000*(2000000-3000*e-e*e);
+   };
+   for(int m=1;m<=5;m++){
+-   if(good(0,m-1,E[seq[m]])&&good(m,5,E[seq[m-1]]))return true;
++   if(!good(0,m-1,E[seq[m]])||!good(m,5,E[seq[m-1]]))continue;
++   if(high-low<=D)return true;
++   // Over the split, each slope level used by the middle separator
++   // persists through the intervening tiles of the monotone paths.
++   // Their quadratic width costs improve the excursion inequality.
++   int e=max(E[seq[m-1]],E[seq[m]]);
++   if(ll(high-low-D)*e<=2000LL*gap){excursion++;return true;}
++   ++attempt;
++   if((searchMode&524288)&&mandatory(m,e)){++excursion;return true;}
++   int A[5]={};
++   for(int i=0;i<m;i++)for(int j=m;j<6;j++){
++    int u=seq[i],v=seq[j],n=j-i-1;
++    A[n]=max(A[n],max(Z[v]-Y[u],Z[u]-Y[v])-D);
++   }
++   if(ll(A[0])*e>2000LL*gap)continue;
++   // Ten trapezoids over [0,e/1000] majorize a maximum of affine functions.
++   ll sum=0;
++   for(int q=0;q<=10;q++){
++    int loss=A[0];
++    for(int n=1;n<5;n++)loss=max(loss,A[n]-94*n*e*q);
++    sum+=((q==0||q==10)?1:2)*loss;
++   }
++   if(sum*e<=40000LL*gap){++excursion;return true;}
+   }
+   return false;
+  }
+@@ -1062,6 +1119,7 @@
+    if(m)e=max(e,E[seq[m-1]]);
+    if(m<5)e=max(e,E[seq[m+1]]);
+    L[m]=lo(b[u],ax^1);R[m]=hi(b[u],ax^1);K[m]=rate[e];
++   if(searchMode&262144)K[m]=int(2000LL*D*(1000-e)/(2000000+e*e)+1000LL*D*e/(4000000+e*e));
+   }
+   for(int i=0;i<5;i++){
+    int live=3;
+@@ -1093,7 +1151,7 @@
+  bool check(const Layer&s){
+   bits active=0;
+   each(i,mask){
+-   auto&t=*s.t[i];b[i]=t.total;
++   auto&t=*s.t[i];b[i]=t.total;live[i]=t.live;
+    E[i]=0;signs[i]=0;
+    each(k,t.live){E[i]=max(E[i],slope[k]);signs[i]|=sg[k];}
+    if(E[i]<=620)active|=bit(i);
+@@ -1142,7 +1200,7 @@
+ void search(int d){
+  if(nodes>=stop||failed){stalled++;return;}
+  auto& par=space[d];nodes++;peakd=max(peakd,ll(d));
+- if(d>=(B==48?55:(B==56?48:((searchMode&8192)?56:42)))){failed++;leaves++;return;}
++ if(d>=((searchMode&131072)?88:B==48?55:(B==56?48:((searchMode&8192)?56:42)))){failed++;leaves++;return;}
+  if(d>0&&(searchMode&16)&&(d%3==0)){
+   if(reduce(par,mask,4)){leaves++;return;}
+  }
+@@ -1274,5 +1332,6 @@
+  #endif
+  cout<<(success?"PASS":"INCOMPLETE")<<" "<<idx<<" "<<hex<<mask<<dec<<" "<<cut<<" "<<rounds<<" "<<rootRounds<<" "<<searchMode<<" "<<lround(penalty*1000)<<" "<<nodes<<" "<<full<<" "<<sides<<" "<<leaves<<" "<<emptyN<<" "<<bands<<" "<<peakd<<" "<<stalled<<" "<<failed<<" "<<fixed<<setprecision(6)<<sec<<" "<<sec0<<" "<<sources<<" "<<passThreshold
+      <<" "<<lines<<" "<<bisections<<" "<<emptySide<<" "<<centralEmpty<<" "<<instant<<" "<<peakKB<<" "<<gap<<" "<<fine::calls<<" "<<fine::kills<<endl;
++ if(getenv("COUNTS"))cerr<<"direct paired excursion costly "<<signpath::direct<<" "<<signpath::paired<<" "<<signpath::excursion<<" "<<signpath::attempt<<endl;
+  return success?0:1;
+ }
