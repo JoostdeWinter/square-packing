@@ -17,7 +17,7 @@ On the Kaggle per-puzzle leaderboard of 15 December 2026 (12:04 UTC), the sides 
 
 ## Construction
 
-Each packing is a pinwheel: a tilted core surrounded by four arms of aligned squares, in the style of the pinwheels of SquareMath cases 157 and 308 by Evan Daniel. The search varied the size of the core and the lengths of the arms, then refined the contacts at high precision and converted the result to exact rational coordinates. Starting positions came partly from [Evan Daniel's atlas](https://evand.github.io/square-packing/frontier.html), whose MIT notice is included. Global optimality is open for all eight counts.
+Each packing is a pinwheel: a tilted core surrounded by four arms of aligned squares, like the packing of [157 squares](../n157/) in this repository and Evan Daniel's packing of [308 squares](https://squaremath.org/cases/308.html). The search varied the size of the core and the lengths of the arms, then refined the contacts at high precision and converted the result to exact rational coordinates. Starting positions came partly from [Evan Daniel's atlas](https://evand.github.io/square-packing/frontier.html), whose MIT notice is included. Global optimality is open for all eight counts.
 
 ## Files and verification
 
@@ -33,7 +33,7 @@ Both use exact integer arithmetic. The first checks the walls and separates ever
 
 ## Credits
 
-The search, constructions and certificates were made with GPT-6.3 Astra. The pinwheel idea follows Evan Daniel's packings.
+The search, constructions and certificates were made with GPT-6.3 Astra. The pinwheel design comes from others. The earliest pinwheels found are the packings of 109 squares by Guilherme Dias da Fonseca (6 November 2026) and Samanyu-dev (7 November 2026). The packings here also follow Evan Daniel's pinwheels of December 2026.
 
 ## Figures
 

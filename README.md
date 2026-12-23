@@ -85,7 +85,7 @@ The folder [above324_refined](above324_refined/) holds twenty-two packings for n
 
 The folder [above324_from_n297](above324_from_n297/) holds packings for n = 332 and n = 409, which are the packing for n = 297 plus rows of axis-aligned squares. This work was performed with Claude Fable 5.2 (Anthropic) under the direction of Joost de Winter.
 
-The folder [pinwheels_dec16](pinwheels_dec16/) holds exact pinwheel packings for n = 343, 421, 556, 707, 876, 937, 999 and 1000, each with a smaller side than the best value recorded by the Squares Project on 16 December 2026. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter, following the pinwheels of Evan Daniel.
+The folder [pinwheels_dec16](pinwheels_dec16/) holds exact pinwheel packings for n = 343, 421, 556, 707, 876, 937, 999 and 1000, each with a smaller side than the best value recorded by the Squares Project on 16 December 2026. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The pinwheel design comes from others, who are credited in the folder.
 
 The folder [n735_n912_n978](n735_n912_n978/) holds exact packings for n = 735, 912 and 978, each with a smaller side than the best value recorded by the Squares Project on 16 December 2026. They recombine tilted sections of published packings or refine them. The search, constructions and certificates were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. Earlier constructions are credited in the folder.
 

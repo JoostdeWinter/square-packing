@@ -14,7 +14,7 @@ The packing is a pinwheel: a central block of tilted squares with four arms, sur
 
 It was derived from the public packing of 109 unit squares in the repository `Samanyu-dev/squares_in_squares` (commit `53551d7`, file `best_fit_101_500.csv`, side 10.949289581). The README of that repository reports this packing as a result of its own stretch and quench chains. The packing of 109 squares was cut along one horizontal and one vertical line. The parts were moved about one unit apart, each gap was filled with one layer of squares that continues the local lattice, and all squares were re-optimized. The same step applied to this packing gives the packing of 157 squares in [n157](../n157/).
 
-Credit for the pinwheel arrangement at n = 109 belongs to Samanyu-dev.
+Credit for the pinwheel arrangement at n = 109 belongs to Samanyu-dev. Guilherme Dias da Fonseca published a pinwheel of 109 squares one day earlier, on 6 November 2026, with side 10.949392392.
 
 ## Local optimum
 
