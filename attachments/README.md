@@ -30,6 +30,7 @@ The files were produced with AI models under the direction of Joost de Winter. T
 | `eight-lower-bounds.zip` | Strict lower bounds for 53, 55–58, 161, 188 and 217 |
 | `SquareMath-s38-6.58.zip` | #1225 |
 | `SquareMath-s20-1227-supplement.zip` | #1227 (comment) |
+| `exact-sides-30.zip` | Exact sides for the current packings at 30 counts from 68 to 308 (23 December 2026) |
 
 The submitted copy of `exact-293.zip` is pinned at `ea30ecbc`. The current copy corrects two entries in its internal checksum manifest.
 
