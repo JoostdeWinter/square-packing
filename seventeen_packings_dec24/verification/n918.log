@@ -1,0 +1,20 @@
+Squares Project verifier, jlevy/squares commit c8d397bd (24 December 2026), Python 3.14.6, gmpy2 2.3.1
+$ packing-witness verify --rational-backend gmp --json n918.yaml
+{
+  "coordinate_provenance": "verified",
+  "failures": [],
+  "field_certificate": {
+    "field": "Q",
+    "preconditions": "degree-one rational field"
+  },
+  "id": "W-n918-20261224",
+  "limitations": "Verifies witness feasibility and its upper bound, not global optimality.",
+  "method": "exact-algebraic",
+  "minimum_best_pair_gap": "1460660275460617976212534228022479631209033653606068663164933447385427192536020858917/1307828191745486242045787611873464398806851078845898680290487432375435997226908050000000000000000000",
+  "minimum_containment_clearance": "301563000282582359915044812121603323/2500000000143054791693091043968656792900000000000000000000",
+  "n": 918,
+  "operation": "verify",
+  "pairs_tested": 420903,
+  "side": "24039956514551750729/781250000000000000",
+  "verification_passed": true
+}

@@ -1,0 +1,40 @@
+Sources and licences for this folder
+====================================
+
+credits.csv gives the starting packing, author, full credit line, source and licence for each count.
+
+CC BY 4.0 (CC-BY-4.0.txt, https://creativecommons.org/licenses/by/4.0/):
+- goodpjw2008, Squares in Squares Union and Register Packings, versions 265 and 268,
+  https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings
+  (starting packings of 332, 381, 419, 506, 582, 643, 736, 792, 913, 919 and 975)
+- goodpjw2008, Hopper Records,
+  https://www.kaggle.com/code/goodpjw2008/squares-in-squares-hopper-records-lb-22-07253
+  (starting packings of 370, 493, 640, 705 and 918, read from cosmorin's Squares in Squares
+  Database, https://github.com/Cosm0rder/squares-in-squares-database)
+- Joshua Levy, the squares project, https://github.com/jlevy/squares
+  (its record copies of 380, 759 and 973 by avazaku and 815 by prvsiyan)
+
+Apache License 2.0 (Apache-2.0.txt):
+- lightningv08, https://www.kaggle.com/code/lightningv08/22-0748188490-two-face-lp-cuda-v24-baseline
+  (746, used in 919)
+- Kaliden Aiarys, https://www.kaggle.com/code/kalidenaiarys/square-in-squares-22-0752132044
+  (794, used in 794)
+- prvsiyan, https://www.kaggle.com/code/prvsiyan/a-square-deal-research-to-verified-packings
+  (its copy of 545 by jazivxt, used in 643)
+
+CC BY-SA 4.0 (CC-BY-SA-4.0.txt, https://creativecommons.org/licenses/by-sa/4.0/):
+- prvsiyan, Squares Verified Best of 1105, version 105,
+  https://www.kaggle.com/datasets/prvsiyan/squares-verified-best-of-1105/versions/105
+  (the files of 746 and 794 were read there)
+  The certificates, witnesses and figures of 794 and 919 in this folder are shared under
+  CC BY-SA 4.0 for this reason.
+
+No licence file found:
+- Donart, in https://github.com/bleronbaftiu21/squares-in-squares, commit bb9d5f2a
+  (683, used in 405 and 970)
+
+Changes: squares were added, removed, exchanged and moved by a numerical search, and the
+coordinates were converted to exact rational form.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.
