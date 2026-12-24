@@ -1,0 +1,9 @@
+Projection guards passed at 0.0108 over 65,536 angle and length rectangles.
+642 exact area and line derivative comparisons passed.
+REJECTED by combined derivative, understated bin 36 at p,Y = 153109079 1842355883 over 805306368
+REJECTED ramp width
+REJECTED radius
+REJECTED projection guard
+REJECTED mass shortfall
+REJECTED claimed endpoint
+PASS for all six negative controls.

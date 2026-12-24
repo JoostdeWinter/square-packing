@@ -1,0 +1,7 @@
+K^2 - total mass = 4950281786640 / 618475290624 = 8.004008990634853..., so c = 8
+strip rows exact, (C1)-(C4) hold; edge lemma used for tilt and offset up to 2^-16
+start column  1 done: bounds 106593946, accepted boxes 33815241, special 2088, open 0, 487 s
+start column  2 done: bounds 231035558, accepted boxes 70986478, special 37206, open 0, 1129 s
+start column  3 done: bounds 354748177, accepted boxes 107879740, special 72689, open 0, 1988 s
+smallest accepted bound: 2 ticks of 1/(144*2^44)
+PARTIAL RUN: columns 1 to 3 accepted, no claim

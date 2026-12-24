@@ -1,0 +1,357 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype,fancyhdr}
+\usepackage[left=22mm,right=22mm,top=22mm,bottom=22mm,headheight=14pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\hypersetup{pdftitle={Seven strict lower bounds from periodic wall strips},pdfauthor={OpenAI ChatGPT, research note for review}}
+\definecolor{ink}{HTML}{152F43}
+\definecolor{ocean}{HTML}{007366}
+\definecolor{pale}{HTML}{E8F4F1}
+\definecolor{muted}{HTML}{4B6472}
+\newcommand{\hd}[1]{\par\medskip\noindent\textbf{\color{ink}#1}\quad}
+\newcommand{\pagehd}[2]{\clearpage{\sffamily\bfseries\color{ocean}#1\par}\vspace{2mm}{\sffamily\bfseries\LARGE\color{ink}#2\par}\medskip}
+\newcommand{\iss}[1]{\href{https://github.com/jlevy/squares/issues/#1}{\##1}}
+\newcommand{\cost}{\mathcal D}
+\newcommand{\ud}{\,\mathrm{d}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\area}{\operatorname{area}}
+\newcommand{\ind}{\mathbf{1}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}UNIT SQUARE PACKING\quad / \quad RESEARCH NOTE}
+\fancyhead[R]{\small\sffamily\color{muted}24 DECEMBER 2026}
+\fancyfoot[L]{\small\sffamily\color{muted}For independent review\quad / \quad Conditional on the periodic cover in \iss{1399}}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{5pt}
+\raggedbottom
+\linespread{1.08}
+\begin{document}
+{\sffamily\bfseries\color{ocean}COMPUTER-ASSISTED GEOMETRY\par}
+\vspace{3mm}
+{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont Seven strict lower bounds\\from periodic wall strips\par}
+\medskip
+Let $s(n)$ be the infimum of enclosing side lengths for $n$ unit squares with disjoint interiors. The squares may rotate independently. These proposed bounds use the \emph{covering measure} of asa.jp in \iss{1399}. The equality for eight deletions by itself would be insufficient.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$n$ & $k$ & earlier endpoint & \textbf{new lower endpoint} & gain & comparison\\
+\midrule
+775&28&27.928206996&\textbf{27.936310}&0.008103004&\iss{1290}\\
+832&29&28.9340142&\textbf{28.948510}&0.0144958&\iss{1379}\\
+891&30&29.9385699&\textbf{29.954990}&0.0164201&\iss{1379}\\
+951&31&30.918025906&\textbf{30.918410}&0.000384094&\iss{1290}\\
+952&31&30.9424512&\textbf{30.959440}&0.0169888&\iss{1379}\\
+1014&32&31.918333&\textbf{31.925360}&0.0070270&\iss{1402}\\
+1015&32&31.945913&\textbf{31.962850}&0.0169370&\iss{1402}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every new inequality in the table is strict. The gains use the displayed endpoints. No claim of optimality or priority over other results is intended.
+
+\hd{Uniform consequence.}
+For positive integers $j$, the argument gives
+\[
+  \boxed{\displaystyle s(k^2-8-j)>k-\frac{j}{2(k-A)}}
+\]
+when $k\ge30$, $6j\le k-20$, $A=19.10$, or when $k\ge32$, $5j\le k-19$, $A=18.69$. Page 10 compares these formulas with \iss{1379}.
+
+\hd{The idea.}
+Take the minimum density at each height along a periodic strip. Keep the corresponding minimum on each horizontal line as well. Compress the board most in its middle. For a tile that crosses a strip, shift a comparison square along the strip as it turns. Balancing the errors on opposite sides lets us use a much smaller uniform compression. The remaining price of turning depends only on height and angle.
+
+\hd{What to verify.}
+Read the geometric argument on pages 2--9. Run \texttt{python -B check.py} and \texttt{python -B tests.py} here. Page 10 explains the arithmetic. All terminating decimals denote rationals. The covering premise has a separate replay. This note has no Lean formalization or independent peer review.
+
+\hd{Credit.}
+The cover is by asa.jp, after Poojan Vachharajani. The contraction and summation follow Joost de Winter (\iss{1352}) and cyanseek (\iss{1379}). The angle rule builds on Tessera (\iss{1402}). The shifted comparison, strip calculations and exposition here were developed with OpenAI ChatGPT.
+
+\pagehd{01 \quad INPUT AND CRITERION}{A measure on each strip}
+Fix an integer $k\ge28$. Put $B=(0,k)^2$, $C=[12,k-12]$. Our hypothesis is the periodic measure $\mu$ of \iss{1399} on $B$, including
+\[
+ \mu(B)=k^2-\sigma,\quad
+ \sigma=\frac{4950281786640}{618475290624},\qquad \mu(Q)\ge1
+\]
+for every closed unit square $Q$ in $B$. The measure consists of an area density $p$ and a nonnegative part supported on lines. The area density on $C^2$ is one.
+
+\hd{A one-dimensional measure.}
+On $0<y<12$, let $m(y)$ be the essential infimum of $p(x,y)$ over $x\in C$. For each of the 144 rows of cells take the minimum over the 12 column positions of the periodic block. At height $i=1,\ldots,11$ also take the minimum $\ell_i$ of the 12 horizontal line densities. Define
+\[
+ \eta=m(y)\ud y+\sum_{i=1}^{11}\ell_i\delta_i
+\]
+below $C$, use ordinary length on $C$, and reflect above $C$. Here $\delta_i$ is a unit atom at $i$. Use the measure $\nu=\ud x\otimes\eta$ on $C\times(0,k)$ and its transpose on the other strip, with their common area on $C^2$ counted once. Elsewhere set $\nu=0$. Then $\nu\le\mu$ by periodicity and symmetry. The checker gives
+\[
+ R_0=\eta((0,12))=\frac{3646939895}{1073741824},\qquad
+ S=\eta((0,k))=k-24+2R_0 .
+\]
+
+\hd{Parameters.}
+Use $\rho=0.82$, $I=1867/4000$, $b=e\beta$, $\lambda=1-b-e$. Require
+\begin{equation}
+ 0<d\le0.75,\quad e,\beta>0,\quad\lambda\ge0.95,\quad
+ 2(d\lambda)^2>1,\quad 1\le w\le (k-24-2\rho)/2,\quad w\beta\lambda>0.0108. \tag{1}
+\end{equation}
+With $a_0=12+\rho$, define on the real line
+\[
+ h(x)=\max\{0,\min(1,(x-a_0)/w,(k-a_0-x)/w)\},\qquad
+ F(x)=(1-b)x-e\int_0^x h(t)\ud t.
+\]
+Write $W=\int h=k-24-2\rho-w$, $V=k-24-4d$, $T=W+\beta V$, $M=W+\beta k$. Then $\lambda\le F'\le1-b$ and $F(k)=k-eM$. Set
+\[
+ \epsilon=\frac{3e}{16w^2\lambda}+\frac{e(1+\beta)}{4w\lambda},\quad
+ G=k-24-2\rho+1.05+2d,
+\quad E=\frac{2I}{\lambda-e}\left(W-e(W-w/3)+\frac{1}{4w\lambda}+G\epsilon\right).
+\]
+
+\hd{Criterion.}
+For $n=k^2-8-j$ our sufficient test is
+\begin{equation}
+ \boxed{\sigma+2e(TS-E)-e^2T^2>8+j
+ \quad\Longrightarrow\quad s(n)>k-eM.} \tag{2}
+\end{equation}
+We first exclude every packing on a side smaller than $k-eM$. Decreasing $e$ slightly preserves (1) and the strict gap in (2), and increases the side ruled out. This gives strictness.
+
+\pagehd{02 \quad CENTRING}{Shifting the comparison square}
+Translate a packing on a smaller side into the open image of $B$ under $\Phi=(F,F)$. We may arrange that the closed tiles are disjoint. Indeed, dilate the centres slightly about the centre of the physical board, leaving sizes fixed. Each unit tile lies strictly inside its dilated predecessor, and the original packing has positive clearance from the outer boundary.
+
+For a physical tile $U$, let $(X,Y)=\Phi^{-1}(\operatorname{centre}U)$ and $P=\Phi^{-1}(U)$. Both coordinates in $P$ are within $1/(\sqrt2\lambda)<d$ of their centre coordinates. We call an axis \emph{interior} if the whole projection of $P$ on it is in $C$. If both axes are interior, area suffices on page 6. Otherwise we construct a closed unit square $Q\subset\operatorname{int}P$.
+
+Exchange axes and reflect as needed so that the interior axis, if any, is the $x$ axis and the angle $\phi$ of $U$ is in $[0,\pi/4]$. The profiles are symmetric. A noninterior axis has centre coordinate outside the support of $h$. On any such axis keep the inverse centre unchanged. If neither is interior, take $\theta=\phi$ and $H=0$ below.
+
+\hd{An interior axis.}
+For a trial angle $0\le\theta\le\pi/4$ let
+\[
+  c=\cos\theta,\quad s=\sin\theta,\quad t=s/c,\quad a=c-s,\quad u=1-t,\quad D_1=c+s.
+\]
+On the interior axis seek a shifted centre $Z$. Use doubled offsets $v$ and write
+\[
+  H=\frac1{2a}\int_{-a}^a h(Z+v/2)\ud v,\qquad
+  D(v)=\frac{2(F(X)-F(Z))}{e}+\int_0^v h(Z+r/2)\ud r .
+\]
+When $a=0$ set $H=h(Z)$. The doubled image offset about the physical centre is $(1-b)v-eD(v)$. Set $R(v)=uHv-D(v)$. Choose $Z$ so that
+\begin{equation}
+   \max_{|v|\le a}R(v)+\min_{|v|\le a}R(v)=0. \tag{3}
+\end{equation}
+Such $Z$ exists uniquely and varies continuously with $\theta$. Indeed $2F(Z)/e$ increases with slope at least $2\lambda/e$, while the remaining terms have Lipschitz constant at most $2/w$ in $Z$. Both extrema thus increase strictly from negative to positive infinity. They depend continuously on $\theta,Z$ by putting $v=ar$ on a fixed interval. This also proves continuity of the unique root by bracketing it. At $a=0$ it is $X$.
+
+\hd{The angle.}
+Choose $\theta$ with this value of $H$ such that
+\begin{equation}
+ z=\frac{eHsa}{1-b-eHca},\qquad \phi=\theta+\arctan z . \tag{4}
+\end{equation}
+Continuity and the endpoint values give existence. Here $0\le z\le eHsa/\lambda$. Take $Q$ at $(Z,Y)$ with angle $\theta$, using $Z=X$ if neither axis is interior.
+
+\pagehd{03 \quad CENTRING}{How far can the two errors separate?}
+Suppose the $x$ axis is interior and $a>0$. Write $\delta=(D(a)+D(-a))/2$, so that $D(\pm a)=\delta\pm aH$. The residual $R$ has endpoint values $-\delta\mp atH$. Put
+\[
+ B_0=\frac{a^2}{2w}\max_{0\le r\le1}\frac{u r^2(1-r)}{1-u(1-r)}
+\]
+with value zero at a zero denominator. We show
+\begin{equation}
+ \max_{|v|\le a}|R(v)|\le \min(aH,atH+B_0),\qquad
+ |\delta|\le\min(aH,B_0),\qquad |Z-X|\le\frac{3e}{16w\lambda}. \tag{5}
+\end{equation}
+
+\hd{A one-dimensional estimate.}
+For a nonnegative $L$-Lipschitz function $g$ on $[0,1]$ and a measurable set $J$ of length $r$, put $p=t+ur=1-u(1-r)$. Then
+\[
+  \int_Jg-p\int_0^1g\le\frac{L}{2}\frac{u r^2(1-r)}{1-u(1-r)}.
+\]
+It suffices to take $0<r<1$, $L>0$. Sort $g$ into increasing order, taking its quantile function. This preserves the integral and can only increase the first integral if $J$ becomes the final interval of length $r$. The sorted function remains $L$-Lipschitz. Indeed, between any two values $b_1<b_2$ in its range the original function spends length at least $(b_2-b_1)/L$ strictly between them, by following a crossing from the last visit to one level to the first visit to the other. The difference of the corresponding quantile parameters is at least that length.
+
+At $1-r$ let the sorted value be $Lq$. On the right bound by the line of slope $L$ through that point. On the left bound below by the positive part of the same line. For $q>1-r$ this upper estimate has slope $L(r-p)\le0$ in $q$. On $[0,1-r]$ it equals
+\[
+ L\left((1-p)(qr+r^2/2)-pq^2/2\right).
+\]
+Its maximum at $q=(1-p)r/p$ gives the assertion.
+
+\hd{Apply to the oscillation.}
+Rescale $[-a,a]$ onto $[0,1]$ and take $g=h(Z+v/2)$, $L=a/w$. A difference of $R$ across an interval of relative length $r$ has magnitude $2a|\int_Jg-urH|$. Subtract $2atH$. One sign is covered by the estimate above. For the other use the complement of $J$, since $1-ur+t\ge t+u(1-r)$. This gives oscillation at most $2atH+2B_0$. It is also at most $2aH$ because both terms being subtracted lie in $[0,H]$ before scaling. Equation (3) and the endpoint values give the first two bounds in (5).
+
+Finally $B_0\le a^2/(8w)$ since the fraction is at most $r(1-r)$. The Lipschitz bound gives $|\delta-D(0)|\le a^2/(4w)$. Now use $|D(0)|\ge2\lambda|Z-X|/e$.
+
+\pagehd{04 \quad CONTAINMENT}{Checking the four sides}
+In doubled offsets test the outward normal $(c',s')=(c-sz,s+cz)$ of $U$. Its length is $\sqrt{1+z^2}$ and $c'\ge s'\ge0$, by (4) and $ca+s(c+s)=1$. Three quarter turns supply the other tests. Use local axes in each test, allowing a sign reversal on a coordinate. This replaces $D(v)$ by $-D(-v)$ when needed, preserving (5). For a noninterior coordinate $X_i$ the analogous $D_i$ has no constant term and is $\int_0^v h(X_i+r/2)\ud r$ up to the axis reversal.
+
+Since $F$ increases, it suffices to test the edge $cx+sy=1$ of $Q$ facing both positive directions. This edge dominates the other points coordinatewise. Write $v=y$, so $-a\le v\le D_1$ and $x=(1-sv)/c\ge a$. The projection to be bounded is
+\begin{equation}
+  1-b+e\left[s'aH(v-s)/c-c'D_x(x)-s'D_y(v)\right], \tag{6}
+\end{equation}
+using $(1-b)z=eHas'$. Here $D_x,D_y$ refer to the current local axes. We prove that the bracket is less than $\beta$. Then (6) is strictly below one, as required. At $a=0$ there is no shift or turn and both offsets are nonnegative, so the bracket is nonpositive.
+
+\hd{Interior axis in the second coordinate.}
+The first coordinate contributes a nonpositive term. For $|v|\le a$, the bracket is at most $s'(R(v)-atH)\le s'B_0$. For $v\ge a$, use $D_y(v)\ge aH-|\delta|$ and $(v-s)/c\le1$ to get the same upper bound. In either case
+\[
+  s'B_0\le \frac{sB_0}{\lambda}\le\frac{0.0108}{w\lambda}<\beta.
+\]
+The bound on $sB_0$ is the first elementary rational guard on page 10.
+
+\hd{Noninterior axis in the second coordinate.}
+For $v\ge0$, $D_y(v)\ge0$. If the first axis is interior, $D_x(x)\ge aH-|\delta|\ge0$. Since $c'\ge s'$, the bracket is at most $s'|\delta|\le s'B_0$. With neither axis interior the bracket is nonpositive.
+
+For $v<0$, drop the first two nonpositive terms in the bracket. The noninterior centre is at most $12+(\cos\phi+\sin\phi)/(2\lambda)$ from its nearer wall. Since $|v|\le a$, integration from where the ramp starts gives
+\[
+ -D_y(v)\le\frac1{4w}\left(a+\frac{\cos\phi+\sin\phi}{\lambda}-2\rho\right)_+^2 .
+\]
+Indeed, the doubled offset must first cross the gap to the ramp, and the integrand then grows at most at rate $1/(2w)$. As $4sa\le1$, we have $\phi-\theta\le e/(4\lambda)<0.014$. Thus $\cos\phi+\sin\phi\le D_1+0.014$. The second guard on page 10 gives $-s'D_y(v)\le0.0108/(w\lambda)<\beta$. This completes containment.
+
+\hd{Why shift?}
+For the parameters of $n=775$, take $(c,s)=(63/65,16/65)$, $Z=a_0+w/2$, $Y=5$. On $[-a,a]$ the residual is $-tv/2-v^2/(4w)-D(0)$. Choose $D(0)$ by (3), fixing the physical centre at $(F(Z)+eD(0)/2,F(5))$. The rational test \texttt{example.py} checks that this comparison fits. Moving it back to the inverse centre while keeping both angles fixed makes its upper vertex cross the top side of $U$. The shift is less than $0.002074$.
+
+\pagehd{05 \quad THE SAVING}{Counting area and horizontal chords}
+Put $C_*=[12+2d,k-12-2d]$, $\alpha(t)=e h(t)+b\ind_{C_*}(t)$. Form the signed expression
+\[
+ \cost=\alpha(x)\ud x\otimes\eta+\eta\otimes\alpha(y)\ud y
+          -\alpha(x)\alpha(y)\ud x\ud y.
+\]
+It satisfies $0\le\cost\le\nu\le\mu$ since $\alpha$ vanishes outside $C$ and is less than one, and $\eta$ equals length on $C$. Its total is $2eTS-e^2T^2$ since $\int\alpha=eT$.
+
+Let $R_1$ be the unit square at $(X,Y)$ of angle $\phi$, and $R^+$ its enlargement by $1/(1-b)$ about that centre. The map with components
+\[
+  T_i(v)=X_i+\frac{F(v)-F(X_i)}{1-b},\qquad T_i'(v)=1-\frac{eh(v)}{1-b}
+\]
+sends $P$ onto $R^+$. Each component moves towards $X_i$, so $R^+\subset B$. Put $J_0=T_x'T_y'$. In a noninterior coordinate the map preserves membership in $C$ and is the identity outside $C$ on the relevant projection. Indeed its centre is at distance at most $12+d$ from the nearer wall. A segment that reaches a ramp must have both its moving end and its image in $C$, since its length is less than $d<\rho$. The atoms below and above $C$ are fixed with derivative one.
+
+\hd{Both axes interior.}
+Area alone gives $\mu(P)-1\ge\int_P(1-F'(x)F'(y))\ud x\ud y\ge\cost(P)$, using $\area(U)=1$ and $1-F'\ge\alpha$.
+
+\hd{One interior axis.}
+Take it to be $x$. Then $P$ avoids $y\in C_*$ by the coordinate radius bound. Write $A_\gamma(Y)$ for the integral against $\eta$ of the horizontal chord lengths of the unit square at height $Y$ with angle $\gamma$. A horizontal shift does not change it. By substitution along the atoms as well as over area,
+\[
+ \int_P J_0\,\ud x\,\eta(\ud y)=\int_{R^+}\ud x\,\eta(\ud y)
+     \ge A_\phi(Y)/(1-b).
+\]
+Indeed each horizontal chord length is nonincreasing with absolute offset. Enlargement scales length and reduces relative offset. Since $\mu(Q)\ge1$ and $\mu-\nu$ is nonnegative, containment gives
+\[
+ \mu(P)-1\ge\nu(P)-A_\theta(Y)
+ \ge \cost(P)-\big(A_\theta(Y)-A_\phi(Y)\big).
+\]
+For the last step use $(1-b)J_0\le(1-\alpha(x))(1-\alpha(y))$. On $y\in C$ the reference measure is ordinary area. Elsewhere $\alpha(y)=0$ and the reference is $\ud x\otimes\eta$.
+
+\hd{Neither axis interior.}
+Both projections avoid $C_*$. Here $Q=R_1$ and both coordinate classes are preserved. Thus $\nu(Q)\le\int_P J_0\ud\nu$ and $\mu(P)-1\ge\int_P(1-J_0)\ud\nu\ge\cost(P)$. Check this separately on either strip, their intersection and their complement, using $\alpha=eh$ on these projections.
+
+\pagehd{06 \quad NUMERICAL LEMMA}{How much can a turn cost?}
+In the one-strip case reflect the height so that $Y$ is the distance from the nearer wall. Then $1/2\le Y\le12+d$. For $\gamma\in[\theta,\phi]$ the tile at this height fits vertically since its height is at most that of $R_1$. Thus $2Y\ge\cos\gamma+\sin\gamma$. Only the lower wall pattern and the central constant value occur. With $z=0$ there is no turn. Otherwise $\theta>0$.
+
+\hd{A single horizontal cut.}
+On this page write $s=\sin\gamma$, $c=\cos\gamma$, $a=c-s$, $t=s/c$, $D_1=c+s$. Let $K_\gamma(v)$ denote $-sa$ times the angle derivative of the area above offset $v$ in a centred unit square. This function is odd in $v$. For $0<\gamma<\pi/4$ and $v\ge0$,
+\[
+ K_\gamma(v)=
+ \begin{cases}
+ at^2v & 2v\le a,\\[2pt]
+ \dfrac{a^2t}{2}r\big((1+t)r-1\big),\quad r=(D_1/2-v)/s & a<2v<D_1,\\[2pt]
+ 0 & 2v\ge D_1 .
+ \end{cases}
+\]
+Differentiate $1/2-v/c$ on the central part and $(D_1/2-v)^2/(2sc)$ on the triangular cap. The formulas agree at the breakpoints. The weighted angle derivative of a chord length is $-\partial_v K_\gamma(v)$, an even function with the following values off the breaks, for $v\ge0$.
+\[
+ L_\gamma(v)=
+ \begin{cases}
+ -at^2 & 2v<a,\\
+ \dfrac{a(1-t)}2\big(2(1+t)r-1\big)&a<2v<D_1,\\
+ 0&2v>D_1 .
+ \end{cases}
+\]
+The middle expression is at most $1/2$ because $r\le1$ and $(1-t)^2(1+2t)\le1$.
+
+\hd{Combine the cuts.}
+Let $d_i$ be the jump of $m$ at height $i/12$, with zero below the board and one beyond the first twelve units. Then
+\[
+ -sa A'_\gamma(Y)=\sum_{i=0}^{144} d_i K_\gamma(i/12-Y)
+           +\sum_{i=1}^{11}\ell_i L_\gamma(i-Y)\le B_j
+ \quad\text{for }Y\in[j/16,(j+1)/16].
+\]
+The bounds $B_j$ are the entries of \texttt{prices} in \texttt{turn.py} divided by 1000. The checker verifies this statement wherever $2Y\ge D_1$ for $8\le j\le203$. At a break it includes both one-sided formulas. Chords are continuous in angle on a nonzero turn, so piecewise differentiation suffices.
+
+From (4), $\phi-\theta\le eH\sin\theta(\cos\theta-\sin\theta)/\lambda$. Along the turn, $\sin\gamma\ge\sin\theta$ and $\cos\gamma-\sin\gamma\ge(\cos\theta-\sin\theta)(1-e/\lambda)$ by the derivative bound $\sqrt2$ and $\sqrt2\sin\theta\le1$. Integration gives
+\begin{equation}
+ A_\theta(Y)-A_\phi(Y)\le eH B_j/(\lambda-e). \tag{7}
+\end{equation}
+
+\pagehd{07 \quad SUMMATION}{Paying for the horizontal translation}
+For one direction define the following functions on the physical board.
+\[
+ f(x)=h(F^{-1}(x)),\qquad B_*(y)=g(F^{-1}(y))+g(k-F^{-1}(y)).
+\]
+Here $g$ is the upper envelope of the prices $B_j$ on the height bins $[j/16,(j+1)/16]$, $8\le j\le203$, each expanded by $3/4$ on both sides and intersected with the nonnegative axis. Use zero outside them. Exact summation in \texttt{check.py} gives $\int g=I=1867/4000$. Since $F'\le1$,
+\[
+ \int B_*\le2I,\qquad
+ \int f=(1-b)W-e(W-w/3)\le W-e(W-w/3).
+\]
+Here $\int h^2=W-w/3$ by the two linear ramps. Consider tiles having only their $x$ axis interior and requiring a turn. On each such tile $U_i$, with centre $(x_i,y_i)=\Phi(X_i,Y_i)$ in physical coordinates, $B_{j(i)}\le B_*(y)$ throughout, by the radius bound $d\le3/4$. We will bound $\sum_i B_{j(i)}H_i$.
+
+\hd{A short average.}
+For a single tile use its own $a=\cos\theta-\sin\theta>0$ from page 3. By (5), the Lipschitz constant $1/w$ of $h$, and the derivative bounds on $F$,
+\begin{align*}
+ H_i&=\frac1a\int_{-a/2}^{a/2}h(Z+v)\ud v
+    \le\frac1a\int_{-a/2}^{a/2} f(x_i+v)\ud v+\epsilon.
+\end{align*}
+In fact $|F^{-1}(x_i+v)-X_i-v|\le e(1+\beta)|v|/\lambda$, and the mean of $|v|$ here is $a/4\le1/4$. Since $H_i>0$, the shifted interval meets the support of $h$. By (5), $|Z-X_i|<0.025$. Thus every inverse tile used here has its $x$ projection inside $[a_0-0.525-d,k-a_0+0.525+d]$. The physical union has horizontal span at most $G$.
+
+\hd{Comparing averages of convex functions.}
+The horizontal marginal of a uniform point in $U_i$ is symmetric about $x_i$ with density at most $1/\cos\phi$. By (4), $\phi-\theta\le e\sin\theta/\lambda\le\sin\theta$, so $\cos\phi\ge a$. Thus an interval centred at $x_i$ contains at least as large a fraction of the short uniform interval as of this marginal. The mean of every convex function on the short interval is at most its mean on the tile, since symmetrizing the function about $x_i$ makes it increasing with absolute offset.
+
+On either ramp $f'=h'/(1-b-eh)$ increases. The two outer slope jumps are upward. The only downward jumps occur at the two plateau ends $v_1,v_2$ in physical coordinates, each of size $q=1/(w\lambda)$. Thus $f(x)+q\sum_{\ell=1}^2(x-v_\ell)_+$ is convex, also if the ends coincide.
+
+\pagehd{08 \quad SUMMATION}{The cost of each change in slope}
+Put $\psi_v(x)=(x-v)_+$. The preceding comparison, followed by Jensen's inequality for each $\psi_v$ on the short interval, gives
+\[
+  H_i\le \int_{U_i} f(x)\ud x\ud y+\epsilon+
+       q\sum_{\ell=1}^2\left(\int_{U_i}\psi_{v_\ell}(x)\ud x\ud y-\psi_{v_\ell}(x_i)\right).
+\]
+We give a slice bound for each error in parentheses. This saves a factor of two over a bound using the full width of the support.
+
+\hd{Slice bound.}
+Write $b_i(z)$ for the vertical chord length of $U_i$ at horizontal offset $z$ from its centre, and let $u=|v-x_i|$. By symmetry and the centroid property,
+\begin{equation}
+ \int_{U_i}\psi_v(x)\ud x\ud y-\psi_v(x_i)
+     =\int_u^\infty(z-u)b_i(z)\ud z\ \le\ \frac{b_i(u)}8 . \tag{8}
+\end{equation}
+Indeed, for $u\ge(\sqrt2-1)/2$ the support to its right has length at most $1/2$. For $u$ inside the support, integrate the upper bound $b_i(z)\le b_i(u)$. For $u$ outside, the integral is zero.
+
+For $0\le u\le(\sqrt2-1)/2$ we have $b_i(u)\ge1$. To check this put $c=\cos\phi$, $s=\sin\phi$. The central chord has length $1/c$ and the sloping part has length $((c+s)/2-u)/(sc)$ when $s>0$. Use $c+s-2sc=1+(c+s)-(c+s)^2\ge\sqrt2-1$. The error is largest at $u=0$, where
+\[
+ \int_0^\infty z b_i(z)\ud z=\frac{3c^2+s^2}{24c}\le\frac18 .
+\]
+This follows by integrating the chords, or by averaging $(cX+sY)_+$ for independent uniforms on $[-1/2,1/2]$. The inequality is $2c^2-3c+1\le0$. This proves (8), including the upright case.
+
+\hd{Sum along the slices.}
+Multiply the first display by $B_{j(i)}$. Replace that price by $B_*(y)$ under each nonnegative area or slice integral. Disjointness gives a bound of $2I/8$ for one summed slice error, since all the chords at $x=v$ are disjoint. The constant $\epsilon$ integrates over tiles of area one in a region of horizontal span at most $G$. Consequently
+\[
+ \sum_i B_{j(i)} H_i
+ \le 2I\left(W-e(W-w/3)+G\epsilon+q/4\right).
+\]
+
+\hd{Conclusion.}
+By (7) the loss is at most $eE$ in this direction, with another $eE$ after transposing. Sum page 6 against the nonnegative measure $\mu-\cost$, using disjoint inverse tiles. This gives
+\[
+  n\le k^2-\sigma-2eTS+e^2T^2+2eE .
+\]
+It contradicts (2). The continuity step on page 2 proves the strict conclusion.
+
+\pagehd{09 \quad REPRODUCTION}{Integer tests and the uniform range}
+\hd{Projection guards.}
+In \texttt{projection.py}, partition each of $t,r\in[0,1]$ into 256 equal intervals. With $s=t/\sqrt{1+t^2}$, $a=(1-t)/\sqrt{1+t^2}$, $D_1=(1+t)/\sqrt{1+t^2}$, $u=1-t$, check that both expressions are at most $0.0108$:
+\[
+ \frac{sa^2 u r^2(1-r)}{2(t+r-tr)},\qquad
+ \frac{s}{4}\left(a+\frac{D_1+0.014}{0.95}-1.64\right)_+^2 .
+\]
+Use the upper endpoints for $s,D_1,r$ and the lower endpoints for $t$ in $a,u$ and for $r$ in $1-r$. Square roots in denominators round down. Use the smaller of $r$ and the upper bound on $r^2/(t+r-tr)$, using $r$ alone where the denominator may vanish.
+
+\hd{Interval calculation.}
+\texttt{turn.py} splits boxes in $(Y,p)$ where $p=\tan(\gamma/2)$, starting with $0\le p\le1/2$. It discards only where $p^2+2p>1$ throughout or $2Y<c+s$ throughout. For the remaining range use $s=2p/(1+p^2)$, $c=(1-p^2)/(1+p^2)$ and $t=2p/(1-p^2)$. Integer division rounded outwards at scale $12\cdot2^{26}$ bounds them by monotonicity. The function $c+s$ increases up to the angle endpoint, where $1.414214$ is a safe upper bound.
+
+For each cut retain every possible branch from page 7. Bound $r$ there by interval division clipped to $[0,1]$, using upper endpoint one at zero lower denominator. The quadratic $r((1+t)r-1)$ increases in $t$, has its maximum at an endpoint in $r$ and its minimum at the vertex or an endpoint. For chords take the largest possible one-sided upper bound. Multiply by jumps with their signs and by nonnegative line weights, all at scale $2^{32}$. Sum and compare with the bin price. A failed box must split or the program rejects. Closed children cover the parent. The independent checks in \texttt{tests.py} use 642 rational samples and six negative controls.
+
+\hd{Uniform cases.}
+Use $d=0.74$ and $(k_0,A,r,w,\beta,e_*)$ equal to $(30,19.10,6,2,0.0057,0.038)$ or $(32,18.69,5,3,0.0038,0.031)$. For $k\ge k_0$ and positive $j$ with $rj\le k-\lceil A\rceil$, take $e=j/(2(k-A)M)$. Then $eM\le1/(2r)$, $e\le e_*$ and (1) holds. Bound $E$ above by $E_*$ using $I=0.467$, dropping $-e(W-w/3)$ and increasing $e$ to $e_*$ elsewhere. Since $S>k-17.208$ and $0<T\le M$, it suffices to check
+\[
+ T(k-17.208)-E_* -M/(4r)>M(k-A).
+\]
+The difference is affine since $T,M$ have equal leading coefficient. \texttt{check.py} verifies its positive value at $k_0$ and positive slope. With $\sigma_7=2197817169088645079/312500000000000000$, both pairs satisfy $(8-\sigma_7)r>A-13.864$. Hence $j/(k-A)<(8+j-\sigma_7)/(k-13.864)$. Even dropping the negative quadratic in the general criterion of \iss{1379} would require a larger shrinkage wherever that criterion applies.
+
+{\small\hd{Inputs.} See \href{https://github.com/asa20261224/squares-k2-minus-8/tree/c393827610a703c1f017c534c4a9905e49971070}{asa.jp's pinned proof}, \href{https://github.com/JoostdeWinter/square-packing/blob/c2621e8b51b328610b5322ca800105b0b1b5cdc6/lower_bounds_dec16/best.csv}{the \#1290 table}, \href{https://github.com/JoostdeWinter/square-packing/blob/f3e1105391d6889626bdf975f6d111bbdcd1a269/eight_deletions_dec20/SquareMath-Eight-Deletions.tex}{de Winter's note}, \iss{1379} and \iss{1402}. All seven substitutions are in \texttt{cases.tsv}. Their exact mass margins exceed $0.00023$.}
+\end{document}

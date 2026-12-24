@@ -1,0 +1,20 @@
+Weight of the whole board: k^2 - 8.004008991 for k = 28 to 32, as in the note.
+Weight of the strip along a wall: 3.396477452 per unit length, as in the note.
+s(775) > 27.936310, margin 0.000235, gain 0.008103
+s(832) > 28.948510, margin 0.000249, gain 0.014496
+s(891) > 29.954990, margin 0.000309, gain 0.016420
+s(951) > 30.918410, margin 0.000318, gain 0.000384
+s(952) > 30.959440, margin 0.000280, gain 0.016989
+s(1014) > 31.925360, margin 0.000377, gain 0.007027
+s(1015) > 31.962850, margin 0.000291, gain 0.016937
+General bounds: 26155 pairs (k, j) with k < 400 pass in exact fractions.
+Cost table: all 196 height bins proved, 53918 boxes, 26936 accepted.
+n =  775: 50000 tiles, smallest slack: fit 1.9e-05, (5) -9e-14, saving 6.0e-07, turn -9e-16, average 1.6e-02. Largest shift 0.0025, allowed 0.0073.
+n =  832: 50000 tiles, smallest slack: fit 6.8e-06, (5) -3e-13, saving 3.9e-08, turn -6e-16, average 5.9e-03. Largest shift 0.0012, allowed 0.0032.
+n =  891: 50000 tiles, smallest slack: fit 3.3e-06, (5) -4e-13, saving 2.1e-08, turn -4e-16, average 2.9e-03. Largest shift 0.0007, allowed 0.0017.
+n =  951: 50000 tiles, smallest slack: fit 4.7e-06, (5) -3e-13, saving 2.6e-08, turn -4e-16, average 3.5e-03. Largest shift 0.0010, allowed 0.0021.
+n =  952: 50000 tiles, smallest slack: fit 1.9e-06, (5) -5e-13, saving 1.3e-08, turn -4e-16, average 1.7e-03. Largest shift 0.0005, allowed 0.0010.
+n = 1014: 50000 tiles, smallest slack: fit 2.8e-06, (5) -3e-13, saving 1.7e-08, turn -4e-16, average 2.2e-03. Largest shift 0.0007, allowed 0.0014.
+n = 1015: 50000 tiles, smallest slack: fit 1.2e-06, (5) -7e-13, saving 8.2e-09, turn -3e-16, average 1.1e-03. Largest shift 0.0003, allowed 0.0007.
+All tiles satisfy the inequalities.
+PASS

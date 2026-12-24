@@ -1,0 +1,10 @@
+through bin 31 3572 leaves 17353 evaluations
+through bin 63 10082 leaves 49727 evaluations
+through bin 95 14954 leaves 73919 evaluations
+through bin 127 19659 leaves 97276 evaluations
+through bin 159 25931 leaves 128468 evaluations
+through bin 191 28490 leaves 141101 evaluations
+58,260 visited, 29,114 certified leaves, 114 justified exclusions.
+144,163 exact comparisons of corners or midpoints, 0 leaves without an eligible sample.
+Minimum arithmetic gap at tested points 0.0
+PASS. Optional diagnostic took 82.479 CPU seconds.

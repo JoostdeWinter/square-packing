@@ -1,0 +1,14 @@
+Projection guards passed at 0.0108 over 65,536 angle and length rectangles.
+Wall integral 3646939895/1073741824 one-wall turn envelope integral 1867/4000
+Turn estimate passed. 58,260 boxes visited, 29,114 certified leaves, maximum depth 29.
+k >= 30, a = 191/10, r = 6, comparison intercept 423179322972513878483/2776498560361125000000, slope 17010789264381418429/24679987203210000000.
+k >= 32, a = 1869/100, r = 5, comparison intercept 249361994820653081/28023150779507812500, slope 14303624394753970073/42595189184851875000.
+s(775) > 27.936310, gain 0.008103004, mass margin 0.00023542779, side margin 3.054126e-05
+s(832) > 28.948510, gain 0.014495800, mass margin 0.00024905022, side margin 2.8534576e-05
+s(891) > 29.954990, gain 0.016420100, mass margin 0.00030900654, side margin 2.27785e-05
+s(951) > 30.918410, gain 0.000384094, mass margin 0.00031849724, side margin 1.634018e-05
+s(952) > 30.959440, gain 0.016988800, mass margin 0.0002802245, side margin 1.9163844e-05
+s(1014) > 31.925360, gain 0.007027000, mass margin 0.00037723356, side margin 2.398768e-05
+s(1015) > 31.962850, gain 0.016937000, mass margin 0.00029138939, side margin 2.4405536e-05
+PASS for the strip estimates and endpoint arithmetic in 1.131 CPU seconds.
+The written geometry and the periodic covering theorem are external premises.
