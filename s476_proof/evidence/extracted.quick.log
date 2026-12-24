@@ -1,0 +1,11 @@
+Mass 294387744499304/618475290624 = 475.989500247110, slack 0.010499752890.
+16,256 limiting checks passed.
+k=22, x,y,tan(angle/2)=('3.75730118', '0.525369924', '0.323334349'), trial -0.000532526737, replacement +2.690484921e-05
+k=22, x,y,tan(angle/2)=('3.75611832', '0.816793925', '0.154554925'), trial -0.000190058734, replacement +0.0001155478655
+k=22, x,y,tan(angle/2)=('4.39812637', '2.94722476', '0.072155971'), trial -1.159165227e-05, replacement +2.611219083e-05
+k=22, x,y,tan(angle/2)=('1.99148321', '6', '0.054907664'), trial -9.631905989e-06, replacement +2.600338475e-05
+11 saved columns agree, 538,222,840 bounds, zero open, 2267.640 CPU s.
+All cumulative counts match the saved single invocation.
+Additional diagnostic accepted the certificate.
+k=22 assembly lists the three standard axioms and exactly 148 native tests.
+Quick checks passed in 0.803 CPU s. The all-positions search requires --full.

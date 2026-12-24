@@ -1,0 +1,15 @@
+Compiling probe.c with signed overflow and shift traps enabled.
+Correctly rejected: false symmetry exclusion
+Correctly rejected: uncertified leaf
+Correctly rejected: unknown guide token
+Correctly rejected: split too deep
+Correctly rejected: incomplete tree
+Correctly rejected: trailing tokens
+Correctly rejected: missing or empty tree
+Correctly rejected: extra data after last tree
+Correctly rejected: diagonal symmetry
+Correctly rejected: uncertified leaf
+Independent rational clipping also rejects the weaker line.
+PASS. Ten rejection tests and 280 exact rational comparisons on 56 leaves.
+PASS. 198 further exact comparisons at all corners and centres of the 22 tightest test boxes.
+These diagnostics do not run the full replay.

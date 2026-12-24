@@ -1,0 +1,20 @@
+Compiling search.c with signed overflow and shift traps enabled.
+Rebuilding the tree.
+Workers: 4
+K^2 - total mass = 4954296162712 / 618475290624 = 8.010499752889801..., so c = 8
+column  1/11  bounds 5679545  certified 2859211  outside 3891
+column  2/11  bounds 11933069  certified 6005132  outside 8341
+column  3/11  bounds 18292506  certified 9204273  outside 12264
+column  4/11  bounds 25081807  certified 12618455  outside 15969
+column  5/11  bounds 31300404  certified 15747177  outside 19890
+column  6/11  bounds 38617287  certified 19424929  outside 24037
+column  7/11  bounds 45380508  certified 22825914  outside 28056
+column  8/11  bounds 52620827  certified 26465487  outside 31997
+column  9/11  bounds 60250478  certified 30299701  outside 35988
+column 10/11  bounds 67620322  certified 34004156  outside 39690
+column 11/11  bounds 69908189  certified 35148472  outside 81693
+roots 470448 splits 34759717 first 28010571 paired 7137901 outside 81693 open 0 minimum 7899
+PASS: s(476) = 22
+Regenerated tree matches byte for byte.
+Verification took 146.02 seconds elapsed. Total including setup 161.97 seconds.
+CPU seconds across workers 318.86 for the checker, 325.98 including setup.

@@ -1,0 +1,13 @@
+K=22 q=12: K^2 - mass = 4954296162712 / 618475290624 = 8.010499752890, c = 8
+start column 0 done: boxes 3.138e+07, open 0, 184 s
+start column 1 done: boxes 7.768e+07, open 0, 529 s
+start column 2 done: boxes 1.268e+08, open 0, 896 s
+start column 3 done: boxes 1.791e+08, open 0, 1337 s
+start column 4 done: boxes 2.292e+08, open 0, 1779 s
+start column 5 done: boxes 2.816e+08, open 0, 2287 s
+start column 6 done: boxes 3.359e+08, open 0, 2807 s
+start column 7 done: boxes 3.937e+08, open 0, 3322 s
+start column 8 done: boxes 4.545e+08, open 0, 3811 s
+start column 9 done: boxes 5.134e+08, open 0, 4270 s
+start column 10 done: boxes 5.316e+08, open 0, 4391 s
+ACCEPTED: s(22^2-8) = s(476) = 22  (boxes 5.316e+08, smallest accepted bound 1.2e-11, 4391 s)

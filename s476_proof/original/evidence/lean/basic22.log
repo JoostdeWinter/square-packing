@@ -1,0 +1,9 @@
+✔ [5574/5589] Built SqCheck.Data22 (4.9s)
+ℹ [5588/5589] Built SqCover.Basic22 (297s)
+info: SqCover/Basic22.lean:12:0: 'SqCover.Checks22.tab22' depends on axioms: [propext, Classical.choice, Quot.sound, tab22._native.native_decide.ax_1_1]
+info: SqCover/Basic22.lean:13:0: 'SqCover.Checks22.lin22' depends on axioms: [propext, Classical.choice, Quot.sound, lin22._native.native_decide.ax_1_1]
+info: SqCover/Basic22.lean:14:0: 'SqCover.Checks22.mass22' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ mass22._native.native_decide.ax_1_1]
+Build completed successfully (5589 jobs).

@@ -1,0 +1,4 @@
+K^2 - total mass = 4954296162712 / 618475290624 = 8.010499752889801..., so c = 8
+start column  8 done: bounds 61658020, accepted boxes 27219278, special 10134, open 0, 573 s
+smallest accepted bound: 13467 ticks of 1/(144*2^44)
+PARTIAL RUN: columns 8 to 8 accepted, no claim

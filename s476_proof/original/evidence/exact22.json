@@ -1,0 +1,27 @@
+{
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "build": [
+    "gcc",
+    "-O3",
+    "-march=native",
+    "-fopenmp",
+    "-fsanitize=signed-integer-overflow,shift",
+    "-fsanitize-undefined-trap-on-error",
+    "issue1399/exact/verify_exact.c",
+    "-o",
+    "../exact22_check"
+  ],
+  "source_sha256": "b6b4fd2e05813b34abff773b9c907656f91541847c5e6ef86c1dc896221a6efc",
+  "command": [
+    "../exact22_check",
+    "certificates/cover_k22.txt"
+  ],
+  "sha256": "55854bd30375177610b2dcba338ffd6f64c43f125777fafbb15df06a0dc578ed",
+  "threads": 4,
+  "start": "2026-12-24T01:50:10+00:00",
+  "finish": "2026-12-24T03:10:01+00:00",
+  "code": 0,
+  "cpu": 2440.516135,
+  "wall": 4790.419745,
+  "peakKiB": 11264
+}
