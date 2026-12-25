@@ -15,7 +15,7 @@
 - *Odd side.* On side 17 the board has 816 fine cells per side, so the reflection in its midlines still maps cells to cells. The midline is not a grid line, so every stored line counts twice. The test for centers beyond the midline uses the exact half side.
 - *Wider spacing.* With gaps up to 256/32768 a tile meets fewer than 49 fine cells in each direction. This stays below the 50 crossings allowed in the rounding estimate, which therefore still holds.
 
-**Credit.** The method and the checker go back to Poojan Vachharajani, asa.jp ([issue 1399](https://github.com/jlevy/squares/issues/1399)) and Hakan Karakuş ([issue 1424](https://github.com/jlevy/squares/issues/1424)). The bound for 316 was produced with GPT-6.3 Astra (OpenAI). The bounds for 281 and 315 were produced with an AI model in Google Antigravity, starting from the package for 316. Claude Opus 5.6 (Anthropic) repeated the complete checks and wrote [second_check](second_check/). All worked under the direction of Joost de Winter. [NOTICE.md](NOTICE.md) lists the sources and licences.
+**Credit.** The method and the checker go back to Poojan Vachharajani, asa.jp ([issue 1399](https://github.com/jlevy/squares/issues/1399)) and Hakan Karakuş ([issue 1424](https://github.com/jlevy/squares/issues/1424)). The bound for 316 was produced with GPT-6.3 Astra (OpenAI). The bounds for 281 and 315 were produced with Gemini Neon (Google), starting from the package for 316. Claude Opus 5.6 (Anthropic) repeated the complete checks and wrote [second_check](second_check/). All worked under the direction of Joost de Winter. [NOTICE.md](NOTICE.md) lists the sources and licences.
 
 ## Check it
 
