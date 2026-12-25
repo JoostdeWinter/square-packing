@@ -1,0 +1,9 @@
+$ python3 verify.py
+VERIFIED: 295 unit squares in a square of side 17/2 + 13/2*sqrt(2) = 17.69238815542512
+43365 pairs checked, 918 touching; 139 straight and 156 at 45 degrees
+
+$ python3 -m devtools.check_algebraic_witness_independent n295.yaml   (jlevy/squares, commit c8d397bdcb7d69a1c3d1474d3cb7aa0188217b57)
+VERIFIED: 295 squares, 1206 pairs decided exactly, 42159 separated by the sweep
+  side: 1.769238815542511744638431991916e+01
+  field: Q(alpha), alpha the root of a degree-2 polynomial in its stated interval
+  minimum pair gap: 0.000000e+00

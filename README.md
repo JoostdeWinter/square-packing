@@ -115,6 +115,8 @@ The folder [fourteen_packings_dec23](fourteen_packings_dec23/) holds exactly cer
 
 The folder [seventeen_packings_dec24](seventeen_packings_dec24/) holds exactly certified packings of 342, 370, 405, 409, 461, 553, 582, 635, 640, 643, 736, 759, 794, 918, 919, 970 and 975 squares, each below the Squares Project value and the best public coordinates of 24 December 2026. The packings of 409 and 461 equal the best Kaggle per-puzzle score. The leaderboard lists a shorter side at the other fifteen counts. The packings start from public packings and from earlier packings in this repository, all credited in the folder. Twelve were produced with GPT-6.3 Astra (OpenAI) and five with Claude Opus 5.6 (Anthropic), under the direction of Joost de Winter.
 
+The folder [n295_dec25](n295_dec25/) holds an exact packing of 295 squares with side (17 + 13√2)/2 = 17.692388155425…, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. All squares are parallel to the box or at 45 degrees. It replaces the packing of 16 November in [n295](n295/). Claude Opus 5.6 (Anthropic) found it under the direction of Joost de Winter.
+
 The folder [n341](n341/) holds an exactly certified packing of 341 squares with side 18.936435544052, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from the packing of 304 squares by Nevska (Jeoffrey Dewever). The packing was made with Gemini Neon (Google), and Claude Opus 5.6 (Anthropic) checked it, under the direction of Joost de Winter.
 
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
@@ -144,7 +146,7 @@ Below 325 squares:
 <a href="n268/n268_record.png"><img src="n268/n268_record.png" alt="Packing of 268 squares" width="120"></a>
 <a href="n270/n270_record.png"><img src="n270/n270_record.png" alt="Packing of 270 squares" width="120"></a>
 <a href="n292/n292_record.png"><img src="n292/n292_record.png" alt="Packing of 292 squares" width="120"></a>
-<a href="n295/n295_record.png"><img src="n295/n295_record.png" alt="Packing of 295 squares" width="120"></a>
+<a href="n295_dec25/n295.png"><img src="n295_dec25/n295.png" alt="Packing of 295 squares" width="120"></a>
 <a href="n297/n297_record.png"><img src="n297/n297_record.png" alt="Packing of 297 squares" width="120"></a>
 <a href="n298/n298_record.png"><img src="n298/n298_record.png" alt="Packing of 298 squares" width="120"></a>
 <a href="n299/n299_record.png"><img src="n299/n299_record.png" alt="Packing of 299 squares" width="120"></a>
