@@ -1,0 +1,14 @@
+Sources and licences for this folder
+====================================
+
+Starting layout: the packing of 304 squares by Nevska (Jeoffrey Dewever),
+https://www.kaggle.com/datasets/nevska/squares-in-squares-explorer-files
+Nevska offers it under the Apache License 2.0 or CC BY 4.0. It is used here under CC BY 4.0,
+see CC-BY-4.0.txt.
+It was read from the archive attached to https://github.com/jlevy/squares/issues/1443
+
+Changes: one row of 37 squares was added from wall to wall, squares were moved and turned by a
+numerical search, and the coordinates were converted to exact rational form.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.

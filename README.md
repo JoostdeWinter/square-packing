@@ -115,6 +115,8 @@ The folder [fourteen_packings_dec23](fourteen_packings_dec23/) holds exactly cer
 
 The folder [seventeen_packings_dec24](seventeen_packings_dec24/) holds exactly certified packings of 342, 370, 405, 409, 461, 553, 582, 635, 640, 643, 736, 759, 794, 918, 919, 970 and 975 squares, each below the Squares Project value and the best public coordinates of 24 December 2026. The packings of 409 and 461 equal the best Kaggle per-puzzle score. The leaderboard lists a shorter side at the other fifteen counts. The packings start from public packings and from earlier packings in this repository, all credited in the folder. Twelve were produced with GPT-6.3 Astra (OpenAI) and five with Claude Opus 5.6 (Anthropic), under the direction of Joost de Winter.
 
+The folder [n341](n341/) holds an exactly certified packing of 341 squares with side 18.936435544052, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from the packing of 304 squares by Nevska (Jeoffrey Dewever). The packing was made with Gemini Neon (Google), and Claude Opus 5.6 (Anthropic) checked it, under the direction of Joost de Winter.
+
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
@@ -151,6 +153,7 @@ Below 325 squares:
 Above 324 squares:
 
 <a href="above324_from_n297/figures/n332.png"><img src="above324_from_n297/figures/n332.png" alt="Packing of 332 squares" width="120"></a>
+<a href="n341/n341.png"><img src="n341/n341.png" alt="Packing of 341 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n342.png"><img src="seventeen_packings_dec24/figures/n342.png" alt="Packing of 342 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n343.png"><img src="pinwheels_dec16/figures/n343.png" alt="Packing of 343 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n370.png"><img src="seventeen_packings_dec24/figures/n370.png" alt="Packing of 370 squares" width="120"></a>
