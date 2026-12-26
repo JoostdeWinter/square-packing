@@ -119,11 +119,13 @@ The folder [n295_dec25](n295_dec25/) holds an exact packing of 295 squares with 
 
 The folder [n341](n341/) holds an exactly certified packing of 341 squares with side 18.936435544052, below the Squares Project value and the best public coordinates, and level with the best Kaggle per-puzzle score. It starts from the packing of 304 squares by Nevska (Jeoffrey Dewever). The packing was made with Gemini Neon (Google), and Claude Opus 5.6 (Anthropic) checked it, under the direction of Joost de Winter.
 
-The folder [n704_n759_n966](n704_n759_n966/) holds exactly certified packings of 704, 759 and 966 squares, each below the Squares Project value and the best public coordinates of 25 December 2026. The Kaggle per-puzzle leaderboard lists a shorter side at all three counts. The packings start from public packings credited in the folder. The packing of 759 replaces the one in seventeen_packings_dec24. The search and the certificates were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
+The folder [n704_n759_n966](n704_n759_n966/) holds exactly certified packings of 704, 759 and 966 squares with sides 26.954730210327, 27.964510886106 and 31.562661445573, each below the Squares Project value of 26 December 2026. The sides of 759 and 966 are also below the best public coordinates of that day, and the side of 704 equals them. The Kaggle per-puzzle leaderboard lists a shorter side at all three counts. The packings start from public packings credited in the folder. The packing of 759 replaces the one in seventeen_packings_dec24. The search and the certificates were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
 
 The folder [n378](n378/) holds an exactly certified packing of 378 squares with side 19.919205982213, below the Squares Project value and the best public coordinates of 26 December 2026. It is an exception to the usual rule for new packings here, because the Kaggle per-puzzle leaderboard lists a shorter side. Claude Opus 5.6 (Anthropic) found it with a new search for two mirrored bands of tilted squares, under the direction of Joost de Winter.
 
 The folder [n412_n413_n547](n412_n413_n547/) holds exactly certified packings of 412, 413 and 547 squares with sides 20.793383094244, 20.813406576193 and 23.855274835657, each below the Squares Project value and the best public coordinates of 26 December 2026. They are an exception to the usual rule for new packings here, because the Kaggle per-puzzle leaderboard lists a shorter side at all three counts. At 413 the difference is about 0.000016. Claude Opus 5.6 (Anthropic) found them with the search for two mirrored bands of tilted squares, under the direction of Joost de Winter.
+
+The folder [kaggle_level_dec26](kaggle_level_dec26/) holds exactly certified packings of 342, 457, 553, 602, 653 and 802 squares, each below the Squares Project value and the best public coordinates of 26 December 2026, and level with the best Kaggle per-puzzle score. The packings of 342 and 553 replace those in seventeen_packings_dec24. The packings start from public packings credited in the folder. Those of 342, 553, 602 and 653 were found with Claude Opus 5.6 (Anthropic) and those of 457 and 802 with GPT-6.3 Astra (OpenAI), under the direction of Joost de Winter.
 
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
@@ -162,7 +164,7 @@ Above 324 squares:
 
 <a href="above324_from_n297/figures/n332.png"><img src="above324_from_n297/figures/n332.png" alt="Packing of 332 squares" width="120"></a>
 <a href="n341/n341.png"><img src="n341/n341.png" alt="Packing of 341 squares" width="120"></a>
-<a href="seventeen_packings_dec24/figures/n342.png"><img src="seventeen_packings_dec24/figures/n342.png" alt="Packing of 342 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n342.png"><img src="kaggle_level_dec26/figures/n342.png" alt="Packing of 342 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n343.png"><img src="pinwheels_dec16/figures/n343.png" alt="Packing of 343 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n370.png"><img src="seventeen_packings_dec24/figures/n370.png" alt="Packing of 370 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n371.png"><img src="fourteen_packings_dec23/figures/n371.png" alt="Packing of 371 squares" width="120"></a>
@@ -175,6 +177,7 @@ Above 324 squares:
 <a href="n412_n413_n547/figures/n413.png"><img src="n412_n413_n547/figures/n413.png" alt="Packing of 413 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n417.png"><img src="fourteen_packings_dec23/figures/n417.png" alt="Packing of 417 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n421.png"><img src="pinwheels_dec16/figures/n421.png" alt="Packing of 421 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n457.png"><img src="kaggle_level_dec26/figures/n457.png" alt="Packing of 457 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n461.png"><img src="seventeen_packings_dec24/figures/n461.png" alt="Packing of 461 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n462.png"><img src="fourteen_packings_dec23/figures/n462.png" alt="Packing of 462 squares" width="120"></a>
 <a href="n464_n509_n817/figures/n464.png"><img src="n464_n509_n817/figures/n464.png" alt="Packing of 464 squares" width="120"></a>
@@ -186,18 +189,20 @@ Above 324 squares:
 <a href="n412_n413_n547/figures/n547.png"><img src="n412_n413_n547/figures/n547.png" alt="Packing of 547 squares" width="120"></a>
 <a href="kaggle_level_dec21/n548/n548.png"><img src="kaggle_level_dec21/n548/n548.png" alt="Packing of 548 squares" width="120"></a>
 <a href="kaggle_level_dec17/n549/n549.png"><img src="kaggle_level_dec17/n549/n549.png" alt="Packing of 549 squares" width="120"></a>
-<a href="seventeen_packings_dec24/figures/n553.png"><img src="seventeen_packings_dec24/figures/n553.png" alt="Packing of 553 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n553.png"><img src="kaggle_level_dec26/figures/n553.png" alt="Packing of 553 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n556.png"><img src="pinwheels_dec16/figures/n556.png" alt="Packing of 556 squares" width="120"></a>
 <a href="kaggle_level_dec17/n581/n581.png"><img src="kaggle_level_dec17/n581/n581.png" alt="Packing of 581 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n582.png"><img src="seventeen_packings_dec24/figures/n582.png" alt="Packing of 582 squares" width="120"></a>
 <a href="n497_n592/figures/n592.png"><img src="n497_n592/figures/n592.png" alt="Packing of 592 squares" width="120"></a>
 <a href="kaggle_level_dec22/figures/n593.png"><img src="kaggle_level_dec22/figures/n593.png" alt="Packing of 593 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n602.png"><img src="kaggle_level_dec26/figures/n602.png" alt="Packing of 602 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n605.png"><img src="fourteen_packings_dec23/figures/n605.png" alt="Packing of 605 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n635.png"><img src="seventeen_packings_dec24/figures/n635.png" alt="Packing of 635 squares" width="120"></a>
 <a href="n636/n636.png"><img src="n636/n636.png" alt="Packing of 636 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n640.png"><img src="seventeen_packings_dec24/figures/n640.png" alt="Packing of 640 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n643.png"><img src="seventeen_packings_dec24/figures/n643.png" alt="Packing of 643 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n644.png"><img src="fourteen_packings_dec23/figures/n644.png" alt="Packing of 644 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n653.png"><img src="kaggle_level_dec26/figures/n653.png" alt="Packing of 653 squares" width="120"></a>
 <a href="n678_n731/figures/n678.png"><img src="n678_n731/figures/n678.png" alt="Packing of 678 squares" width="120"></a>
 <a href="kaggle_level_dec21/n693/n693.png"><img src="kaggle_level_dec21/n693/n693.png" alt="Packing of 693 squares" width="120"></a>
 <a href="n704_n759_n966/figures/n704.png"><img src="n704_n759_n966/figures/n704.png" alt="Packing of 704 squares" width="120"></a>
@@ -209,6 +214,7 @@ Above 324 squares:
 <a href="fourteen_packings_dec23/figures/n761.png"><img src="fourteen_packings_dec23/figures/n761.png" alt="Packing of 761 squares" width="120"></a>
 <a href="kaggle_level_dec17/n789/n789.png"><img src="kaggle_level_dec17/n789/n789.png" alt="Packing of 789 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n794.png"><img src="seventeen_packings_dec24/figures/n794.png" alt="Packing of 794 squares" width="120"></a>
+<a href="kaggle_level_dec26/figures/n802.png"><img src="kaggle_level_dec26/figures/n802.png" alt="Packing of 802 squares" width="120"></a>
 <a href="n464_n509_n817/figures/n817.png"><img src="n464_n509_n817/figures/n817.png" alt="Packing of 817 squares" width="120"></a>
 <a href="kaggle_level_dec17/n847/n847.png"><img src="kaggle_level_dec17/n847/n847.png" alt="Packing of 847 squares" width="120"></a>
 <a href="n861/n861.png"><img src="n861/n861.png" alt="Packing of 861 squares" width="120"></a>
