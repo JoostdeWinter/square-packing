@@ -121,6 +121,8 @@ The folder [n341](n341/) holds an exactly certified packing of 341 squares with 
 
 The folder [n704_n759_n966](n704_n759_n966/) holds exactly certified packings of 704, 759 and 966 squares, each below the Squares Project value and the best public coordinates of 25 December 2026. The Kaggle per-puzzle leaderboard lists a shorter side at all three counts. The packings start from public packings credited in the folder. The packing of 759 replaces the one in seventeen_packings_dec24. The search and the certificates were produced with Claude Opus 5.6 (Anthropic) under the direction of Joost de Winter.
 
+The folder [n378](n378/) holds an exactly certified packing of 378 squares with side 19.919205982213, below the Squares Project value and the best public coordinates of 26 December 2026. It is an exception to the usual rule for new packings here, because the Kaggle per-puzzle leaderboard lists a shorter side. Claude Opus 5.6 (Anthropic) found it with a new search for two mirrored bands of tilted squares, under the direction of Joost de Winter.
+
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
 The folder [method_n132_n157](method_n132_n157/) holds the code that produced the packings for n = 132 and 157: the growth step, the optimization model, the high-precision solutions and two further checks.
@@ -163,6 +165,7 @@ Above 324 squares:
 <a href="seventeen_packings_dec24/figures/n370.png"><img src="seventeen_packings_dec24/figures/n370.png" alt="Packing of 370 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n371.png"><img src="fourteen_packings_dec23/figures/n371.png" alt="Packing of 371 squares" width="120"></a>
 <a href="n373_dec16/n373.png"><img src="n373_dec16/n373.png" alt="Packing of 373 squares" width="120"></a>
+<a href="n378/n378.png"><img src="n378/n378.png" alt="Packing of 378 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n405.png"><img src="seventeen_packings_dec24/figures/n405.png" alt="Packing of 405 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n409.png"><img src="seventeen_packings_dec24/figures/n409.png" alt="Packing of 409 squares" width="120"></a>
 <a href="fourteen_packings_dec23/figures/n411.png"><img src="fourteen_packings_dec23/figures/n411.png" alt="Packing of 411 squares" width="120"></a>
