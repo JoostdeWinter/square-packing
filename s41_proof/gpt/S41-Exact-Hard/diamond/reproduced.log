@@ -1,0 +1,5 @@
+PASS case 1 lower bound in billionths 20131
+PASS case 3 lower bound in billionths 16152
+PASS case 5 lower bound in billionths 95595
+PASS case 6 lower bound in billionths 20250
+CPU seconds 2.301

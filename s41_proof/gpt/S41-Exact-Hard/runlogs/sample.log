@@ -1,0 +1,11 @@
+STATIC 148995 raw masks, 37526 reflection classes, 37489 ordinary and 37 complementary.
+STATIC 14975 complete prefixes, 566617 dots, 3185 skips excluding 12596 raw assignments.
+STATIC 14177 selected rows cover all ordinary classes, including 40010240 in row 216.
+Audit and setup CPU 4.036s
+Build CPU 13.432s
+Worker CPU 6.584s
+PASS 216 40010240 41 21 0 - 21
+PASS 2373 70440000 29 14 1 70400000 14
+GEOMETRY 2 new rows, 0 resumed rows. 5/37489 ordinary classes accounted for.
+Requested subset complete. Whole ordinary replay remains incomplete.
+CPU including children 24.071s

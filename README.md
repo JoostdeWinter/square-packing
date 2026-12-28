@@ -1,6 +1,6 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6, s(58) = 8, s(93) = 10, s(94) = 10 and s(217) = 15, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6, s(41) = 6.926693094468802…, s(58) = 8, s(93) = 10, s(94) = 10 and s(217) = 15, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 The searches, proofs and programs were produced with AI models, which Joost de Winter prompted and steered. The text below and the folders name the models. This also holds for earlier work that the files cite under his name, such as "de Winter's verifier" or "de Winter's method". Work of other people is credited in the folders.
 
@@ -11,6 +11,10 @@ The folder [s20_proof](s20_proof/) holds a candidate computer-assisted proof tha
 ## Candidate proof of s(30) = 6
 
 The folder [s30_proof](s30_proof/) holds a candidate computer-assisted proof that s(30) = 6: thirty unit squares do not fit in any square of side less than six. Start with the paper, [S30-Paper.pdf](s30_proof/S30-Paper.pdf). `README.md` in that folder explains how to replay the full computation (36 minutes with 16 workers). GPT-6.3 Astra (OpenAI) did the work. Claude Opus 5.6 (Anthropic) checked it and wrote the programs in [second_check](s30_proof/second_check/). Both worked under the direction of Joost de Winter.
+
+## Candidate proof of s(41) = 6.926693094468802…
+
+The folder [s41_proof](s41_proof/) holds a candidate computer-assisted proof that the best known packing of forty-one unit squares, with side 6.92669309446880223158…, cannot be improved. Thomas Schadt found this packing in 2025, and David Ellsworth optimized it. Its side is a root of a polynomial of degree 42. The approach with marks and excluded cases follows FFMeat's proofs for 29 and 40 squares. One command checks the whole proof, in 4 min 33 s on a laptop with 16 processes. Start with [README.md](s41_proof/README.md). GPT-6.3 Astra (OpenAI) completed the proof, building on earlier work by Claude Opus 5.6 (Anthropic) and Gemini Neon (Google). Claude Opus 5.6 also made the fast check of the ordinary cases. All worked under the direction of Joost de Winter.
 
 ## Candidate proof of s(94) = 10
 

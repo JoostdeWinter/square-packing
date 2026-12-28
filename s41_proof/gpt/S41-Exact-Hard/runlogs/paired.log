@@ -1,0 +1,34 @@
+PASS. Seven horizontal bands cover 0 <= t <= 1/32.
+width 1/32: 1 intervals
+width 1/64: 5 intervals
+width 1/128: 27 intervals
+width 1/256: 15 intervals
+width 1/512: 24 intervals
+width 1/1024: 44 intervals
+PASS. 116 angle intervals and 5143 strips cover 1/32 <= t <= 1/2.
+PASS. The exact covering radius is 0.4943. The centre (0,-2.5587) attains it.
+PASS. Rational interpolation and extrapolation bounds for 48 coarse intervals.
+Plan and certificate ledger checked.
+# pairs 100 roots 55 CPU 87.418
+# pairs 200 roots 55 CPU 102.260
+# pairs 300 roots 55 CPU 117.470
+# pairs 400 roots 55 CPU 131.424
+# pairs 500 roots 55 CPU 150.598
+# pairs 600 roots 55 CPU 163.704
+# pairs 700 roots 55 CPU 180.467
+# pairs 800 roots 55 CPU 191.982
+# pairs 900 roots 55 CPU 201.317
+# pairs 1000 roots 55 CPU 218.270
+# pairs 1100 roots 55 CPU 225.435
+# pairs 1200 roots 55 CPU 236.062
+# pairs 1268 roots 55 CPU 255.923
+1268 paired orbits. 84 give 335 polygon leaves before extensions.
+10 SQT1 and 4 rational extensions leave 321 unresolved leaves in 77 paired orbits.
+Groups without a surviving partner among these 28: 108021000, 402080400, a0a0000
+4401200_4000504000_1_10001 PASS 1 combinations, positive margin at least 1708812 billionths
+4009200_4000504000_1_00 PASS 1 combinations, positive margin at least 214786 billionths
+4009200_4000504000_1_01 PASS 1 combinations, positive margin at least 90492 billionths
+4009200_4000504000_1_1 PASS 28 combinations, positive margin at least 14209 billionths
+Four angle leaves excluded on their entire recorded rectangles.
+PASS. Replayed traces, tree verdicts and all 670 leaf files match byte for byte.
+Audit CPU 7.916 seconds.

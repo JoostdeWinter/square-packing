@@ -1,0 +1,130 @@
+PASS quarter turn and Taylor remainders
+STATIC 148995 raw masks, 37526 reflection classes, 37489 ordinary and 37 complementary.
+STATIC 14975 complete prefixes, 566617 dots, 3185 skips excluding 12596 raw assignments.
+STATIC 14177 selected rows cover all ordinary classes, including 40010240 in row 216.
+No geometric replay. CPU seconds 3.549
+PASS. Seven horizontal bands cover 0 <= t <= 1/32.
+width 1/32: 1 intervals
+width 1/64: 5 intervals
+width 1/128: 27 intervals
+width 1/256: 15 intervals
+width 1/512: 24 intervals
+width 1/1024: 44 intervals
+PASS. 116 angle intervals and 5143 strips cover 1/32 <= t <= 1/2.
+PASS. The exact covering radius is 0.4943. The centre (0,-2.5587) attains it.
+PASS. Rational interpolation and extrapolation bounds for 48 coarse intervals.
+1268 paired orbits. 84 give 335 polygon leaves before extensions.
+10 SQT1 and 4 rational extensions leave 321 unresolved leaves in 77 paired orbits.
+Groups without a surviving partner among these 28: 108021000, 402080400, a0a0000
+4401200_4000504000_1_10001 PASS 1 combinations, positive margin at least 1708812 billionths
+4009200_4000504000_1_00 PASS 1 combinations, positive margin at least 214786 billionths
+4009200_4000504000_1_01 PASS 1 combinations, positive margin at least 90492 billionths
+4009200_4000504000_1_1 PASS 28 combinations, positive margin at least 14209 billionths
+Four angle leaves excluded on their entire recorded rectangles.
+PASS. Record consistency and rational proofs. Use replay.sh for geometric and SQT1 replay.
+Audit CPU 7.690 seconds.
+Input 321 open leaves in 77 orbits.
+PASS 111 distinct open leaves are contained in the displayed UUU bounds.
+PASS geometric reduction.
+PASS interval 0 379 combinations, final margin at least 810436 billionths
+PASS interval 1 145 combinations, final margin at least 1003763 billionths
+PASS interval 2 253 combinations, final margin at least 1553630 billionths
+After excluding the 111 UUU leaves, 210 leaves remain in 70 orbits.
+PASS case 1 lower bound in billionths 20131
+PASS case 3 lower bound in billionths 16152
+PASS case 5 lower bound in billionths 95595
+PASS case 6 lower bound in billionths 20250
+CPU seconds 2.382
+207 remaining regions, 67 paired orbits, 21 original masks.
+No remaining partner in the 28 for 108021000 402080400 802080200 8160000 9120000 a0a0000 c060000
+PASS additional UUU region joint8005100_40020440_-1_01111011
+Root certified. Infinity norm < 1e-76. Centre displacement < 1e-95.
+L* below decimal and binary64 target. Binary64 clearance > 76432 times 10^-19
+H and both angles within 1e-14 of original binary64 ROOT.
+Enclosure for L* = 2H, endpoints divided by 10^80:
+692669309446880223158107891356020894868145789840647120442672707465963998285754626 692669309446880223158107891356020894868145789840647120442672707465963998285754631
+Uniqueness on the larger box certified. Infinity norm < 1e-5.
+Original pair (2,35) maximum separating gap between -1.514e-15 and -1.513e-15.
+Maximum coordinate change < 26446 times 10^-19
+wall 164 {'identity': 24, 'strict': 140}
+pair 820 {'identity': 81, 'strict': 736, 'E1': 1, 'E3': 1, 'E2': 1}
+PROVED s(41) <= L*. No global lower-bound conclusion.
+Root certified. Infinity norm < 1e-76. Centre displacement < 1e-95.
+PASS. The exact construction side has algebraic degree 42.
+PASS. For z = 7 - L*, the primitive polynomial is irreducible modulo 7.
+Its only zero in (0.073306, 0.073307) is z.
+PASS coefficients.txt, descending powers from 42 to 0.
+Initial enclosure E.remain at side 6.92669309446881
+38/24 A or B. Full chord margin 0.040576, vertex height excess 0.119403.
+30/22 A. Full chord margin 0.069064, vertex height excess -0.021291.
+26/14 A. Full chord margin 0.077860, face strip margin 0.075207.
+26/8 A. Full chord margin 0.207081, face strip margin 0.231760.
+36/25 A. Full chord margin 0.022420, face strip margin 0.230966.
+31/5 fixed bottom cap. Remaining rightward allowance 0.007234.
+27/18 fixed top cap. Full chord margin 0.065014.
+PASS 38 option B confined to bins [86, 87, 88, 89, 90, 91]
+PASS directed axes for 27 direction triples.
+PASS vertex 1 of 39 against upper face of 34 with transverse margins in millionths 209339 481577
+PASS vertex 1 of 40 against upper face of 35 with transverse margins in millionths 195909 476707
+PASS initial caps, axes and vertex conditions on both branches.
+PASS BA 37 weights, margin in billionths 108331
+PASS BB 34 weights, margin in billionths 24978
+PASS option B excluded. Remaining alternatives AA and AB.
+angular AA 1 bounds 30 tilted bins 385
+angular AA 2 bounds 30 tilted bins 335
+angular AA 3 bounds 30 tilted bins 304
+angular AB 1 bounds 30 tilted bins 395
+angular AB 2 bounds 30 tilted bins 348
+angular AB 3 bounds 30 tilted bins 324
+Root certified. Infinity norm < 1e-76. Centre displacement < 1e-95.
+AA round 1 maximum transverse displacement in millionths 198749
+AA round 2 maximum transverse displacement in millionths 176959
+AA round 3 maximum transverse displacement in millionths 162054
+AA round 4 maximum transverse displacement in millionths 147884
+AA round 5 maximum transverse displacement in millionths 132630
+AA round 6 maximum transverse displacement in millionths 117190
+AA round 7 maximum transverse displacement in millionths 102797
+AA round 8 maximum transverse displacement in millionths 90182
+AA round 9 maximum transverse displacement in millionths 82719
+AA round 10 maximum transverse displacement in millionths 76380
+AA round 11 maximum transverse displacement in millionths 69658
+AA round 12 maximum transverse displacement in millionths 62619
+AA round 13 maximum transverse displacement in millionths 55333
+AA round 14 maximum transverse displacement in millionths 47712
+AA round 15 maximum transverse displacement in millionths 39702
+AA round 16 maximum transverse displacement in millionths 31662
+AA round 17 maximum transverse displacement in millionths 24024
+AA round 18 maximum transverse displacement in millionths 17197
+AA round 19 maximum transverse displacement in millionths 11170
+AA round 20 maximum transverse displacement in millionths 6015
+AA round 21 maximum transverse displacement in millionths 1847
+Normalized direction 0 maximum millionths 139754
+Normalized direction 1 maximum millionths 568842
+PASS AA 1668 combinations
+AB round 1 maximum transverse displacement in millionths 204851
+AB round 2 maximum transverse displacement in millionths 195236
+AB round 3 maximum transverse displacement in millionths 182710
+AB round 4 maximum transverse displacement in millionths 169732
+AB round 5 maximum transverse displacement in millionths 155941
+AB round 6 maximum transverse displacement in millionths 141204
+AB round 7 maximum transverse displacement in millionths 126816
+AB round 8 maximum transverse displacement in millionths 113722
+AB round 9 maximum transverse displacement in millionths 102331
+AB round 10 maximum transverse displacement in millionths 92720
+AB round 11 maximum transverse displacement in millionths 84661
+AB round 12 maximum transverse displacement in millionths 77783
+AB round 13 maximum transverse displacement in millionths 70319
+AB round 14 maximum transverse displacement in millionths 62467
+AB round 15 maximum transverse displacement in millionths 54311
+AB round 16 maximum transverse displacement in millionths 45982
+AB round 17 maximum transverse displacement in millionths 40080
+AB round 18 maximum transverse displacement in millionths 33572
+AB round 19 maximum transverse displacement in millionths 24885
+AB contradiction in billionths 7547
+PASS AB 1369 combinations
+PASS exact construction and exclusions conditional on the common enclosure.
+PASS stored enclosure checks. Skipped geometry and nine complementary trees.
+
+real	2m19.894s
+user	1m0.526s
+sys	0m1.687s

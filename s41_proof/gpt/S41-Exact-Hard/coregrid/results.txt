@@ -1,0 +1,17 @@
+Initial enclosure E.remain at side 6.92669309446881
+38/24 A or B. Full chord margin 0.040576, vertex height excess 0.119403.
+30/22 A. Full chord margin 0.069064, vertex height excess -0.021291.
+26/14 A. Full chord margin 0.077860, face strip margin 0.075207.
+26/8 A. Full chord margin 0.207081, face strip margin 0.231760.
+36/25 A. Full chord margin 0.022420, face strip margin 0.230966.
+31/5 fixed bottom cap. Remaining rightward allowance 0.007234.
+27/18 fixed top cap. Full chord margin 0.065014.
+PASS 38 option B confined to bins [86, 87, 88, 89, 90, 91]
+PASS directed axes for 27 direction triples.
+PASS vertex 1 of 39 against upper face of 34 with transverse margins in millionths 209339 481577
+PASS vertex 1 of 40 against upper face of 35 with transverse margins in millionths 195909 476707
+PASS initial caps, axes and vertex conditions on both branches.
+PASS BA 37 weights, margin in billionths 108331
+PASS BB 34 weights, margin in billionths 24978
+PASS option B excluded. Remaining alternatives AA and AB.
+CPU seconds 3.329

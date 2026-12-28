@@ -1,0 +1,9 @@
+PASS. Seven horizontal bands cover 0 <= t <= 1/32.
+width 1/32: 1 intervals
+width 1/64: 5 intervals
+width 1/128: 27 intervals
+width 1/256: 15 intervals
+width 1/512: 24 intervals
+width 1/1024: 44 intervals
+PASS. 116 angle intervals and 5143 strips cover 1/32 <= t <= 1/2.
+PASS. The exact covering radius is 0.4943. The centre (0,-2.5587) attains it.

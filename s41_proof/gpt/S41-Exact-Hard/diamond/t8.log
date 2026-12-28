@@ -1,0 +1,13 @@
+sweep 0 8.810722 -> 8.743638 CPU 2.102
+sweep 1 8.743638 -> 8.738720 CPU 3.711
+leaf left1 0.10657
+../t6/left1 remains 3.712
+sweep 0 8.568989 -> 8.497444 CPU 4.934
+sweep 1 8.497444 -> 8.489989 CPU 7.157
+leaf left2 0.103536
+../t6/left2 remains 7.158
+sweep 0 9.213685 -> 9.150582 CPU 8.301
+sweep 1 9.150582 -> 9.130509 CPU 9.367
+sweep 2 9.130509 -> 9.116175 CPU 10.951
+leaf left3 0.111173
+../t6/left3 remains 10.952

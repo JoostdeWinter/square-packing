@@ -1,0 +1,3 @@
+PASS group=4005080 header=6.92669309446881 replay=6.9266930944688099 nodes=80 visits=83 laws=2457 envelope_laws=0 Q=0
+Checking extra child at node 187 side 0 mode X of 51 steps
+PASS group=40010440 header=6.92669309446881 replay=6.9266930944688099 nodes=318 visits=346 laws=9531 envelope_laws=0 Q=0
