@@ -30,7 +30,7 @@ g++ -O3 -march=native -std=c++17 verify.cpp -o verify -lpthread
 
 The last number is the number of threads. The last line is `PROVED: 58 unit squares do not fit in a square of side below 8`.
 
-[verify.cpp](verify.cpp) uses whole numbers only and is 360 lines long. It reads the table [data58.txt](data58.txt) (843 rows) and the list of boxes [tree58.bin](tree58.bin) (1 MB). PROOF.md says which lines of the program belong to which step.
+[verify.cpp](verify.cpp) is 360 lines long. All its bounds and comparisons use whole numbers. It reads the table [data58.txt](data58.txt) (843 rows) and the list of boxes [tree58.bin](tree58.bin) (1 MB). PROOF.md says which lines of the program belong to which step.
 
 ## Complete runs of 28 December 2026
 
@@ -65,6 +65,6 @@ These programs use separate code for what a square claims, straight from the def
 | [search](search/) | the programs that found the table and the boxes, not needed for the check |
 | [SHA256SUMS](SHA256SUMS) | checksums of all other files |
 
-**Not done.** The result has no Lean proof, and nobody else has reviewed it yet.
+**Review.** A second AI model repeated the check and reviewed the argument and the program. It found no error in the result. There is no Lean proof, and no person has reviewed it yet.
 
 **Credit.** Joost de Winter. Claude Opus 5.6 (Anthropic) did the work: the free selectors, the search, the check and the text. Directional selectors were used before in [lower_bounds_dec16](../lower_bounds_dec16/) ([issue 1290](https://github.com/jlevy/squares/issues/1290)) and [lower_bounds_dec18](../lower_bounds_dec18/). Hakan Karakuş put them on whole lines ([issue 1333](https://github.com/jlevy/squares/issues/1333)), and Poojan Vachharajani gave a line two forms and used them for 248 squares ([issue 1444](https://github.com/jlevy/squares/issues/1444)).

@@ -80,7 +80,7 @@ Let one of the images have the centre (X₀,Y₀). Put d = h − Y₀ and r = �
 
     |(X − X₀) a + d b + f| ≤ H     or     |−(X − X₀) a + d b + f| ≤ H.
 
-So the claimed numbers X form an interval [lo, hi]. Its right end hi is the smallest number in the middle column, and its left end lo is the largest number in the last column.
+So the claimed numbers X form an interval [lo, hi]. The table gives one bound for each direction. An image has only two side normals: (1,t) and (−t,1) after an even number of mirrors, (−1,t) and (t,1) after an odd number. The other two of these four rows do not count for it. The right end hi is the smallest of the remaining numbers in the middle column, and the left end lo is the largest in the last column.
 
 | Direction | Right end minus X₀ | Left end minus X₀ |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ So the claimed numbers X form an interval [lo, hi]. Its right end hi is the smal
 | (a,b) of the 14 vectors | (H − d b − f)/a | (−H − d b − f)/a |
 | (−a,b) of the 14 vectors | (H + d b + f)/a | (−H + d b + f)/a |
 
-Here R = (1+t)/(2r) is half the width of the tile. An even number of mirrors gives an image with the side normals (1,t) and (−t,1). An odd number gives (−1,t) and (t,1). In the first case H = (|a+bt| + |b−at|)/(2r) for (a,b) and H = (|b+at| + |a−bt|)/(2r) for (−a,b). In the second case the two are exchanged. The direction (0,1) gives one more condition, |d| ≤ R. It says that the line meets the tile. Without it nothing is claimed.
+Here R = (1+t)/(2r) is half the width of the tile. After an even number of mirrors H = (|a+bt| + |b−at|)/(2r) for (a,b) and H = (|b+at| + |a−bt|)/(2r) for (−a,b). After an odd number the two are exchanged. The direction (0,1) gives one more condition, |d| ≤ R. It says that the line meets the tile. Without it nothing is claimed.
 
 The tile claims the length max(0, ℓ) of the piece [a,b], with ℓ = min(hi, b) − max(lo, a).
 
@@ -114,7 +114,7 @@ For every piece and every image the program uses either ℓ or 0, the same choic
 
 **The condition |d| ≤ R.** For f = 0 a line that misses the tile gives ℓ < 0, so nothing has to be done. Let f ≠ 0. The function R − |d| is concave in each variable. If it is at least 0 at the 8 corners, it is so in the whole box. Otherwise ℓ is replaced by min(ℓ, C(R − |d|)) with a large constant C. This function is concave too. It is at most ℓ, and it is negative where |d| > R.
 
-**Corrections.** Let δ be the length of the range of t. Everything is linear in λ and μ. In t some functions bend slightly in the wrong direction. If the second derivative in the wrong direction is at most c, then the function minus cδ²/8 lies below the chord between its end values, and this is all that Lemma 3 needs. So cδ²/8 is taken off the right ends and added to the left ends.
+**Corrections.** Let δ be the length of the range of t, and m its middle. Everything is linear in λ and μ. In t some right ends g bend slightly the wrong way. Let c ≥ 0 be an upper bound for the second derivative of g on the range. Replace g(t) by g(t) − c(t−m)²/2. This function is concave, and it is at most g. At the two ends of the range it equals g − cδ²/8. So the program takes cδ²/8 off the right ends at the corners. In the same way it adds cδ²/8 to the left ends, which must be convex. With these replacements ℓ is concave in each variable, and it is at most the true ℓ. The numbers c are:
 
 * Directions (±1,t): the second derivative of r/2 is at most 1/2. The product d t adds at most 2|β|, where β is the slope of the line that Y₀ follows.
 * The 14 vectors: H/a has a second derivative of at most √((a²+b²)/2)/a · 2t/(1+t²)², and 2t/(1+t²)² ≤ min(2t₁, 0.65) on a range that ends at t₁. The ranges are cut at t = 1/8, 1/4, 1/2 and 1, so that a+bt, b−at, b+at and a−bt keep their signs.
@@ -128,7 +128,7 @@ For t ≤ 1/128 the ends in the directions (±t,1) change quickly, because of th
 On a range (0,t₁] of slopes there are three kinds of lines.
 
 * **The line has distance exactly 1/2 from a, and the coordinate is near a.** Write Y₀ = a + ηt. Then one end becomes ±η ∓ f(±t,1)/t + (r−1)/(2t) if it is a right end, and the same with −(r−1)/(2t) if it is a left end. Here f(±t,1)/t is constant, and (r−1)/(2t) ≥ (1−2⁻¹⁶)t/4. The end on the other side is larger than 100 in absolute value and plays no role. The condition |d| ≤ R is divided by t, and (R−1/2)/t ≥ 1/2 − 65t/256 is used.
-* **The line has a distance of at most 1/2 from all Y₀ at t = 0.** In the term (1/2 ∓ d₀)/t, with d₀ the value of d at t = 0, the slope t is replaced by t₁. This makes the claimed interval smaller.
+* **The line has a distance of at most 1/2 from all Y₀ at t = 0.** In the term (1/2 ∓ d₀)/t, with d₀ the value of d at t = 0, the slope t is replaced by t₁. This makes the claimed interval smaller. The line meets the tile for every t in the range, so |d| ≤ R holds. There are two cases. Near a critical number a, the distance between the line and a is at most 9/20, because all positions are multiples of 1/20, and Y₀ differs from a by at most 2/128. Between two neighbours a and a′ there is no other critical number, so a and a′ both have a distance of at most 1/2 from the line, and Y₀ lies between them. In both cases |d| ≤ 1/2 ≤ R.
 * **All other lines** are left out. This makes the sum smaller.
 
 All these bounds are linear in t, λ and μ, so Lemma 3 applies.
@@ -139,7 +139,7 @@ The program [verify.cpp](verify.cpp) makes 8,453 starting boxes that cover all p
 
 Rows with the same height and the same shift are combined first. Their weights are written as a sum of constant weights on longer intervals. This does not change what a tile claims, and it makes the bound better.
 
-The program uses whole numbers only.
+All bounds and all comparisons use whole numbers. Floating-point numbers appear in three places only: the first guess of a square root, which is then corrected with whole numbers, the choice of the slopes where the ranges are cut, which are stored as whole numbers and checked to increase, and the printed values.
 
 * **Rounding.** Lengths are multiples of 2⁻⁴⁰. Square roots and quotients are rounded in the safe direction. The coordinates of the corners have an error below 4 units. An allowance of at least 8 units is taken off every right end and added to every left end. It is 16/t + 64 units in the directions (±t,1). The weights are multiples of 2⁻²⁶, and a claimed length is rounded down to such a multiple. M is computed exactly from the table. No side of a box is shorter than 2⁻²⁸, so rounding cannot put a line on the wrong side of an edge in Step 6.
 * **No overflow.** The sums are 64-bit integers in units of 2⁻⁵². The table weighs less than 256, so no sum exceeds 2⁶⁰. A piece counts in a box only if its values at the 8 corners add up to more than 0. So the 8 sums together are not below 0, up to rounding, and a single one is not below −7·2⁶⁰. This is above −2⁶³. Larger products are computed with 128 bits.

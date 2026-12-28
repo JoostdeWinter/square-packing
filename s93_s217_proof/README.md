@@ -37,6 +37,6 @@ An earlier version of the program, which used 128-bit numbers everywhere, gave t
 
 **Other tests.** [packings.py](../s58_proof/tests/packings.py) puts the best known packings of slightly fewer squares on the board and computes the claims with separate code. For 93 these are the packings of 84 to 90 squares, and for 217 those of 205, 210 and 211 squares. Every square claims more than the threshold, no two claims overlap, and the sums stay below the total weight.
 
-**Not done.** The results have no Lean proof, and nobody else has reviewed them yet.
+**Review.** A second AI model repeated both checks and found no error in the results. There is no Lean proof, and no person has reviewed them yet.
 
 **Credit.** Joost de Winter. Claude Opus 5.6 (Anthropic) did the work. The sources of the ideas are listed at the end of [PROOF.md](../s58_proof/PROOF.md).
