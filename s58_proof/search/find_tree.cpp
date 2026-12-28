@@ -7,7 +7,7 @@
 // Lower bound for the weight claimed by every tilted unit square inside the open square (0,k)^2, weights on directional selectors.
 // Usage: cover data.txt threads [threshold]      data: see conv.py
 // Method: boxes in (lx,ly,t), t = tan(angle) in (0,1]; the ends of every claimed interval are, up to a stated correction, concave (right end) and convex (left end)
-// in each of the three variables separately, so the least value over a box is taken at one of its 8 corners.
+// in each of the three variables separately, so the lower bound built from them is smallest at one of the 8 corners of a box.
 #include <cstdio>
 #include <cstdlib>
 #include <cmath>

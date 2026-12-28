@@ -17,7 +17,7 @@ The earlier lower bounds for 58 were 7.98035 ([issue 1330](https://github.com/jl
 
 **Idea.** The table puts weight on *directional selectors*. A selector is a rule that names one number for every direction. A unit square claims it if, in every direction, this number lies in the shadow of the square. Two squares that do not touch can never claim the same selector, because some line separates them. The whole table weighs 57.876430. Every tilted unit square inside the 8 × 8 board claims at least 0.998015. So 58 squares would claim at least 57.884870, which is more than there is. [PROOF.md](PROOF.md) gives the full argument in seven steps, with two pictures. The first three steps contain the whole idea.
 
-**What is new.** Earlier tables used one or two forms of selectors for a whole line. Here every piece of every line has its own form, given by 14 numbers. A linear program chooses the forms and the weights together. The second new part is the check. On a box of positions and angles the claimed weight is bounded by its values at the 8 corners, which makes the check short.
+**What is new.** Earlier tables used one or two forms of selectors for a whole line. Here every piece of every line has its own form, given by 14 numbers. A linear program chooses the forms and the weights together. The second new part is the check. For a box of positions and angles, the program builds a lower bound for the claimed weight. This bound is smallest at one of the 8 corners, which makes the check short.
 
 ## Check it
 
