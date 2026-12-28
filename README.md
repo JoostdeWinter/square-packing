@@ -1,6 +1,6 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6 and s(94) = 10, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6, s(58) = 8, s(93) = 10, s(94) = 10 and s(217) = 15, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 The searches, proofs and programs were produced with AI models, which Joost de Winter prompted and steered. The text below and the folders name the models. This also holds for earlier work that the files cite under his name, such as "de Winter's verifier" or "de Winter's method". Work of other people is credited in the folders.
 
@@ -15,6 +15,14 @@ The folder [s30_proof](s30_proof/) holds a candidate computer-assisted proof tha
 ## Candidate proof of s(94) = 10
 
 The folder [s94_proof](s94_proof/) holds a candidate computer-assisted proof that s(94) = 10: ninety-four unit squares do not fit in any square of side less than ten. Removing six tiles from the 10 × 10 grid gives the matching packing. Start with the five-page note, [NOTE.pdf](s94_proof/NOTE.pdf). The checker `check.py` is plain Python with no other packages and takes about two minutes. `tests/run_tests.py` confirms that twelve weakened or damaged certificates are rejected. The line weights started from the side-14 data in Poojan Vachharajani's [square-packing-proofs](https://doi.org/10.5281/zenodo.25241146) and were reoptimized for n = 94. The proof and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
+## Candidate proof of s(58) = 8
+
+The folder [s58_proof](s58_proof/) holds a candidate computer-assisted proof that s(58) = 8: fifty-eight unit squares do not fit in any square of side less than eight. Removing six tiles from the 8 × 8 grid gives the matching packing. It was the last open case of s(k² − 6) = k, so this equality now holds for every k ≥ 6. Start with [PROOF.md](s58_proof/PROOF.md), which gives the argument in seven steps with two pictures. The exact check is one program of 360 lines and takes 18 seconds on one processor core. Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
+
+## Candidate proofs of s(93) = 10 and s(217) = 15
+
+The folder [s93_s217_proof](s93_s217_proof/) holds the tables for two more exact values. The argument and the program are those of s(58) = 8. With 93, the equality s(k² − 7) = k holds for every k ≥ 10. With 217, the equality s(k² − 8) = k holds for every k ≥ 15. Each check takes 3 to 5 minutes on one processor core. Start with [README.md](s93_s217_proof/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 
 ## A short check of s(31) = 6
 
