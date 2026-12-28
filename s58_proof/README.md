@@ -65,6 +65,6 @@ These programs use separate code for what a square claims, straight from the def
 | [search](search/) | the programs that found the table and the boxes, not needed for the check |
 | [SHA256SUMS](SHA256SUMS) | checksums of all other files |
 
-**Review.** A second AI model repeated the check and reviewed the argument and the program. It found no error in the result. There is no Lean proof, and no person has reviewed it yet.
+**Not done.** There is no Lean proof, and no person has reviewed the argument yet.
 
 **Credit.** Joost de Winter. Claude Opus 5.6 (Anthropic) did the work: the free selectors, the search, the check and the text. Directional selectors were used before in [lower_bounds_dec16](../lower_bounds_dec16/) ([issue 1290](https://github.com/jlevy/squares/issues/1290)) and [lower_bounds_dec18](../lower_bounds_dec18/). Hakan Karakuş put them on whole lines ([issue 1333](https://github.com/jlevy/squares/issues/1333)), and Poojan Vachharajani gave a line two forms and used them for 248 squares ([issue 1444](https://github.com/jlevy/squares/issues/1444)).
