@@ -51,7 +51,7 @@ CPU seconds are the sum of user and system time for the checker, excluding compi
 
 The proof uses the following documents together.
 
-- [Proof.pdf](Proof.pdf) gives the packing argument, the measure, the continuous search domain, the verification strategy and the results.
+- [Proof.pdf](Proof.pdf) gives the packing argument, the measure, the continuous search domain, the verification strategy and the results. Its source is in [pdf_sources](../pdf_sources).
 - Sections 2 and 5 of [asa.jp's proof](rigorous/CORE-PROOF.md) give the original covering argument and local inequalities. Its historical statements and formal verification apply to the upstream result.
 - [CHECK24.md](extend/CHECK24.md) explains the scaling, the small-angle switch, the final angle interval and the rounding allowances.
 - [SmallTilt.md](extend/SmallTilt.md) and [AllTilts.md](extend/AllTilts.md) prove the estimates for changes along moving edges and line segments. [Arithmetic.md](extend/Arithmetic.md) gives the implementation bounds.

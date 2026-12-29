@@ -2,7 +2,7 @@
 
 **s(775) = 28 and s(832) = 29.** In both cases each unit square may rotate freely and tiles may touch. The computer-assisted lower bounds and the ordinary unit grids imply s(n) = 28 for 775 ≤ n ≤ 784 and s(n) = 29 for 832 ≤ n ≤ 841.
 
-Start with [the five-page proof](SquareMath-775-832.pdf). The two proofs are independent of any previous packing result. All data needed for the checks are included in this folder. Neither case has been formalized in Lean. Independent review is welcome.
+Start with [the five-page proof](SquareMath-775-832.pdf). Its source is in [pdf_sources](../pdf_sources). The two proofs are independent of any previous packing result. All data needed for the checks are included in this folder. Neither case has been formalized in Lean. Independent review is welcome.
 
 | Side | Tiles | Exact total mass | Deficit, rounded down | Initial boxes | Open |
 |---:|---:|---:|---:|---:|---:|
