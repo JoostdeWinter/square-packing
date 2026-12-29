@@ -89,4 +89,4 @@ The output is the same with g++ and clang++, and with AVX-512, AVX2 and plain C+
 
 ## 8. What this does not cover
 
-The 37 exceptional cases and the exact value of the side are checked by the programs in `gpt/`. They have no second, separately written check. `packing.py` confirms the packing itself with 80 decimals. The checker has been tested, and the argument above has been worked out by hand. A verification in a proof assistant does not exist.
+The 37 exceptional cases and the exact value of the side are checked by the programs in `gpt/`. The folder `second_check/` checks 21 of these cases again with the checker described here, on a board of side 6.9266931. The other 16 cases and the exact side have no second, separately written check. `packing.py` confirms the packing itself with 80 decimals. The checker has been tested, and the argument above has been worked out by hand. A verification in a proof assistant does not exist.

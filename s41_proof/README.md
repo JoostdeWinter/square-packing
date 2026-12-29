@@ -48,9 +48,10 @@ Every unit square on the board contains at least one of 45 fixed marks. So 41 sq
 | the packing | two programs: exact (GPT) and with 80 decimals (Claude) |
 | marks and list of cases | separate programs by GPT and Claude |
 | 37,489 ordinary cases | separate programs by GPT and Claude. This package contains Claude's |
-| 37 exceptional cases and the exact side | the programs in GPT's archive only |
+| 21 of the 37 exceptional cases | separate programs by GPT and Claude (`second_check/`) |
+| the other 16 exceptional cases and the exact side | the programs in GPT's archive only |
 
-The exceptional part has no second, separately written program yet. There is no Lean proof, and no person has reviewed the argument yet.
+For 16 exceptional cases and the exact side there is no second, separately written program yet. There is no Lean proof, and no person has reviewed the argument yet.
 
 The text in `gpt/S41-Exact-Hard/README.md` is of 27 December 2026 and calls the ordinary cases still open. They have been checked since then.
 
@@ -71,6 +72,7 @@ We also damaged files on purpose. A missing tree, a missing case, a missing pair
 - `packing.py`, `cover.py`, `cases.py`, `checker/`, `trees.txt`: the packing, the marks and the ordinary cases
 - `exceptional.py`: starts the programs in `gpt/` in parallel. It compares what they write for the pairs and the further cuts with the stored files, byte for byte, and checks that all nine single cases pass
 - `exceptional.txt`: the 37 exceptional cases (one set of empty marks per case, hexadecimal)
+- `second_check/`: a second check of 21 of the 37 exceptional cases, added on 29 December 2026. `run.py` does not use it
 - `gpt/`: the exceptional part of the archive `S41-Replay-Optimized`, unchanged. Its folder `ordinary/` is left out, because the ordinary cases are checked here with other programs
 - `windows/`: the same programs, compiled for Windows. `build.sh` shows how the programs of the exceptional part were made
 - `SHA256SUMS`: checksums of all other files
