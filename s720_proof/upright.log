@@ -1,0 +1,4 @@
+Total mass 445301986169899/618475290624
+Minimum limiting weight 2473903027447/2473901162496 at mesh indices 144 144
+Excess numerator 1864951 over 2473901162496 after checking 390625 pairs
+PASS for the upright limit only.

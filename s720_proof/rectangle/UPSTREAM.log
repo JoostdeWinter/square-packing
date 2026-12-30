@@ -1,0 +1,23 @@
+K^2 - total mass = 5568134774784 / 618475290624 = 9.003002802530924..., so c = 9
+strip rows exact, (C1)-(C4) hold in every row; edge lemma used for tilt and offset up to 2^-15 ... 2^-14, depending on the row
+start column  0 done: bounds 109871809, accepted boxes 42871325, special 1193, open 0, 65 s
+start column  1 done: bounds 263624038, accepted boxes 102503537, special 2604, open 0, 162 s
+start column  2 done: bounds 446505557, accepted boxes 170458710, special 4417, open 0, 281 s
+start column  3 done: bounds 644819702, accepted boxes 245153206, special 6316, open 0, 408 s
+start column  4 done: bounds 849789711, accepted boxes 321424304, special 8365, open 0, 542 s
+start column  5 done: bounds 1050052157, accepted boxes 396743555, special 10407, open 0, 679 s
+start column  6 done: bounds 1246046428, accepted boxes 472747645, special 45268, open 0, 806 s
+start column  7 done: bounds 1428436163, accepted boxes 546969968, special 80407, open 0, 926 s
+start column  8 done: bounds 1609822564, accepted boxes 622576139, special 107340, open 0, 1051 s
+start column  9 done: bounds 1792229706, accepted boxes 699943637, special 134218, open 0, 1168 s
+start column 10 done: bounds 1980127960, accepted boxes 780726127, special 148774, open 0, 1291 s
+start column 11 done: bounds 2174807301, accepted boxes 865121998, special 167663, open 0, 1415 s
+start column 12 done: bounds 2372687759, accepted boxes 951917773, special 182225, open 0, 1546 s
+start column 13 done: bounds 2572902529, accepted boxes 1040584876, special 207005, open 0, 1673 s
+start column 14 done: bounds 2774342086, accepted boxes 1130785114, special 229474, open 0, 1803 s
+start column 15 done: bounds 2967539883, accepted boxes 1217698920, special 239907, open 0, 1927 s
+start column 16 done: bounds 3156731520, accepted boxes 1303653697, special 242934, open 0, 2050 s
+start column 17 done: bounds 3324487788, accepted boxes 1376514915, special 245126, open 0, 2157 s
+start column 18 done: bounds 4025227896, accepted boxes 1565014315, special 294790, open 0, 2591 s
+smallest accepted bound: 11 ticks of 1/(144*2^44)
+PROVED: s(K^2-9) = K for every integer K >= 38

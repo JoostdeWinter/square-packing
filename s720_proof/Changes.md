@@ -1,0 +1,11 @@
+# Provenance and review
+
+The geometric core is byte-identical between `#include <stdint.h>` and `#ifndef NO_MAIN` to the [checker for 891 and 1671](https://github.com/JoostdeWinter/square-packing/blob/1dd41886ad8a6249396958e79bc7ecb7f724f611/s891_s1671_proof/verify.c). Its full upstream file SHA-256 is `d14e0de214b4c6f019802d814ed7ea4fb773ae60a4fb65d913737a7e98f62e3a`. The core SHA-256 is `11edeab82e1b99324e50137580a4233ed5b22c1d6951194e9c3e9aa15a66283b`. The two guards in `main` require side 27 and check that the greatest integer strictly below $729-M$ is 9. The introductory shell example now uses this table. The original MIT notice and [license](LICENSE-asa.txt) are included. The proof uses the finite case of asa.jp's method.
+
+## Finding a table
+
+The search explored reflected crops of the side-30 and side-28 data. Their SHA-256 digests are `daf9525fe49d2809ddbfb90949bae74d5a5afcf13b7e671c3664e91f00a59936` and `e75bb066eeea3dc27119079b2a1f11595f9a8d3015998d59895d58fc1ad287b2`. These search inputs are unnecessary for replay. Close to the midlines a simple reflected crop can underweight a square. We varied the 56,862 independent densities, alternating searches for low-weight poses and projections onto linear constraints. Numerical minimization and failed interval checks supplied additional poses.
+
+A difficulty arose with tilts close to zero. Two poses can be almost identical while their opposite edges collect different parts of adjacent line measures. The search kept those split locations distinct and added constraints for the lowest limiting weights. The file [Upright.md](Upright.md) explains the independent integer check of this effect. A final step added nonnegative density to repair remaining underweight poses and rounded upwards. None of these search estimates is used in the proof. [replay.py](replay.py) checks the released table from scratch, enables integer traps, requires a complete transcript and checks the exact conclusion.
+
+The work builds on the original method and checker of asa.jp and the 1/24 adaptation in [#1496](https://github.com/jlevy/squares/issues/1496) and [#1498](https://github.com/jlevy/squares/issues/1498). GPT-6.3 Astra (OpenAI) carried out the search, checks and draft under Joost de Winter's direction.

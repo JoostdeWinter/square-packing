@@ -1,0 +1,16 @@
+Rejected wrong side - Expected side 27 on the 1/24 mesh
+Rejected wrong mesh - Expected side 27 on the 1/24 mesh
+Rejected wrong density scale - Expected side 27 on the 1/24 mesh
+Rejected negative entry - Density outside the allowed range
+Rejected large entry - Density outside the allowed range
+Rejected missing entry - Entry count
+Rejected broken symmetry - Symmetry
+Rejected changed but symmetric table - Unexpected total mass
+Rejected all densities zero - Unexpected total mass
+Rejected wrong digest - Changed file side27.txt
+Rejected incomplete coverage - Incomplete or unexpected output
+Rejected repeated column - Unproved column
+Rejected unresolved region - Unproved column
+Rejected inadequate minimum - Missing positive bound
+Rejected changed conclusion - Missing full conclusion
+PASS 15 rejection tests. These exercises do not run the geometry.

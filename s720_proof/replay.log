@@ -1,0 +1,19 @@
+M = 445301986169899/618475290624   720 - M = 223079381/618475290624
+K^2 - total mass = 22266002779988 / 2473901162496 = 9.000360692471278..., so c = 9
+start column  0 done: bounds 24655417, accepted boxes 12427566, special 18013, open 0, 72 s
+start column  1 done: bounds 53502075, accepted boxes 26950404, special 36723, open 0, 195 s
+start column  2 done: bounds 71124501, accepted boxes 35861124, special 55437, open 0, 271 s
+start column  3 done: bounds 92491634, accepted boxes 46643769, special 75008, open 0, 369 s
+start column  4 done: bounds 113032911, accepted boxes 57013067, special 95417, open 0, 459 s
+start column  5 done: bounds 134613745, accepted boxes 67902321, special 115471, open 0, 541 s
+start column  6 done: bounds 155061136, accepted boxes 78224536, special 136160, open 0, 632 s
+start column  7 done: bounds 175736782, accepted boxes 88660717, special 157172, open 0, 725 s
+start column  8 done: bounds 197709352, accepted boxes 99745116, special 178672, open 0, 821 s
+start column  9 done: bounds 216898714, accepted boxes 109437744, special 200506, open 0, 915 s
+start column 10 done: bounds 236827815, accepted boxes 119500236, special 222351, open 0, 1005 s
+start column 11 done: bounds 258239369, accepted boxes 130304098, special 243909, open 0, 1111 s
+start column 12 done: bounds 274899175, accepted boxes 138703317, special 323005, open 0, 1202 s
+start column 13 done: bounds 274908440, accepted boxes 138705365, special 545902, open 0, 1202 s
+smallest accepted bound: 4332 ticks of 1/(576*2^44)
+PROVED: s(27^2-9) = s(720) = 27
+PASS. All 14 columns, 3,048,192 starting boxes, no unresolved boxes.

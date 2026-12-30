@@ -29,7 +29,11 @@ The historical route uses de Winter's #1461. For a fresh check of the 61 histori
 
 ## Checks by a second AI model
 
-Claude Opus 5.6 (Anthropic) repeated the geometry of all 19 new tables on 29 December 2026 on one core with the integer traps. All 19 passed, and no table took more than 158 seconds (24 minutes in total). The number of positions checked per table is the same as in [logs](logs). Claude also rebuilt the list of 19 missing counts and the comparison with the 457 counts of #1434 with separate code. A separately written program, which clips a square to every cell, searched each table for unit squares with mass below 1. It tested about 100 million squares in total and found none. The lowest mass was 1 + 5.4 · 10⁻⁵, at 964. This search uses ordinary floating-point numbers. It supports the program and is not part of the proof. The historical tables and the cited theorems were not repeated.
+Claude Opus 5.6 (Anthropic) repeated the geometry of all 19 new tables on 29 December 2026 on one core with the integer traps. All 19 passed, and no table took more than 158 seconds (24 minutes in total). The number of positions checked per table is the same as in [logs](logs). The output of this run is in [repeat-one-core.log](logs/repeat-one-core.log). Claude also rebuilt the list of 19 missing counts and the comparison with the 457 counts of #1434 with separate code. A separately written program, which clips a square to every cell, searched each table for unit squares with mass below 1. It tested about 100 million squares in total and found none. The lowest mass was 1 + 5.4 · 10⁻⁵, at 964. This search uses ordinary floating-point numbers. It supports the program and is not part of the proof. The historical tables and the cited theorems were not repeated.
+
+## The counts from 1,001 to 1,015
+
+The folder [above1000](above1000/) gives the exact totals for these 15 counts and a short program that recalculates them. It was added on 30 December 2026.
 
 ## Data
 

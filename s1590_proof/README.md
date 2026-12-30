@@ -36,7 +36,7 @@ Wait for the final PASS line. The first run checked 476,948,018 boxes, accepted 
 
 ## Checks by a second AI model
 
-Claude Opus 5.6 (Anthropic) repeated the full calculation on 29 December 2026 on one core with GCC 13.3.0 and the overflow and shift traps. It took 21 minutes. Every row gave the same counts as in [search-replay.log](search-replay.log), with zero open boxes. A separately written program, which clips a square to every cell, also searched for unit squares with mass below 1. In 18,092 searches with 5.2 million positions the lowest mass was 1 + 2.00 · 10⁻⁵. This search uses ordinary floating-point numbers. It supports the program and is not part of the proof.
+Claude Opus 5.6 (Anthropic) repeated the full calculation on 29 December 2026 on one core with GCC 13.3.0 and the overflow and shift traps. It took 21 minutes. Every row gave the same counts as in [search-replay.log](search-replay.log), with zero open boxes. The output of this run is in [repeat-one-core.log](repeat-one-core.log). A separately written program, which clips a square to every cell, also searched for unit squares with mass below 1. In 18,092 searches with 5.2 million positions the lowest mass was 1 + 2.00 · 10⁻⁵. This search uses ordinary floating-point numbers. It supports the program and is not part of the proof.
 
 ## Credit and scope
 

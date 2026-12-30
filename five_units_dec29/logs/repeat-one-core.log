@@ -1,0 +1,169 @@
+Checked hashes of 152 files.
+FAMILY 962 nonsquares including 939 at n <= 1000. All rows covered.
+Inputs {'prior result': 478, 'new certificate': 19, 'old periodic': 453, 'other prior': 12} new files for family 17 historical files used 61
+Other prior results {'#1494': 7, '#1290': 2, '#1344': 3}
+Earlier shortfalls at k=21..31 through d>=9 [('5', 19), ('5.25', 23), ('5.5', 34), ('6', 70)]
+INDIVIDUAL 22 higher than prior, 22 also beat earlier draft, 5 overlap, 271 in union
+New wins by certificate {'area': 22}
+Gains by size [('0.01', 16), ('0.005', 19), ('0.001', 22)]
+PENDING 457 old survivors 17, now left []
+PASS arithmetic and stated premises. The geometry is a separate step.
+Geometric replay family 17 certificates, 1 threads
+Table 1 of 17 area/A-442-21.149.txt
+AREA A-442-21.149 bf3bce4e4d4e4aaf7b1146a6aa7fbb732720d82c93b21affc65b06a6143b50bb n 442 L 21149/1000 M 3453124992020538213800363/7812500000000000000000 n-M 7979461786199637/7812500000000000000000
+  checked 84 of 84
+PASS AREA A-442-21.149 roots 84 nodes 4514999 leaves 2341071 minimum 281474976712302 seconds 18.77
+Table 2 of 17 area/A-485-22.1474.txt
+AREA A-485-22.1474 76d7b2256ad507b7155211e7493b3509f4c35d549bf4f178155204009be632fb n 485 L 110737/5000 M 3031249993600549042483560527/6250000000000000000000000 n-M 6399450957516439473/6250000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-485-22.1474 roots 336 nodes 11413017 leaves 5899150 minimum 281474976714042 seconds 43.41
+Table 3 of 17 area/A-530-23.141.txt
+AREA A-530-23.141 fb3f4b4618a5206ede70798970a80af62d071b53a2138c55df49032dfeda93d8 n 530 L 23141/1000 M 132499999743957876892978617/250000000000000000000000 n-M 256042123107021383/250000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-530-23.141 roots 336 nodes 7952032 leaves 4110553 minimum 281474976711884 seconds 33.44
+Table 4 of 17 area/A-577-24.1352.txt
+AREA A-577-24.1352 50b6e524982e2a46f18a3462bab6516fa027752401ebcf068f4f877a1882327a n 577 L 30169/1250 M 225390624599759872354437591/390625000000000000000000 n-M 400240127645562409/390625000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-577-24.1352 roots 336 nodes 11672297 leaves 5994252 minimum 281474976712887 seconds 55.08
+Table 5 of 17 area/A-626-25.1298.txt
+AREA A-626-25.1298 31758be4b9ec8d0a37fe4027fe345071afa59f60cb5324d867bd3c54dfc8a868 n 626 L 125649/5000 M 782499998714212144642240183/1250000000000000000000000 n-M 1285787855357759817/1250000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-626-25.1298 roots 336 nodes 15537660 leaves 8074349 minimum 281474976712443 seconds 69.78
+Table 6 of 17 area/A-730-27.1202.txt
+AREA A-730-27.1202 f68a47cf98a55024251664ea152715e71d3a3b5b918a761b039150e859939dd2 n 730 L 135601/5000 M 2281249996768971042347061187/3125000000000000000000000 n-M 3231028957652938813/3125000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-730-27.1202 roots 336 nodes 11651671 leaves 6046383 minimum 281474976711109 seconds 52.94
+Table 7 of 17 area/A-785-28.116.txt
+AREA A-785-28.116 6fbf7192607f051fcd53af74c1dd3ef5af8cf79db24d9f21f95ed6a19ba0bcb1 n 785 L 7029/250 M 24531249967594146085436421/31250000000000000000000 n-M 32405853914563579/31250000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-785-28.116 roots 336 nodes 11542487 leaves 6023148 minimum 281474976713717 seconds 59.42
+Table 8 of 17 area/A-786-28.1337.txt
+AREA A-786-28.1337 27994e874fe373ce636520450f2b0b5d8f8a9a9c95f035efddbe02665a68ab4b n 786 L 281337/10000 M 19649999973941974002452301817/25000000000000000000000000 n-M 26058025997547698183/25000000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-786-28.1337 roots 336 nodes 13594302 leaves 7160033 minimum 281474976714566 seconds 59.95
+Table 9 of 17 area/A-787-28.1473.txt
+AREA A-787-28.1473 4e005c1d8f32a0a558f1b1185bdf987e0e5edee571e4d2dee1648a3a4255d32d n 787 L 281473/10000 M 9837499987040691476351791103/12500000000000000000000000 n-M 12959308523648208897/12500000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-787-28.1473 roots 336 nodes 24317908 leaves 12830195 minimum 281474976711063 seconds 103.26
+Table 10 of 17 area/A-842-29.112.txt
+AREA A-842-29.112 881c2c66c81c2c2473a693db21409a87415d0da0bc4255d86df6be86f539ce3b n 842 L 3639/125 M 52624999934931809134477151/62500000000000000000000 n-M 65068190865522849/62500000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-842-29.112 roots 336 nodes 14048209 leaves 7284545 minimum 281474976713067 seconds 64.63
+Table 11 of 17 area/A-844-29.1424.txt
+AREA A-844-29.1424 a1028ad4d023c3a1e81cb9c013f9b8f3ec15808dfa10cc791d0901009b347c0b n 844 L 18214/625 M 659374999197280924137250387/781250000000000000000000 n-M 802719075862749613/781250000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-844-29.1424 roots 336 nodes 28373092 leaves 15086695 minimum 281474976711184 seconds 130.07
+Table 12 of 17 area/A-901-30.1083.txt
+AREA A-901-30.1083 e3fe9b77a927bfba42ae26751e55b31f365acc05b6f7d08db0ba4e314d54891f n 901 L 301083/10000 M 22524999973823043749632036637/25000000000000000000000000 n-M 26176956250367963363/25000000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-901-30.1083 roots 336 nodes 13895781 leaves 7263143 minimum 281474976711267 seconds 63.78
+Table 13 of 17 area/A-903-30.1375.txt
+AREA A-903-30.1375 047a440b4f88cdf76a847a598805fca7b7c27c0cb73a45cd24aecf72b8d55157 n 903 L 2411/80 M 57791999933676353791159/64000000000000000000 n-M 66323646208841/64000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-903-30.1375 roots 336 nodes 38475464 leaves 20902978 minimum 281474976710667 seconds 157.8
+Table 14 of 17 area/A-962-31.1.txt
+AREA A-962-31.1 433c1605c66dcaec4ef70a40a007abd110df1f89f9900a388deeca6ced859c82 n 962 L 311/10 M 187890624796391873534675619/195312500000000000000000 n-M 203608126465324381/195312500000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-962-31.1 roots 336 nodes 17283140 leaves 9042990 minimum 281474976711265 seconds 79.8
+Table 15 of 17 area/A-963-31.117.txt
+AREA A-963-31.117 fb00b1287e531884740bd2e444a5957bc3f8e6f4abd515432153ae000fa1d6aa n 963 L 31117/1000 M 48149999947815999936707061/50000000000000000000000 n-M 52184000063292939/50000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-963-31.117 roots 336 nodes 16093966 leaves 8411134 minimum 281474976711030 seconds 74.46
+Table 16 of 17 area/A-964-31.13.txt
+AREA A-964-31.13 ff03e773fb867a6f0d6d3e5d386afd6eb086b377ff900943e8e98d4c345b848b n 964 L 3113/100 M 1506249998375825330883/1562500000000000000 n-M 1624174669117/1562500000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-964-31.13 roots 336 nodes 21389311 leaves 11302432 minimum 281474976711555 seconds 92.43
+Table 17 of 17 area/A-965-31.145.txt
+AREA A-965-31.145 7ec271579602e9f9e794a96f92763701bd3b2b81485cbecd8d7bb608b53ae509 n 965 L 6229/200 M 9649999989553774650758973/10000000000000000000000 n-M 10446225349241027/10000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-965-31.145 roots 336 nodes 23489687 leaves 12509238 minimum 281474976711038 seconds 118.24
+PASS geometry family 17 tables, time 1281.3 s
+The cited background theorems remain external premises.
+Checked hashes of 152 files.
+FAMILY 962 nonsquares including 939 at n <= 1000. All rows covered.
+Inputs {'prior result': 478, 'new certificate': 19, 'old periodic': 453, 'other prior': 12} new files for family 17 historical files used 61
+Other prior results {'#1494': 7, '#1290': 2, '#1344': 3}
+Earlier shortfalls at k=21..31 through d>=9 [('5', 19), ('5.25', 23), ('5.5', 34), ('6', 70)]
+INDIVIDUAL 22 higher than prior, 22 also beat earlier draft, 5 overlap, 271 in union
+New wins by certificate {'area': 22}
+Gains by size [('0.01', 16), ('0.005', 19), ('0.001', 22)]
+PENDING 457 old survivors 17, now left []
+PASS arithmetic and stated premises. The geometry is a separate step.
+Geometric replay one 1 certificates, 1 threads
+Table 1 of 1 area/A-578-24.1559.txt
+AREA A-578-24.1559 1afdf81e5727bbda36647ea4ebc20abc22d776d9a22e3060a7626949616e2e13 n 578 L 241559/10000 M 7224999987232497294863063257/12500000000000000000000000 n-M 12767502705136936743/12500000000000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-578-24.1559 roots 336 nodes 13140720 leaves 6632264 minimum 281474976711895 seconds 58.68
+PASS geometry one 1 tables, time 62.1 s
+The cited background theorems remain external premises.
+Checked hashes of 152 files.
+FAMILY 962 nonsquares including 939 at n <= 1000. All rows covered.
+Inputs {'prior result': 478, 'new certificate': 19, 'old periodic': 453, 'other prior': 12} new files for family 17 historical files used 61
+Other prior results {'#1494': 7, '#1290': 2, '#1344': 3}
+Earlier shortfalls at k=21..31 through d>=9 [('5', 19), ('5.25', 23), ('5.5', 34), ('6', 70)]
+INDIVIDUAL 22 higher than prior, 22 also beat earlier draft, 5 overlap, 271 in union
+New wins by certificate {'area': 22}
+Gains by size [('0.01', 16), ('0.005', 19), ('0.001', 22)]
+PENDING 457 old survivors 17, now left []
+PASS arithmetic and stated premises. The geometry is a separate step.
+Geometric replay one 1 certificates, 1 threads
+Table 1 of 1 area/A-843-29.1292.txt
+AREA A-843-29.1292 76eccd4d415e67d14256089769e302ab7bd405c1d9acca981078440deea5bdfa n 843 L 72823/2500 M 16464843729824156976950131/19531250000000000000000 n-M 20175843023049869/19531250000000000000000
+  checked 84 of 336
+  checked 168 of 336
+  checked 252 of 336
+  checked 336 of 336
+PASS AREA A-843-29.1292 roots 336 nodes 21770313 leaves 11406223 minimum 281474976710751 seconds 90.0
+PASS geometry one 1 tables, time 93.2 s
+The cited background theorems remain external premises.
