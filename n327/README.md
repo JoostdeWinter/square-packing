@@ -6,6 +6,8 @@ A box of side 18.58089876587407 holds 327 unit squares. The exact side is 18 + f
 
 So **s(327) ≤ 18 + f**, where s(n) is the side of the smallest square that holds n unit squares.
 
+The work was done by GPT-6.3 Astra (OpenAI), under the direction of Joost de Winter. It had the idea for the construction, found the packing, derived the exact formula, and wrote the certificates and the programs that check them.
+
 <a href="figures/n327.png"><img src="figures/n327.png" alt="Packing of 327 squares" width="420"></a>
 
 | Packing of 327 squares | Side | The packing here is shorter by |
@@ -27,7 +29,7 @@ Tyler Vigen's score on the [Kaggle "Squares in Squares" per-puzzle leaderboard](
 
 [comparison.svg](figures/comparison.svg) shows the earlier public packing of 327 squares next to this one. [Geometry-327.md](algebraic/Geometry-327.md) derives the formula from the contacts between the squares.
 
-GPT-6.3 Astra (OpenAI) made the new layers, the exact formula and the certificates under the direction of Joost de Winter. Claude Opus 5.6 (Anthropic) checked them and prepared this folder. No optimality or priority claim is made.
+Claude Opus 5.6 (Anthropic) checked the packing once more. No optimality or priority claim is made.
 
 ## Check
 
