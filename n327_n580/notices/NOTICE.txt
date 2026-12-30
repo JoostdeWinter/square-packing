@@ -1,0 +1,21 @@
+Sources and licences for this folder
+====================================
+
+credits.csv gives the source packing, author, full credit line and licence of every part that was used.
+
+CC BY 4.0 (CC-BY-4.0.txt, https://creativecommons.org/licenses/by/4.0/):
+- goodpjw2008, Squares in Squares Union and Register Packings, version 339,
+  https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings/versions/339
+  (public packings of 487 and 580 squares, whose ends are used here)
+- the same data set, version 245,
+  https://www.kaggle.com/datasets/goodpjw2008/squares-in-squares-union-register-packings/versions/245
+  (earlier packing of 327 squares, left panel of figures/comparison_327.svg)
+
+Boxed-In-Apache-2.0.txt: the notice and licence that the data set carries for the packings of jazivxt (Boxed In)
+and the other authors named there.
+
+Changes: the ends of the public packings were cut out, moved, turned and joined by new layers of tilted squares,
+and all coordinates were optimized again and converted to exact form.
+
+Squares-Project-LICENSE.txt: the licence of the Squares Project (github.com/jlevy/squares),
+whose witness format and verifier are used here.
