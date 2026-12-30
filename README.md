@@ -143,7 +143,7 @@ The folder [n412_n591_n654_n746](n412_n591_n654_n746/) holds exactly certified p
 
 The folder [n460_n984](n460_n984/) holds exactly certified packings of 460 and 984 squares, each below the Squares Project value and the best public coordinates of 27 December 2026, and level with the best Kaggle per-puzzle score. They are refinements of public packings credited in the folder. They were made with GPT-6.3 Astra (OpenAI), and Claude Opus 5.6 (Anthropic) checked them, under the direction of Joost de Winter.
 
-The folder [n327_n580](n327_n580/) holds exact packings of 327 and 580 squares with sides 18 + f and 24 + f, where f ≈ 0.580898765874068 is the positive root of a polynomial of degree 7. Both are below the Squares Project value and the best public coordinates of 30 December 2026, and level with the best Kaggle per-puzzle scores, which Tyler Vigen (327) and Nevska (580) reached first. The packings join the ends of public packings credited in the folder with new layers of tilted squares. They were made with GPT-6.3 Astra (OpenAI), and Claude Opus 5.6 (Anthropic) checked them, under the direction of Joost de Winter.
+The folder [n327_n580](n327_n580/) holds an exact packing of 327 squares with side 18 + f, where f ≈ 0.580898765874068 is the positive root of a polynomial of degree 7. It is below the Squares Project value and the best public coordinates of 30 December 2026, and level with the best Kaggle per-puzzle score, which Tyler Vigen reached first. It joins the ends of a public packing credited in the folder with new layers of tilted squares. The folder also shows the same formula for 580 squares, where Nevska (Jeoffrey Dewever) published a packing with the same side first. GPT-6.3 Astra (OpenAI) made the packings, and Claude Opus 5.6 (Anthropic) checked them, under the direction of Joost de Winter.
 
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
@@ -211,7 +211,6 @@ Above 324 squares:
 <a href="kaggle_level_dec17/n549/n549.png"><img src="kaggle_level_dec17/n549/n549.png" alt="Packing of 549 squares" width="120"></a>
 <a href="kaggle_level_dec26/figures/n553.png"><img src="kaggle_level_dec26/figures/n553.png" alt="Packing of 553 squares" width="120"></a>
 <a href="pinwheels_dec16/figures/n556.png"><img src="pinwheels_dec16/figures/n556.png" alt="Packing of 556 squares" width="120"></a>
-<a href="n327_n580/figures/n580.png"><img src="n327_n580/figures/n580.png" alt="Packing of 580 squares" width="120"></a>
 <a href="kaggle_level_dec17/n581/n581.png"><img src="kaggle_level_dec17/n581/n581.png" alt="Packing of 581 squares" width="120"></a>
 <a href="seventeen_packings_dec24/figures/n582.png"><img src="seventeen_packings_dec24/figures/n582.png" alt="Packing of 582 squares" width="120"></a>
 <a href="n412_n591_n654_n746/figures/n591.png"><img src="n412_n591_n654_n746/figures/n591.png" alt="Packing of 591 squares" width="120"></a>

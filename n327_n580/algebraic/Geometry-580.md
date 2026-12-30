@@ -1,6 +1,6 @@
 # A second use of the angle for 327
 
-This packing proves $s(580)\le24+f$ for the same algebraic number $f$ that occurs in the construction for 327. Its side ties the best Kaggle score, by Nevska, at all 50 published decimal places. It improves the listed SquareMath bound of 24.58089876705798 by about $1.184\times10^{-9}$. The gain over the public v339 coordinates is only about $1.42\times10^{-13}$. No proof of optimality is claimed.
+This packing proves $s(580)\le24+f$ for the same algebraic number $f$ that occurs in the construction for 327. Nevska (Jeoffrey Dewever) reached this side first, on 9 December 2026, and published the coordinates of a packing with the same side on 24 December 2026 in [Squares in Squares Explorer files](https://www.kaggle.com/datasets/nevska/squares-in-squares-explorer-files). The packing here has the same side and a different layout of the tilted squares. It is an example of the formula and not a new record.
 
 ## Construction
 
