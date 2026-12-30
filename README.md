@@ -143,7 +143,7 @@ The folder [n412_n591_n654_n746](n412_n591_n654_n746/) holds exactly certified p
 
 The folder [n460_n984](n460_n984/) holds exactly certified packings of 460 and 984 squares, each below the Squares Project value and the best public coordinates of 27 December 2026, and level with the best Kaggle per-puzzle score. They are refinements of public packings credited in the folder. They were made with GPT-6.3 Astra (OpenAI), and Claude Opus 5.6 (Anthropic) checked them, under the direction of Joost de Winter.
 
-The folder [n327_n580](n327_n580/) holds an exact packing of 327 squares with side 18 + f, where f ≈ 0.580898765874068 is the positive root of a polynomial of degree 7. It is below the Squares Project value and the best public coordinates of 30 December 2026, and level with the best Kaggle per-puzzle score, which Tyler Vigen reached first. It joins the ends of a public packing credited in the folder with new layers of tilted squares. The folder also shows the same formula for 580 squares, where Nevska (Jeoffrey Dewever) published a packing with the same side first. GPT-6.3 Astra (OpenAI) made the packings, and Claude Opus 5.6 (Anthropic) checked them, under the direction of Joost de Winter.
+The folder [n327](n327/) holds an exact packing of 327 squares with side 18 + f, where f ≈ 0.580898765874068 is the positive root of a polynomial of degree 7. It is below the Squares Project value and the best public coordinates of 30 December 2026, and level with the best Kaggle per-puzzle score, which Tyler Vigen reached first. It joins the ends of a public packing credited in the folder with new layers of tilted squares. GPT-6.3 Astra (OpenAI) made the packing, and Claude Opus 5.6 (Anthropic) checked it, under the direction of Joost de Winter.
 
 The folder [above1000](above1000/) holds packings for 2,837 counts between 1,036 and 9,928, each with a smaller side than the best public value on 17 November 2026. The search, constructions and certificates were produced with GPT-6.2 Astra (OpenAI) under the direction of Joost de Winter.
 
@@ -180,7 +180,7 @@ Below 325 squares:
 
 Above 324 squares:
 
-<a href="n327_n580/figures/n327.png"><img src="n327_n580/figures/n327.png" alt="Packing of 327 squares" width="120"></a>
+<a href="n327/figures/n327.png"><img src="n327/figures/n327.png" alt="Packing of 327 squares" width="120"></a>
 <a href="above324_from_n297/figures/n332.png"><img src="above324_from_n297/figures/n332.png" alt="Packing of 332 squares" width="120"></a>
 <a href="n341/n341.png"><img src="n341/n341.png" alt="Packing of 341 squares" width="120"></a>
 <a href="kaggle_level_dec26/figures/n342.png"><img src="kaggle_level_dec26/figures/n342.png" alt="Packing of 342 squares" width="120"></a>
