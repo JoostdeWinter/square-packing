@@ -43,6 +43,10 @@ The last number is the number of threads. The last line is `PROVED: 58 unit squa
 | earlier version with 128-bit numbers | Windows laptop | 14 | 1,959,237 | 0 | 31 s |
 | search/find_tree.cpp, floating point | Windows laptop | 14 | 3,910,021 | 0 | 2 s |
 
+## A second program
+
+Manish Goregaokar wrote a Rust program for tables of this kind, for his result on 57 squares ([issue 1526](https://github.com/jlevy/squares/issues/1526)). With two small changes it also accepts the table for 58: 1,112,426 boxes, none left uncovered. The folder [second_check](second_check/) has the changes, the logs and the credits.
+
 ## Other tests
 
 These programs use separate code for what a square claims, straight from the definition.
@@ -62,6 +66,7 @@ These programs use separate code for what a square claims, straight from the def
 | [tree58.bin](tree58.bin) | how the boxes are divided |
 | [figures](figures/) | the two pictures of PROOF.md |
 | [tests](tests/) | the four tests above |
+| [second_check](second_check/) | the check with the program of Manish Goregaokar |
 | [search](search/) | the programs that found the table and the boxes, not needed for the check |
 | [SHA256SUMS](SHA256SUMS) | checksums of all other files |
 

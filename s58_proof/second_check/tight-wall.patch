@@ -1,0 +1,67 @@
+--- a/src/verify.rs
++++ b/src/verify.rs
+@@ -1413,12 +1413,16 @@
+         }
+     }
+     let denom_small = SCALE / t_small;
++    if std::env::var_os("SELECTOR_N58_TIGHT_WALL").is_some() {
++        slabs.push(verify_step6_wall(cw, cfg));
++    } else {
+     slabs.push(run_slab(
+         cw,
+         format!("Slab 0 (Step 6): (0, 1/{}]", denom_small),
+         step6_roots,
+         cfg,
+     ));
++    }
+ 
+     // Optional bridge regular slab if `t_small < 1/128`.
+     let t_1_128 = SCALE / 128;
+@@ -1466,3 +1470,47 @@
+         elapsed: total_start.elapsed(),
+     }
+ }
++
++/// Full small-slope coverage, with only wall-touching chart pairs repartitioned.
++fn verify_step6_wall(cw: &CompiledWitness, cfg: VerifyConfig) -> SlabStats {
++    let (cap, charts) = build_step6_1d_charts(cw);
++    assert_eq!(cap, SCALE/128);
++    let half=SCALE/2;
++    let prefix=cap/128;
++    let mut breaks=vec![0,prefix];
++    while *breaks.last().unwrap()<cap {
++        breaks.push(2*breaks.last().unwrap());
++    }
++    assert_eq!(*breaks.last().unwrap(),cap);
++    assert_eq!((charts[0].a0,charts[0].a1,charts[0].b1),(half,half,SCALE));
++    let mut roots=Vec::new();
++    for (i,&x) in charts.iter().enumerate() {
++        for (j,&y) in charts.iter().enumerate() {
++            if i>0 && j>0 {
++                roots.push(VerifyBox {x,y,t0_s:0,t1_s:cap,cone:SlopeCone::C0,is_step6:true});
++                continue;
++            }
++            for w in breaks.windows(2) {
++                let (t0,t1)=(w[0],w[1]);
++                let bound=if t0==0 {(half,half-div_ceil(65*t1,256))}
++                          else {circumradius_lower_chord(t0,t1)};
++                let update=|mut v:AffineInterval, k| {
++                    if k==0 {
++                        (v.a0,v.b0)=bound;
++                        v.is_lower_boundary=t0!=0;
++                        for t in [t0,t1] {
++                            let (lo,_)=AffineInterval::eval_edge(v.a0,v.b0,t);
++                            let (_,hi)=AffineInterval::eval_edge(v.a1,v.b1,t);
++                            assert!(lo<=hi);
++                        }
++                    }
++                    v
++                };
++                roots.push(VerifyBox {x:update(x,i),y:update(y,j),t0_s:t0,t1_s:t1,
++                          cone:SlopeCone::C0,is_step6:t0==0});
++            }
++        }
++    }
++    assert_eq!(roots.len(),6084+155*7);
++    run_slab(cw,"Full Step 6 with tighter wall charts".into(),roots,cfg)
++}
