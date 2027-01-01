@@ -1,6 +1,6 @@
 # Square packing
 
-Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6, s(41) = 6.926693094468802…, s(58) = 8, s(93) = 10, s(94) = 10 and s(217) = 15, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
+Results on packing n unit squares in a square, where s(n) is the side of the smallest square that holds n unit squares. The repository holds candidate proofs that s(20) = 5, s(30) = 6, s(41) = 6.926693094468802…, s(58) = 8, s(93) = 10, s(94) = 10, s(188) = 14 and s(217) = 15, exact values of s(n) for several counts, packings with a smaller side than the listed value, and raised lower bounds. The results are submitted to [the Squares Project](https://squaremath.org/).
 
 The searches, proofs and programs were produced with AI models, which Joost de Winter prompted and steered. The text below and the folders name the models. This also holds for earlier work that the files cite under his name, such as "de Winter's verifier" or "de Winter's method". Work of other people is credited in the folders.
 
@@ -27,6 +27,10 @@ The folder [s58_proof](s58_proof/) holds a candidate computer-assisted proof tha
 ## Candidate proofs of s(93) = 10 and s(217) = 15
 
 The folder [s93_s217_proof](s93_s217_proof/) holds the tables for two more exact values. The argument and the program are those of s(58) = 8. With 93, the equality s(k² − 7) = k holds for every k ≥ 10. With 217, the equality s(k² − 8) = k holds for every k ≥ 15. Each check takes 3 to 5 minutes on one processor core. Start with [README.md](s93_s217_proof/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
+
+## Candidate proof of s(188) = 14
+
+The folder [s188_proof](s188_proof/) holds a candidate computer-assisted proof that s(188) = 14: 188 unit squares do not fit in any square of side less than 14. Removing eight tiles from the 14 × 14 grid gives the matching packing. The argument and the program are those of s(58) = 8. Together with 217 and results by other authors, the equality s(k² − 8) = k now holds for every k ≥ 14. The check takes about 10 minutes on one processor core. Start with [README.md](s188_proof/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 
 ## A short check of s(31) = 6
 
@@ -266,6 +270,8 @@ Above 324 squares:
 ## Lower bounds
 
 The folder [n373_dec16](n373_dec16/) holds an exactly certified packing of 373 unit squares at side 19.800019930719293, below the Squares Project value of 19.803695436 on 16 December 2026. Its two tilted blocks started from pablodiegoo's public CC0 dataset. The search and the certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
+The folder [lower_bounds_jan01](lower_bounds_jan01/) raises the lower bound for 15 counts: 37, 39, 50, 51, 65 to 70 and 82 to 86. For example, s(65) ≥ 8.4453125, up from 8.4235007 on the Squares Project on 1 January 2027. The argument is that of [s58_proof](s58_proof/), for boards whose side is not a whole number. All 15 checks take about 3 minutes on two cores. Start with [README.md](lower_bounds_jan01/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 
 The folder [lower_bounds_dec16](lower_bounds_dec16/) holds a computer-assisted proof that s(k² − 6) = k for every integer 10 ≤ k ≤ 31, which gives 21 new exact values, and raised lower bounds for all 817 counts up to 1000 whose value was open on the Squares Project on 15 December 2026. Start with its `README.md`. On Windows, `Verify-Windows.cmd` runs the full check (about 14 minutes). The full check passed natively on Windows on 16 December 2026. The proofs and software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter. The folder [s94_proof](s94_proof/) gives the case n = 94 in a short, self-contained form.
 
