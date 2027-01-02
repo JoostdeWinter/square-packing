@@ -32,6 +32,10 @@ The folder [s93_s217_proof](s93_s217_proof/) holds the tables for two more exact
 
 The folder [s188_proof](s188_proof/) holds a candidate computer-assisted proof that s(188) = 14: 188 unit squares do not fit in any square of side less than 14. Removing eight tiles from the 14 × 14 grid gives the matching packing. The argument and the program are those of s(58) = 8. Together with 217 and results by other authors, the equality s(k² − 8) = k now holds for every k ≥ 14. The check takes about 10 minutes on one processor core. Start with [README.md](s188_proof/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 
+## Candidate proof of s(161) = 13
+
+The folder [s161_proof](s161_proof/) holds a candidate computer-assisted proof that s(161) = 13: 161 unit squares do not fit in any square of side less than 13. Removing eight tiles from the 13 × 13 grid gives the matching packing. The argument and the program are those of s(58) = 8. Together with 188, 217 and results by other authors, the equality s(k² − 8) = k now holds for every k ≥ 13. The check takes about 12 minutes on one processor core. Start with [README.md](s161_proof/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
+
 ## A short check of s(31) = 6
 
 The equality s(31) = 6 is a result of wlo2 ([issue 1132](https://github.com/jlevy/squares/issues/1132) of the Squares Project, [wlo2/s31-exact-proof](https://github.com/wlo2/s31-exact-proof)). The folder [s31_chords_dec20](s31_chords_dec20/) holds a second computation for its lower bound. It starts from wlo2's marks and starting table and runs a different and much smaller search, which closes all 273 classes in a few minutes. Start with [README.md](s31_chords_dec20/README.md) and [PROOF.md](s31_chords_dec20/PROOF.md). The marks are Wolfram Bentz's, the set-up and the band rule are wlo2's, and the arc-pair rule comes from Mira Cult's 18-square proof. [SOURCES.md](s31_chords_dec20/SOURCES.md) gives the credit in detail. wlo2's input files are downloaded by `get_data.py` and are not stored here. The argument and its code have had no independent review yet. The check and its software were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
@@ -270,6 +274,8 @@ Above 324 squares:
 ## Lower bounds
 
 The folder [n373_dec16](n373_dec16/) holds an exactly certified packing of 373 unit squares at side 19.800019930719293, below the Squares Project value of 19.803695436 on 16 December 2026. Its two tilted blocks started from pablodiegoo's public CC0 dataset. The search and the certificate were produced with GPT-6.3 Astra (OpenAI) under the direction of Joost de Winter.
+
+The folder [lower_bounds_jan02](lower_bounds_jan02/) raises the lower bound for 14 more counts: 52 to 57, 71 to 74, 87, 101, 102 and 113. For example, s(52) ≥ 7.6328125, up from 7.59788518. The argument and the program are those of [lower_bounds_jan01](lower_bounds_jan01/). All 14 checks take about 7 minutes on two cores. Start with [README.md](lower_bounds_jan02/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 
 The folder [lower_bounds_jan01](lower_bounds_jan01/) raises the lower bound for 15 counts: 37, 39, 50, 51, 65 to 70 and 82 to 86. For example, s(65) ≥ 8.4453125, up from 8.4235007 on the Squares Project on 1 January 2027. The argument is that of [s58_proof](s58_proof/), for boards whose side is not a whole number. All 15 checks take about 3 minutes on two cores. Start with [README.md](lower_bounds_jan01/README.md). Claude Opus 5.6 (Anthropic) did the work under the direction of Joost de Winter.
 

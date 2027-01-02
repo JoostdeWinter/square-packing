@@ -27,7 +27,7 @@ M is rounded up and n θ is rounded down. Every tilted unit square in the 14 × 
 | 23 | 521 | [issue 1405](https://github.com/jlevy/squares/issues/1405), Tessera |
 | 24 and more | 568, 617, … | [issue 1399](https://github.com/jlevy/squares/issues/1399), asa.jp (Lean) |
 
-For k = 13 the number of squares is 161. Whether 161 unit squares fit in a square with a side below 13 is still open.
+The case k = 13, which is 161 squares, was added on 2 January 2027. It is in [s161_proof](../s161_proof/). So the equality holds for every k ≥ 13.
 
 ## Check it
 
